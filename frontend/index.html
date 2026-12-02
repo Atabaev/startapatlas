@@ -34,6 +34,17 @@
           if (m) m.setAttribute("content", "#2d2d2d");
         }
       } catch (e) {}
+      try {
+        window.__STARTUPS_PROMISE__ = fetch("./data/startups.json?v=__BUILD_TIME__", {
+          cache: "no-cache",
+        })
+          .then(function (r) {
+            return r.ok ? r.json() : null;
+          })
+          .catch(function () {
+            return null;
+          });
+      } catch (e) {}
     </script>
   </head>
   <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased">

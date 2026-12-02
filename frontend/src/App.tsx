@@ -26,6 +26,14 @@ const PAGE_SIZE = 12;
 
 type SortMode = "random" | "newest" | "funded" | "name";
 
+async function fetchStartupsDatabase(dataUrl: string): Promise<StartupDatabase> {
+  const response = await fetch(dataUrl, { cache: "no-cache" });
+  if (!response.ok) {
+    throw new Error(`HTTP ${response.status}: startups.json yuklanmadi`);
+  }
+  return (await response.json()) as StartupDatabase;
+}
+
 interface IndexedStartup {
   startup: Startup;
   searchText: string;
@@ -78,11 +86,15 @@ export function App() {
       try {
         setLoading(true);
         const dataUrl = `${import.meta.env.BASE_URL}data/startups.json?v=${__BUILD_TIME__}`;
-        const response = await fetch(dataUrl, { cache: "no-cache" });
-        if (!response.ok) {
-          throw new Error(`HTTP ${response.status}: startups.json yuklanmadi`);
+        let json: StartupDatabase | null = null;
+        if (window.__STARTUPS_PROMISE__) {
+          const preloaded = window.__STARTUPS_PROMISE__;
+          window.__STARTUPS_PROMISE__ = undefined;
+          json = (await preloaded) as StartupDatabase | null;
         }
-        const json = (await response.json()) as StartupDatabase;
+        if (!json) {
+          json = await fetchStartupsDatabase(dataUrl);
+        }
         if (cancelled) return;
         setDatabase(json);
 
