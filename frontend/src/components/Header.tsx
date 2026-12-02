@@ -1,4 +1,4 @@
-import { BookOpen, Compass, RotateCcw, Send } from "lucide-react";
+import { BookOpen, RotateCcw, Send } from "lucide-react";
 
 interface HeaderProps {
   totalCount: number;
@@ -22,15 +22,19 @@ export function Header({
       <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8 py-2.5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2.5 min-w-0">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-indigo-600 text-white">
-              <Compass className="h-5 w-5" />
-            </div>
+            <img
+              src={`${import.meta.env.BASE_URL}logo-mark.png`}
+              alt="ADTI Startap Atlas logotipi"
+              width={40}
+              height={40}
+              className="h-9 w-9 sm:h-10 sm:w-10 shrink-0 object-contain"
+            />
             <div className="min-w-0">
               <h1 className="truncate text-base sm:text-lg font-bold tracking-tight text-slate-900 leading-tight">
                 ADTI Startap Atlas
               </h1>
-              <p className="hidden sm:block text-xs text-slate-500">
-                Andijon davlat texnika instituti Startaplar klubi • Startap Atlas
+              <p className="text-[11px] sm:text-xs text-slate-500 leading-snug">
+                Talabalar va tadqiqotchilar uchun real startap tahlillari va loyiha g‘oyalari katalogi
               </p>
             </div>
           </div>

@@ -23,7 +23,15 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
   return (
     <div className="print-only text-slate-900">
       <div className="border-b-2 border-slate-900 pb-3 mb-4 flex items-start justify-between gap-4">
-        <div>
+        <div className="flex items-start gap-2.5">
+          <img
+            src={`${import.meta.env.BASE_URL}logo-mark.png`}
+            alt=""
+            width={36}
+            height={36}
+            className="h-9 w-9 shrink-0 object-contain mt-0.5"
+          />
+          <div>
           <p className="text-[10px] font-bold uppercase tracking-widest text-indigo-700">
             Andijon davlat texnika instituti (ADTI) • Startaplar klubi tarqatma materiali
           </p>
@@ -31,6 +39,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
             {startup.country_flag} {startup.name}
           </h1>
           <p className="text-xs text-slate-700 mt-0.5">{startup.tagline}</p>
+          </div>
         </div>
 
         <div className="text-right text-[10px] text-slate-600 shrink-0">
@@ -95,7 +104,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
 
         <div className="rounded-lg border-2 border-amber-500 bg-amber-50/40 p-3">
           <h2 className="text-xs font-bold uppercase tracking-wide text-amber-900 mb-1">
-            4. Mahalliy sharoitga moslashtirish (AI maslahat)
+            4. G‘oya
           </h2>
           <p className="text-xs leading-relaxed font-medium text-slate-900">
             {startup.andijan_adaptation}

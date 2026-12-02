@@ -34,9 +34,9 @@
       "tags": [
         "avto",
         "logistika",
-        "GPS",
+        "gps",
         "mobil_ilova",
-        "B2C"
+        "b2c"
       ],
       "problem": "2010-yillarning o‘rtalarida Toshkent va boshqa shaharlarda taksi chaqirish asosan ko‘cha bo‘yida qo‘l ko‘tarib savdolashishga tayanar edi. Yo‘lovchilar uchun narx oldindan noma’lum, haydovchining manzili va xavfsizligi nazoratsiz, haydovchilar esa bo‘sh qaytish (bo‘sh yurish) tufayli yoqilg‘i va vaqt yo‘qotar edi.",
       "customer_discovery": "Asoschi Akmal Paiziev va jamoasi avvaliga mahalliy taksoparklar hamda oddiy haydovchilar bilan suhbatlashib, ularning kunlik daromadining katta qismi mijoz qidirib bo‘sh aylanishga ketishini aniqladi. Shuningdek, korporativ mijozlar (bank va ofislar) xodimlarning transport xarajatini qog‘oz cheklarsiz nazorat qila olmasligini payqashdi — shu tariqa B2B (korporativ taksi) talabi ham kashf qilindi.",
@@ -75,7 +75,7 @@
         "magistratura"
       ],
       "tags": [
-        "B2B",
+        "b2b",
         "retail",
         "avtomatlashtirish",
         "ombor",
@@ -118,9 +118,9 @@
         "magistratura"
       ],
       "tags": [
-        "B2B",
+        "b2b",
         "buxgalteriya",
-        "ERI",
+        "eri",
         "elektron_hujjat"
       ],
       "problem": "Korxonalar har bir yuk xati, schyot-faktura va shartnomani qog‘ozda chop etib, muhr bosib, pochta yoki kuryer orqali hamkorlarga yuborar edi. Hujjatlar yo‘qolishi, imzo kechikishi va soliq hisobotlaridagi xatolar buxgalterlarning haftalab vaqtini olar edi.",
@@ -161,10 +161,10 @@
       ],
       "tags": [
         "fintech",
-        "BNPL",
+        "bnpl",
         "halol_moliya",
         "scoring",
-        "B2C"
+        "b2c"
       ],
       "problem": "O‘zbekistonda aholining katta qismi foizli kreditlardan diniy sabablarga ko‘ra yoki murakkab bank hujjatlari tufayli foydalanmas edi. Boshqa tomondan, jamg‘armasi bor odamlar pulini inflyatsiyadan himoyalash uchun halol va shaffof investitsiya vositasi topa olmas edi.",
       "customer_discovery": "Asoschi Rustam Rahmatov bozor tadqiqoti davomida maishiy texnika do‘konlaridagi xaridorlar va kichik investorlar bilan suhbatlashib, mijozlar jarima (penya) yo‘q, shartlari oldindan ochiq bo‘lgan savdo-nasiya modeliga katta ehtiyoj sezishini aniqladi.",
@@ -204,9 +204,9 @@
         "magistratura"
       ],
       "tags": [
-        "IoT",
+        "iot",
         "biometrika",
-        "B2B",
+        "b2b",
         "avtomatlashtirish",
         "xavfsizlik"
       ],
@@ -248,7 +248,7 @@
       "tags": [
         "servis",
         "marketplace",
-        "B2C",
+        "b2c",
         "marketing"
       ],
       "problem": "Uy ta’mirlash, santexnika, elektrik yoki maishiy texnika tuzatish kerak bo‘lganda odamlar faqat tanish-bilishdan usta izlar, ularning avvalgi ishlari sifati va narxi haqida hech qanday kafolat yo‘q edi. Yaxshi ustalar esa doimiy mijoz oqimini topishda qiynalar edi.",
@@ -287,8 +287,8 @@
         "magistratura"
       ],
       "tags": [
-        "EdTech",
-        "AI",
+        "edtech",
+        "ai",
         "dasturlash",
         "o‘zbek_tili"
       ],
@@ -329,8 +329,8 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "MedTech",
+        "ai",
+        "medtech",
         "kompyuter_ko‘rishi",
         "diagnostika"
       ],
@@ -374,7 +374,7 @@
       "tags": [
         "avto",
         "kompyuter_ko‘rishi",
-        "IoT",
+        "iot",
         "xavfsizlik",
         "smart_city"
       ],
@@ -415,9 +415,9 @@
       ],
       "tags": [
         "fintech",
-        "BNPL",
+        "bnpl",
         "mobil_ilova",
-        "B2C"
+        "b2c"
       ],
       "problem": "Tojikiston va qo‘shni bozorlarda bank xizmatlari qog‘ozbozlikka to‘la, foiz stavkalari yuqori va aholining ko‘p qismi rasmiy kredit tarixiga ega bo‘lmagani uchun maishiy texnika yoki telefonni bo‘lib to‘lashga ololmas edi.",
       "customer_discovery": "Asoschilar Abdullo Qurbonov, Zuhursho Rahmatulloyev va Xofiz Shaxidi avvaliga Dushanbeda kichik mikromoliya tashkiloti ochib, mijozlar bilan bevosita ishlashdi. Ular odamlar bank filialiga borishdan cho‘chishini, lekin do‘konning o‘zida 15 daqiqada rasmiylashtiriladigan shaffof nasiyani bajonidil olishini aniqlashdi.",
@@ -499,7 +499,7 @@
       ],
       "tags": [
         "logistika",
-        "B2C",
+        "b2c",
         "kuryer",
         "arzon_yechim"
       ],
@@ -541,11 +541,11 @@
         "magistratura"
       ],
       "tags": [
-        "IoT",
+        "iot",
         "smart_city",
         "elektronika",
         "dizayn",
-        "B2B"
+        "b2b"
       ],
       "problem": "Shahar ko‘chalaridagi an’anaviy reklama bilbordlari energiya isrof qilar, shahar aholisiga foydali ma’lumot (tirbandlik, havo ifloslanishi, ob-havo, favqulodda ogohlantirish) bermas va reklama beruvchilar nechta odam ko‘rganini o‘lchay olmas edi.",
       "customer_discovery": "Asoschi Yana Shoy reklama agentliklari va shahar hokimiyati bilan suhbatlarda hokimiyat «ko‘chaga bezak emas, foydali infratuzilma kerak» deganini, brendlar esa «auditoriya statistikasi kerak» deganini eshitib, ikkalasini bitta IoT-qurilmada birlashtirdi.",
@@ -585,7 +585,7 @@
       ],
       "tags": [
         "obuna",
-        "B2C",
+        "b2c",
         "marketing",
         "mobil_ilova"
       ],
@@ -627,7 +627,7 @@
       ],
       "tags": [
         "agro",
-        "B2B",
+        "b2b",
         "logistika",
         "kimyo",
         "arzon_yechim"
@@ -671,12 +671,12 @@
         "magistratura"
       ],
       "tags": [
-        "IoT",
+        "iot",
         "zavod",
         "stanok",
-        "AI",
+        "ai",
         "xavfsizlik",
-        "B2B"
+        "b2b"
       ],
       "problem": "Ishlab chiqarish zavodlarida dvigatel, kompressor yoki podshipnik kutilmaganda ishdan chiqsa, butun liniya to‘xtab qolar va korxona soatiga minglab dollar zarar ko‘rar edi. Xorijiy diagnostika tizimlari esa o‘rnatish uchun kabel tortish va qimmat muhandis talab qilar edi.",
       "customer_discovery": "Yosh muhandislar Igor Marinelli va Gabriel Lameirinhas Braziliyadagi zavodlarda mexaniklar stanok ovozi va tebranishini qo‘l bilan ushlab tekshirib yurishini ko‘rib, «magnit bilan 1 daqiqada yopishadigan, simsiz sensor» yaratish g‘oyasini topishdi.",
@@ -715,11 +715,11 @@
         "magistratura"
       ],
       "tags": [
-        "IoT",
+        "iot",
         "robototexnika",
         "arzon_yechim",
         "agro",
-        "B2B"
+        "b2b"
       ],
       "problem": "Baliq xo‘jaliklarida xarajatning 70–80 foizini yem tashkil qiladi. Ishchilar yemni ko‘z bilan chamalab sochganda, ortiqcha yem suv tubiga cho‘kib suvni bulg‘ar va katta pul havoga uchar edi.",
       "customer_discovery": "Asoschi Gibran Huzaifah o‘zi baliq boqib bankrot bo‘lish arafasida yurganida hovuzdagi baliqlar qorni to‘yganda suv yuzasidagi tebranish va tovush o‘zgarishini payqadi. U arzon akustik/tebranish datchigini yem sochgichga ulab sinab ko‘rdi.",
@@ -760,8 +760,8 @@
       ],
       "tags": [
         "avto",
-        "EV",
-        "IoT",
+        "ev",
+        "iot",
         "transport",
         "quyosh_energiyasi"
       ],
@@ -850,7 +850,7 @@
         "traktor",
         "marketplace",
         "servis",
-        "B2B"
+        "b2b"
       ],
       "problem": "Qishloq fermerlari yangi yoki ishlatilgan traktor hamda kombayn sotib olayotganda texnik xususiyatlar, real narxlar va ehtiyot qismlar mavjudligi haqida ishonchli ma’lumot topolmay, dallollar qo‘lida aldanar edi.",
       "customer_discovery": "Asoschi Rajat Gupta oilaviy qishloq xo‘jaligi biznesida ishlab yurib, fermerlar ikkita traktor modelini taqqoslash uchun qo‘shni viloyatdagi dilerlarga borishga majbur bo‘lishini ko‘rdi va oddiy taqqoslash saytini ishga tushirdi.",
@@ -890,7 +890,7 @@
       ],
       "tags": [
         "logistika",
-        "B2B",
+        "b2b",
         "e-tijorat",
         "telegram_bot"
       ],
@@ -934,7 +934,7 @@
       ],
       "tags": [
         "quyosh_energiyasi",
-        "IoT",
+        "iot",
         "fintech",
         "arzon_yechim"
       ],
@@ -976,9 +976,9 @@
       ],
       "tags": [
         "fintech",
-        "API",
-        "B2B",
-        "SaaS"
+        "api",
+        "b2b",
+        "saas"
       ],
       "problem": "2010-yilda veb-saytga karta orqali to‘lov ulash uchun banklar bilan haftalab shartnoma qilish, murakkab merchant hisob ochish va eski XML interfeyslar bilan ishlashga haftalar ketar edi.",
       "customer_discovery": "Aka-uka Patrik va Jon Kollisonlar o‘zlarining avvalgi startaplarini yaratishda to‘lov tizimini ulashda shu qadar ko‘p qiynalishdiki, boshqa dasturchilardan so‘rab ko‘rib, hamma aynan shu byurokratiyadan to‘xtab qolayotganini aniqlashdi.",
@@ -1019,9 +1019,9 @@
       ],
       "tags": [
         "avtomatlashtirish",
-        "AI",
-        "RPA",
-        "B2B"
+        "ai",
+        "rpa",
+        "b2b"
       ],
       "problem": "Bank, zavod va logistika ofislarida xodimlar kuniga soatlab bir tizimdan (masalan, PDF schyot-fakturadan) ma’lumotni ko‘chirib, Excel yoki ERP dasturiga qo‘lda kiritar va ko‘p xato qilar edi.",
       "customer_discovery": "Buxarestda kichik autsorsing jamoasi sifatida boshlagan Daniel Dines mijozlar eski dasturlarni API yo‘qligi sababli yangilay olmasligini ko‘rdi. U «agar dastur inson kabi ekrandagi tugmalarni bosib ma’lumot ko‘chirsa-chi?» degan yechimni topdi.",
@@ -1064,7 +1064,7 @@
         "quyosh_energiyasi",
         "energetika",
         "elektronika",
-        "IoT"
+        "iot"
       ],
       "problem": "An’anaviy quyosh stansiyalarida barcha panellar bitta markaziy inverterga ketma-ket ulanar edi: agar bitta panelga soya tushsa yoki chang bossa, butun tizimning elektr ishlab chiqarishi keskin tushib ketar edi.",
       "customer_discovery": "Asoschilar Martin Fornage va Raghu Belur telekommunikatsiya qurilmalaridan chiqib, uy quyosh tizimlari o‘rnatuvchilari bilan gaplashganda, mijozlar «qaysi panel ishlamay qolganini bilib bo‘lmasligi va xavfli yuqori doimiy kuchlanish»dan shikoyat qilishganini aniqlashdi.",
@@ -1106,11 +1106,11 @@
       ],
       "tags": [
         "avto",
-        "IoT",
+        "iot",
         "logistika",
         "xavfsizlik",
-        "AI",
-        "B2B"
+        "ai",
+        "b2b"
       ],
       "problem": "Yirik yuk tashish va qurilish kompaniyalarida haydovchilar charchab uxlab qolishi, yoqilg‘i o‘g‘irlanishi, sovutkichli yukxonalarda harorat buzilishi va avariyalar tufayli millionlab zarar ko‘rilar edi.",
       "customer_discovery": "Meraki kompaniyasini sotgan Sanjit Bisvas va Jon Biket transport va zavod menejerlari bilan uchrashib, GPS-trekerlar allaqachon borligini, lekin «real vaqtdagi video-xavfsizlik va yoqilg‘i/haroratni yagona bulutda ko‘rish» yo‘qligini payqashdi.",
@@ -1151,7 +1151,7 @@
         "magistratura"
       ],
       "tags": [
-        "3D_print",
+        "3d_print",
         "materialshunoslik",
         "biotibbiyot",
         "dizayn"
@@ -1194,7 +1194,7 @@
       ],
       "tags": [
         "logistika",
-        "B2B",
+        "b2b",
         "bojxona",
         "eksport"
       ],
@@ -1239,8 +1239,8 @@
         "paxta",
         "tekstil",
         "dizayn",
-        "3D",
-        "B2B"
+        "3d",
+        "b2b"
       ],
       "problem": "Tikuvchilik fabrikalarida yangi kolleksiya yaratish uchun har bir modeldan 5–10 marta jismoniy namuna tikib, buyurtmachiga pochta orqali yuborilar edi. Bu juda ko‘p mato isrofi, vaqt va xarajat keltirib chiqarar edi.",
       "customer_discovery": "Seuldagi kompyuter grafikasi tadqiqotchilari mahalliy tikuv fabrikalariga borib, konstruktorlar 2D andazani (lekalo) kesib-tikish jarayonida ko‘p xato qilayotganini ko‘rdi va matoning egiluvchanligi hamda og‘irligini aniq hisoblovchi 3D fizik dvigatel yaratdi.",
@@ -1284,7 +1284,7 @@
         "neft_gaz",
         "energiya_tejamkor",
         "zavod",
-        "B2B"
+        "b2b"
       ],
       "problem": "Sement, po‘lat, kimyo va neft-gaz zavodlari atmosferaga katta hajmda CO2 chiqaradi. An’anaviy gaz tozalash minoralari esa ulkan maydon, ko‘p issiqlik energiyasi va millionlab dollar investitsiya talab qilar edi.",
       "customer_discovery": "IIT Kharagpur kimyo muhandisligi bitiruvchilari Aniruddha Sharma va Prateek Bumb Hindistondagi o‘rta kattalikdagi zavodlar bilan gaplashib, ular atrof-muhit talablaridan qo‘rqishini, lekin g‘arbning ulkan uskunalarini hovlisiga sig‘dira olmasligini aniqlashdi.",

@@ -17,7 +17,7 @@
   1. Muammo (*Problem*)
   2. Muammoni qanday topishgan? (*Customer Discovery*)
   3. Yechim va qanday ishlaydi
-  4. **Mahalliy sharoitga moslashtirish (AI maslahat)**
+  4. **G‘oya**
 - **1-bosishda A4 Handout (PDF / Print):** `window.print()` va `@media print` orqali dars uchun 1 varoqli tayyor tarqatma material
 
 ---

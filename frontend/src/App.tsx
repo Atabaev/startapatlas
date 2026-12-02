@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { AlertTriangle, Loader2, Sparkles } from "lucide-react";
 import { FilterPanel } from "./components/FilterPanel";
 import { Header } from "./components/Header";
+import { InstallAppButton } from "./components/InstallAppButton";
 import { Pagination } from "./components/Pagination";
 import { PrintHandout } from "./components/PrintHandout";
 import { StartupCard } from "./components/StartupCard";
@@ -376,10 +377,20 @@ export function App() {
       </main>
 
       <footer className="no-print border-t border-slate-200 bg-white py-4 mt-8">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-center sm:justify-between text-xs text-slate-500">
-          <span>
-            ADTI Startap Atlas • Andijon davlat texnika instituti Startaplar klubi
-          </span>
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+          <div className="flex items-center gap-2 text-center sm:text-left">
+            <img
+              src={`${import.meta.env.BASE_URL}logo-mark.png`}
+              alt=""
+              width={20}
+              height={20}
+              className="h-5 w-5 shrink-0 object-contain"
+            />
+            <span>
+              ADTI Startap Atlas • Andijon davlat texnika instituti Startaplar klubi
+            </span>
+          </div>
+          <InstallAppButton />
         </div>
       </footer>
 

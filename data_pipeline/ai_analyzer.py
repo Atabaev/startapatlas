@@ -68,7 +68,7 @@ class StartupExtraction(BaseModel):
         description="['bakalavr'], ['magistratura'] yoki ['bakalavr', 'magistratura']."
     )
     tags: list[str] = Field(
-        description="4-6 ta qisqa teg (panjara belgisiz, masalan: ['IoT', 'avto', 'B2B', 'arzon_yechim'])."
+        description="4-6 ta qisqa teg (panjara belgisiz va kichik harflarda, masalan: ['iot', 'avto', 'b2b', 'arzon_yechim'])."
     )
     problem: str = Field(
         description="1. Muammo (Problem): Qanday og‘riqli muammo bor edi? O‘zbek tilida 2-4 jumla."
@@ -80,7 +80,7 @@ class StartupExtraction(BaseModel):
         description="3. Yechim va Qanday ishlaydi: Oddiy va tushunarli tilda texnik/biznes mexanizmi. O‘zbek tilida 2-4 jumla."
     )
     andijan_adaptation: str = Field(
-        description="4. Mahalliy sharoitga moslashtirish (AI maslahat): Shu modelni O‘zbekiston va mahalliy bozor sharoitida qanday qo‘llash mumkin? O‘zbek tilida aniq amaliy g‘oya."
+        description="4. G‘oya: Shu modelni O‘zbekiston va mahalliy bozor sharoitida qanday qo‘llash mumkin? O‘zbek tilida aniq amaliy g‘oya."
     )
     stage: str = Field(
         default="launched",
@@ -220,7 +220,13 @@ def _normalize_record(
     }[region]
     startup_id = f"{region_prefix}-{slugify(extracted.name)}"
 
-    tags = [tag.lstrip("#").strip().replace(" ", "_") for tag in extracted.tags if tag.strip()][:6]
+    tags = list(
+        dict.fromkeys(
+            tag.lstrip("#").strip().replace(" ", "_").lower()
+            for tag in extracted.tags
+            if tag.strip()
+        )
+    )[:6]
     raw_official = str(raw_item.get("official_website", "")).strip()
     extracted_web = extracted.website.strip()
     website = ""

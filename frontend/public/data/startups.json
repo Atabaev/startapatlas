@@ -34,9 +34,9 @@
       "tags": [
         "avto",
         "logistika",
-        "GPS",
+        "gps",
         "mobil_ilova",
-        "B2C"
+        "b2c"
       ],
       "problem": "2010-yillarning o‘rtalarida Toshkent va boshqa shaharlarda taksi chaqirish asosan ko‘cha bo‘yida qo‘l ko‘tarib savdolashishga tayanar edi. Yo‘lovchilar uchun narx oldindan noma’lum, haydovchining manzili va xavfsizligi nazoratsiz, haydovchilar esa bo‘sh qaytish (bo‘sh yurish) tufayli yoqilg‘i va vaqt yo‘qotar edi.",
       "customer_discovery": "Asoschi Akmal Paiziev va jamoasi avvaliga mahalliy taksoparklar hamda oddiy haydovchilar bilan suhbatlashib, ularning kunlik daromadining katta qismi mijoz qidirib bo‘sh aylanishga ketishini aniqladi. Shuningdek, korporativ mijozlar (bank va ofislar) xodimlarning transport xarajatini qog‘oz cheklarsiz nazorat qila olmasligini payqashdi — shu tariqa B2B (korporativ taksi) talabi ham kashf qilindi.",
@@ -75,7 +75,7 @@
         "magistratura"
       ],
       "tags": [
-        "B2B",
+        "b2b",
         "retail",
         "avtomatlashtirish",
         "ombor",
@@ -118,9 +118,9 @@
         "magistratura"
       ],
       "tags": [
-        "B2B",
+        "b2b",
         "buxgalteriya",
-        "ERI",
+        "eri",
         "elektron_hujjat"
       ],
       "problem": "Korxonalar har bir yuk xati, schyot-faktura va shartnomani qog‘ozda chop etib, muhr bosib, pochta yoki kuryer orqali hamkorlarga yuborar edi. Hujjatlar yo‘qolishi, imzo kechikishi va soliq hisobotlaridagi xatolar buxgalterlarning haftalab vaqtini olar edi.",
@@ -161,10 +161,10 @@
       ],
       "tags": [
         "fintech",
-        "BNPL",
+        "bnpl",
         "halol_moliya",
         "scoring",
-        "B2C"
+        "b2c"
       ],
       "problem": "O‘zbekistonda aholining katta qismi foizli kreditlardan diniy sabablarga ko‘ra yoki murakkab bank hujjatlari tufayli foydalanmas edi. Boshqa tomondan, jamg‘armasi bor odamlar pulini inflyatsiyadan himoyalash uchun halol va shaffof investitsiya vositasi topa olmas edi.",
       "customer_discovery": "Asoschi Rustam Rahmatov bozor tadqiqoti davomida maishiy texnika do‘konlaridagi xaridorlar va kichik investorlar bilan suhbatlashib, mijozlar jarima (penya) yo‘q, shartlari oldindan ochiq bo‘lgan savdo-nasiya modeliga katta ehtiyoj sezishini aniqladi.",
@@ -204,9 +204,9 @@
         "magistratura"
       ],
       "tags": [
-        "IoT",
+        "iot",
         "biometrika",
-        "B2B",
+        "b2b",
         "avtomatlashtirish",
         "xavfsizlik"
       ],
@@ -248,7 +248,7 @@
       "tags": [
         "servis",
         "marketplace",
-        "B2C",
+        "b2c",
         "marketing"
       ],
       "problem": "Uy ta’mirlash, santexnika, elektrik yoki maishiy texnika tuzatish kerak bo‘lganda odamlar faqat tanish-bilishdan usta izlar, ularning avvalgi ishlari sifati va narxi haqida hech qanday kafolat yo‘q edi. Yaxshi ustalar esa doimiy mijoz oqimini topishda qiynalar edi.",
@@ -287,8 +287,8 @@
         "magistratura"
       ],
       "tags": [
-        "EdTech",
-        "AI",
+        "edtech",
+        "ai",
         "dasturlash",
         "o‘zbek_tili"
       ],
@@ -329,8 +329,8 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "MedTech",
+        "ai",
+        "medtech",
         "kompyuter_ko‘rishi",
         "diagnostika"
       ],
@@ -374,7 +374,7 @@
       "tags": [
         "avto",
         "kompyuter_ko‘rishi",
-        "IoT",
+        "iot",
         "xavfsizlik",
         "smart_city"
       ],
@@ -415,9 +415,9 @@
       ],
       "tags": [
         "fintech",
-        "BNPL",
+        "bnpl",
         "mobil_ilova",
-        "B2C"
+        "b2c"
       ],
       "problem": "Tojikiston va qo‘shni bozorlarda bank xizmatlari qog‘ozbozlikka to‘la, foiz stavkalari yuqori va aholining ko‘p qismi rasmiy kredit tarixiga ega bo‘lmagani uchun maishiy texnika yoki telefonni bo‘lib to‘lashga ololmas edi.",
       "customer_discovery": "Asoschilar Abdullo Qurbonov, Zuhursho Rahmatulloyev va Xofiz Shaxidi avvaliga Dushanbeda kichik mikromoliya tashkiloti ochib, mijozlar bilan bevosita ishlashdi. Ular odamlar bank filialiga borishdan cho‘chishini, lekin do‘konning o‘zida 15 daqiqada rasmiylashtiriladigan shaffof nasiyani bajonidil olishini aniqlashdi.",
@@ -499,7 +499,7 @@
       ],
       "tags": [
         "logistika",
-        "B2C",
+        "b2c",
         "kuryer",
         "arzon_yechim"
       ],
@@ -541,11 +541,11 @@
         "magistratura"
       ],
       "tags": [
-        "IoT",
+        "iot",
         "smart_city",
         "elektronika",
         "dizayn",
-        "B2B"
+        "b2b"
       ],
       "problem": "Shahar ko‘chalaridagi an’anaviy reklama bilbordlari energiya isrof qilar, shahar aholisiga foydali ma’lumot (tirbandlik, havo ifloslanishi, ob-havo, favqulodda ogohlantirish) bermas va reklama beruvchilar nechta odam ko‘rganini o‘lchay olmas edi.",
       "customer_discovery": "Asoschi Yana Shoy reklama agentliklari va shahar hokimiyati bilan suhbatlarda hokimiyat «ko‘chaga bezak emas, foydali infratuzilma kerak» deganini, brendlar esa «auditoriya statistikasi kerak» deganini eshitib, ikkalasini bitta IoT-qurilmada birlashtirdi.",
@@ -585,7 +585,7 @@
       ],
       "tags": [
         "obuna",
-        "B2C",
+        "b2c",
         "marketing",
         "mobil_ilova"
       ],
@@ -627,7 +627,7 @@
       ],
       "tags": [
         "agro",
-        "B2B",
+        "b2b",
         "logistika",
         "kimyo",
         "arzon_yechim"
@@ -671,12 +671,12 @@
         "magistratura"
       ],
       "tags": [
-        "IoT",
+        "iot",
         "zavod",
         "stanok",
-        "AI",
+        "ai",
         "xavfsizlik",
-        "B2B"
+        "b2b"
       ],
       "problem": "Ishlab chiqarish zavodlarida dvigatel, kompressor yoki podshipnik kutilmaganda ishdan chiqsa, butun liniya to‘xtab qolar va korxona soatiga minglab dollar zarar ko‘rar edi. Xorijiy diagnostika tizimlari esa o‘rnatish uchun kabel tortish va qimmat muhandis talab qilar edi.",
       "customer_discovery": "Yosh muhandislar Igor Marinelli va Gabriel Lameirinhas Braziliyadagi zavodlarda mexaniklar stanok ovozi va tebranishini qo‘l bilan ushlab tekshirib yurishini ko‘rib, «magnit bilan 1 daqiqada yopishadigan, simsiz sensor» yaratish g‘oyasini topishdi.",
@@ -715,11 +715,11 @@
         "magistratura"
       ],
       "tags": [
-        "IoT",
+        "iot",
         "robototexnika",
         "arzon_yechim",
         "agro",
-        "B2B"
+        "b2b"
       ],
       "problem": "Baliq xo‘jaliklarida xarajatning 70–80 foizini yem tashkil qiladi. Ishchilar yemni ko‘z bilan chamalab sochganda, ortiqcha yem suv tubiga cho‘kib suvni bulg‘ar va katta pul havoga uchar edi.",
       "customer_discovery": "Asoschi Gibran Huzaifah o‘zi baliq boqib bankrot bo‘lish arafasida yurganida hovuzdagi baliqlar qorni to‘yganda suv yuzasidagi tebranish va tovush o‘zgarishini payqadi. U arzon akustik/tebranish datchigini yem sochgichga ulab sinab ko‘rdi.",
@@ -760,8 +760,8 @@
       ],
       "tags": [
         "avto",
-        "EV",
-        "IoT",
+        "ev",
+        "iot",
         "transport",
         "quyosh_energiyasi"
       ],
@@ -850,7 +850,7 @@
         "traktor",
         "marketplace",
         "servis",
-        "B2B"
+        "b2b"
       ],
       "problem": "Qishloq fermerlari yangi yoki ishlatilgan traktor hamda kombayn sotib olayotganda texnik xususiyatlar, real narxlar va ehtiyot qismlar mavjudligi haqida ishonchli ma’lumot topolmay, dallollar qo‘lida aldanar edi.",
       "customer_discovery": "Asoschi Rajat Gupta oilaviy qishloq xo‘jaligi biznesida ishlab yurib, fermerlar ikkita traktor modelini taqqoslash uchun qo‘shni viloyatdagi dilerlarga borishga majbur bo‘lishini ko‘rdi va oddiy taqqoslash saytini ishga tushirdi.",
@@ -890,7 +890,7 @@
       ],
       "tags": [
         "logistika",
-        "B2B",
+        "b2b",
         "e-tijorat",
         "telegram_bot"
       ],
@@ -934,7 +934,7 @@
       ],
       "tags": [
         "quyosh_energiyasi",
-        "IoT",
+        "iot",
         "fintech",
         "arzon_yechim"
       ],
@@ -976,9 +976,9 @@
       ],
       "tags": [
         "fintech",
-        "API",
-        "B2B",
-        "SaaS"
+        "api",
+        "b2b",
+        "saas"
       ],
       "problem": "2010-yilda veb-saytga karta orqali to‘lov ulash uchun banklar bilan haftalab shartnoma qilish, murakkab merchant hisob ochish va eski XML interfeyslar bilan ishlashga haftalar ketar edi.",
       "customer_discovery": "Aka-uka Patrik va Jon Kollisonlar o‘zlarining avvalgi startaplarini yaratishda to‘lov tizimini ulashda shu qadar ko‘p qiynalishdiki, boshqa dasturchilardan so‘rab ko‘rib, hamma aynan shu byurokratiyadan to‘xtab qolayotganini aniqlashdi.",
@@ -1019,9 +1019,9 @@
       ],
       "tags": [
         "avtomatlashtirish",
-        "AI",
-        "RPA",
-        "B2B"
+        "ai",
+        "rpa",
+        "b2b"
       ],
       "problem": "Bank, zavod va logistika ofislarida xodimlar kuniga soatlab bir tizimdan (masalan, PDF schyot-fakturadan) ma’lumotni ko‘chirib, Excel yoki ERP dasturiga qo‘lda kiritar va ko‘p xato qilar edi.",
       "customer_discovery": "Buxarestda kichik autsorsing jamoasi sifatida boshlagan Daniel Dines mijozlar eski dasturlarni API yo‘qligi sababli yangilay olmasligini ko‘rdi. U «agar dastur inson kabi ekrandagi tugmalarni bosib ma’lumot ko‘chirsa-chi?» degan yechimni topdi.",
@@ -1064,7 +1064,7 @@
         "quyosh_energiyasi",
         "energetika",
         "elektronika",
-        "IoT"
+        "iot"
       ],
       "problem": "An’anaviy quyosh stansiyalarida barcha panellar bitta markaziy inverterga ketma-ket ulanar edi: agar bitta panelga soya tushsa yoki chang bossa, butun tizimning elektr ishlab chiqarishi keskin tushib ketar edi.",
       "customer_discovery": "Asoschilar Martin Fornage va Raghu Belur telekommunikatsiya qurilmalaridan chiqib, uy quyosh tizimlari o‘rnatuvchilari bilan gaplashganda, mijozlar «qaysi panel ishlamay qolganini bilib bo‘lmasligi va xavfli yuqori doimiy kuchlanish»dan shikoyat qilishganini aniqlashdi.",
@@ -1106,11 +1106,11 @@
       ],
       "tags": [
         "avto",
-        "IoT",
+        "iot",
         "logistika",
         "xavfsizlik",
-        "AI",
-        "B2B"
+        "ai",
+        "b2b"
       ],
       "problem": "Yirik yuk tashish va qurilish kompaniyalarida haydovchilar charchab uxlab qolishi, yoqilg‘i o‘g‘irlanishi, sovutkichli yukxonalarda harorat buzilishi va avariyalar tufayli millionlab zarar ko‘rilar edi.",
       "customer_discovery": "Meraki kompaniyasini sotgan Sanjit Bisvas va Jon Biket transport va zavod menejerlari bilan uchrashib, GPS-trekerlar allaqachon borligini, lekin «real vaqtdagi video-xavfsizlik va yoqilg‘i/haroratni yagona bulutda ko‘rish» yo‘qligini payqashdi.",
@@ -1151,7 +1151,7 @@
         "magistratura"
       ],
       "tags": [
-        "3D_print",
+        "3d_print",
         "materialshunoslik",
         "biotibbiyot",
         "dizayn"
@@ -1194,7 +1194,7 @@
       ],
       "tags": [
         "logistika",
-        "B2B",
+        "b2b",
         "bojxona",
         "eksport"
       ],
@@ -1239,8 +1239,8 @@
         "paxta",
         "tekstil",
         "dizayn",
-        "3D",
-        "B2B"
+        "3d",
+        "b2b"
       ],
       "problem": "Tikuvchilik fabrikalarida yangi kolleksiya yaratish uchun har bir modeldan 5–10 marta jismoniy namuna tikib, buyurtmachiga pochta orqali yuborilar edi. Bu juda ko‘p mato isrofi, vaqt va xarajat keltirib chiqarar edi.",
       "customer_discovery": "Seuldagi kompyuter grafikasi tadqiqotchilari mahalliy tikuv fabrikalariga borib, konstruktorlar 2D andazani (lekalo) kesib-tikish jarayonida ko‘p xato qilayotganini ko‘rdi va matoning egiluvchanligi hamda og‘irligini aniq hisoblovchi 3D fizik dvigatel yaratdi.",
@@ -1284,7 +1284,7 @@
         "neft_gaz",
         "energiya_tejamkor",
         "zavod",
-        "B2B"
+        "b2b"
       ],
       "problem": "Sement, po‘lat, kimyo va neft-gaz zavodlari atmosferaga katta hajmda CO2 chiqaradi. An’anaviy gaz tozalash minoralari esa ulkan maydon, ko‘p issiqlik energiyasi va millionlab dollar investitsiya talab qilar edi.",
       "customer_discovery": "IIT Kharagpur kimyo muhandisligi bitiruvchilari Aniruddha Sharma va Prateek Bumb Hindistondagi o‘rta kattalikdagi zavodlar bilan gaplashib, ular atrof-muhit talablaridan qo‘rqishini, lekin g‘arbning ulkan uskunalarini hovlisiga sig‘dira olmasligini aniqlashdi.",
@@ -1322,11 +1322,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Veb-servis",
-        "SaaS",
-        "B2B",
-        "Yuridik"
+        "sun’iy_intellekt",
+        "veb-servis",
+        "saas",
+        "b2b",
+        "yuridik"
       ],
       "problem": "O‘zbekiston qonunchiligi tez-tez o‘zgaradi va me'yoriy hujjatlar ko‘p vaqtni talab qiladi. Tadbirkorlar, buxgalterlar va yuristlar kerakli huquqiy normalarni topish, shartnoma tuzish hamda xavflarni aniqlashda qiyinchiliklarga duch kelishadi.",
       "customer_discovery": "Asoschilar kundalik biznes jarayonlari va yuridik hujjatlar bilan ishlashda qonunchilik bazasidan kerakli ma'lumotlarni qidirish qanchalik ko‘p vaqt olishini shaxsan kuzatib, ushbu muammoni hal qilishga qaror qilishgan.",
@@ -1365,11 +1365,11 @@
         "magistratura"
       ],
       "tags": [
-        "B2B",
-        "Marketpleys",
-        "Mobil_ilova",
-        "Elektron_tijorat",
-        "Xalqaro_bozor"
+        "b2b",
+        "marketpleys",
+        "mobil_ilova",
+        "elektron_tijorat",
+        "xalqaro_bozor"
       ],
       "problem": "Xorijlik xaridorlar O‘zbekiston to‘qimachilik va mato ishlab chiqaruvchilarini topishda qiyinchilikka duch kelishadi. O‘z navbatida, mahalliy kichik va o‘rta to‘qimachilik korxonalari ham xalqaro bozorga chiqish uchun yetarli marketing resurslari va aloqa kanallariga ega emas.",
       "customer_discovery": "Loyihaning asoschisi Shohruh Qayumov Turkiyada xomashyo va yetkazib beruvchilarni qidirib yurgan paytida to‘qimachilik bozorida shaffof va yagona raqamli ma'lumotlar bazasi yo‘qligini o‘z boshidan kechirib payqagan.",
@@ -1406,11 +1406,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Veb-servis",
-        "Kichik_biznes_uchun",
-        "Ijtimoiy_ta’sir",
-        "Fintech"
+        "sun’iy_intellekt",
+        "veb-servis",
+        "kichik_biznes_uchun",
+        "ijtimoiy_ta’sir",
+        "fintech"
       ],
       "problem": "Xalqaro grantlarni topish, ularning murakkab talablariga moslikni baholash va donorlar talab qiladigan formatda ariza yozish juda murakkab hamda ko‘p vaqt talab qiladi. Ayniqsa, tajribasiz yosh tadbirkorlar va izlanuvchilar ingliz tilini bilmaslik yoki byurokratik jarayonlar tufayli moliyalashtirish imkoniyatlaridan mahrum bo‘lishadi.",
       "customer_discovery": "Asoschilar o‘zlarining shaxsiy grant yutishga bo‘lgan urinishlari va boshqa yosh startapchilarning moliyalashtirish topishdagi qiynchiliklarini kuzatish jarayonida bu muammoni aniqlashgan. Ko‘plab istiqbolli g‘oyalar faqatgina to‘g‘ri ariza yoza olmagani uchun moliyasiz qolayotgani ularni ushbu platformani yaratishga undagan.",
@@ -1447,11 +1447,11 @@
         "magistratura"
       ],
       "tags": [
-        "Telegram_bot",
-        "SaaS",
-        "B2B",
-        "Ish_qidirish",
-        "HR"
+        "telegram_bot",
+        "saas",
+        "b2b",
+        "ish_qidirish",
+        "hr"
       ],
       "problem": "Kompaniyalar ommaviy ishga yollash jarayonida yuzlab bir xil savollarni va nomzodlarni qo‘lda qayta ishlashga majbur bo‘ladi. Natijada vaqt behuda ketadi va nomzodlar bazasi turli jadvallarda tarqoq holatda qolib ketadi.",
       "customer_discovery": "Asoschisi Abrorbek Sharipov yirik kompaniyada ishlab yurgan paytida ommaviy kadrlar yollash jarayonidagi qiyinchiliklar va qog‘ozbozlikni o‘z ko‘zi bilan ko‘rib, bu jarayonni raqamlashtirish zarurligini payqagan.",
@@ -1490,11 +1490,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "Marketpleys",
-        "B2C",
-        "Yetkazib_berish",
-        "Sog_liqni_saqlash"
+        "mobil_ilova",
+        "marketpleys",
+        "b2c",
+        "yetkazib_berish",
+        "sog_liqni_saqlash"
       ],
       "problem": "Kerakli dori-darmonni topish uchun turli dorixonalarni birma-bir chetlab chiqish yoki qo'ng'iroq qilish talab etiladi. Shahar bo'ylab narxlarning turlicha bo'lishi va vaqt sarflanishi bemorlar uchun katta noqulaylik tug'diradi.",
       "customer_discovery": "Asoschilar kundalik hayotda kerakli dori vositalarini izlash va ularning narxini taqqoslash jarayoni juda murakkab hamda vaqt talab qilishini shaxsiy tajribada ko'rib, ushbu jarayonni raqamlashtirish g'oyasiga kelishgan.",
@@ -1531,11 +1531,11 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "CRM",
-        "Kichik_biznes_uchun",
-        "Avtomatlashtirish"
+        "saas",
+        "b2b",
+        "crm",
+        "kichik_biznes_uchun",
+        "avtomatlashtirish"
       ],
       "problem": "Tashqi xizmat ko‘rsatuvchi kompaniyalarda mijozlar murojaatlari Telegram guruhlari, qog‘oz daftarlar va tarqoq jadvallarda saqlanadi. Natijada brigadalarning qayerdaligi, naqd pul harakati va xodimlarning oylik maoshini hisoblash jarayoni juda murakkablashib ketadi.",
       "customer_discovery": "Asoschilar dezinfeksiya, klining va kurerlik kabi tashqi xizmat ko‘rsatuvchi kichik biznes egalari duch keladigan tartibsizlik va nazoratsizlikni o‘rganish jarayonida ushbu muammoni aniqlashgan.",
@@ -1574,10 +1574,10 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "CRM",
-        "HR",
+        "saas",
+        "b2b",
+        "crm",
+        "hr",
         "avtomatlashtirish"
       ],
       "problem": "O‘quv markazlari va xizmat ko‘rsatish kompaniyalarida mijozlar ariza jarayoni, xodimlar boshqaruvi va moliyaviy hisob-kitoblar ko‘pincha tartibsiz holda Excel jadvallari hamda o‘nlab Telegram chatlarida olib boriladi. Bu esa filiallardagi real vaziyatni kuzatish va biznesni samarali boshqarishda jiddiy qiyinchiliklarni keltirib chiqaradi.",
@@ -1615,11 +1615,11 @@
         "magistratura"
       ],
       "tags": [
-        "Suniy_intellekt",
-        "SaaS",
-        "B2B",
-        "Dataset",
-        "Xalqaro_bozor"
+        "suniy_intellekt",
+        "saas",
+        "b2b",
+        "dataset",
+        "xalqaro_bozor"
       ],
       "problem": "Sun’iy intellekt jamoalari o‘z modellarini o‘qitish uchun kerakli katta hajmdagi ma’lumotlarni qo‘lda belgilashga haddan tashqari ko‘p vaqt va mablag‘ sarflaydi. Shuningdek, sifat nazorati va ma’lumotlarni versiyalash jarayonlari turlicha tarqoq vositalarda olib borilgani sababli samaradorlik past bo‘ladi.",
       "customer_discovery": "Asoschilar sun’iy intellekt va mashinali o‘qitish modellarini yaratish jarayonida ma’lumotlarni tayyorlash bosqichi juda ko‘p resurs talab qilishini o‘zlarining xalqaro tajribasida ko‘rib, bu jarayonni avtomatlashtirish zarurligini payqashgan va Toshkentdan turib global bozor uchun ushbu platformaga asos solishgan.",
@@ -1657,11 +1657,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Veb-servis",
-        "B2B",
-        "B2C",
-        "Xalqaro_bozor"
+        "sun’iy_intellekt",
+        "veb-servis",
+        "b2b",
+        "b2c",
+        "xalqaro_bozor"
       ],
       "problem": "Mashhur xalqaro tarjima tizimlari o‘zbek va boshqa turkiy tillarning grammatik xususiyatlari, o‘ziga xos dialektlari hamda iboralarini yaxshi tushunmaydi. Natijada qilingan tarjimalar sifatsiz chiqadi va matn ma'nosi buzilib ketadi, chunki bu tillar uchun o‘qitish ma’lumotlari bazasi yetarli emas.",
       "customer_discovery": "Asoschilar (Tahrirchi jamoasi) avval o‘zbek tilida imlo va grammatikani tekshiruvchi servisni yaratish jarayonida foydalanuvchilarning professional va sifatli tarjima vositalariga bo‘lgan keskin ehtiyojini payqashgan. O‘zbekiston va mintaqadagi davlat idoralari hamda xususiy kompaniyalar uchun hujjatlarni turkiy tillar o‘rtasida tarjima qilish katta muammo ekanini ko‘rib, ushbu startapga asos solishgan.",
@@ -1699,11 +1699,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "SaaS",
-        "Marketpleys",
-        "B2B",
-        "Xalqaro_bozor"
+        "mobil_ilova",
+        "saas",
+        "marketpleys",
+        "b2b",
+        "xalqaro_bozor"
       ],
       "problem": "Restoranlar, supermarketlar va chakana savdo tarmoqlari o‘zlarining shaxsiy internet-do‘koni yoki mobil ilovasini yaratish uchun yuz minglab dollar sarflashga majbur bo‘lishadi. Bunday tizimlarni mahalliy to‘lov tizimlari, kassa dasturlari (iiko, Billz, 1C) va yetkazib berish xizmatlari bilan integratsiya qilish texnik jihatdan juda murakkab va qimmatga tushadi.",
       "customer_discovery": "Asoschilar kichik va o‘rta biznes egalari, shuningdek, umumiy ovqatlanish shoxobchalari o‘zlarining raqamli savdo kanallarini yo‘lga qo‘yishda duch keladigan qiyinchiliklar, yuqori xarajatlar hamda mahalliy dasturiy ta'minotlar bilan bog‘lanishdagi to‘siqlarni o‘rganish jarayonida ushbu bozor ehtiyojini aniqlashgan.",
@@ -1742,11 +1742,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Mobil_ilova",
-        "B2C",
-        "Onlayn_ta’lim",
-        "Xalqaro_bozor"
+        "sun’iy_intellekt",
+        "mobil_ilova",
+        "b2c",
+        "onlayn_ta’lim",
+        "xalqaro_bozor"
       ],
       "problem": "Xalqaro SAT va ACT imtihonlariga tayyorlanish uchun repetitorlar juda qimmat turadi. Anʼanaviy oʻquv kurslari esa har bir oʻquvchining shaxsiy imkoniyatlari va zaif tomonlarini individual hisobga olmagan holda umumiy dastur asosida dars oʻtadi.",
       "customer_discovery": "Asoschilar avvalroq oflayn 'SAT Makon' tayyorlov kurslarini yuritib kelishgan va jarayonda oʻquvchilarning individual ehtiyojlarini qondirish qiyinligini hamda repetitorlik xizmatlari barchaga birdek moliyaviy jihatdan toʻgʻri kelmasligini oʻz tajribalaridan kelib chiqib aniqlashgan.",
@@ -1785,11 +1785,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Telegram_bot",
-        "Mobil_ilova",
-        "B2C",
-        "FinTech"
+        "sun’iy_intellekt",
+        "telegram_bot",
+        "mobil_ilova",
+        "b2c",
+        "fintech"
       ],
       "problem": "Ko‘pchilik fuqarolar o‘z xarajatlarini doimiy ravishda hisoblab bormaydi, chunki har bir xaridni ilovaga qo‘lda yozib chiqish juda zerikarli va vaqt oladi. Xorijiy moliyaviy ilovalar esa O‘zbekistonning Uzcard va Humo kartalari hamda milliy valyuta — so‘m bilan ishlamaydi.",
       "customer_discovery": "Asoschilar kundalik hayotda kichik xaridlarni nazorat qilish qiyinligini va mavjud global ilovalar mahalliy bank infratuzilmasiga mos kelmasligini o‘z shaxsiy tajribalarida payqab, ushbu muammoni hal qilishga qaror qilishgan.",
@@ -1826,11 +1826,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Ma’lumotlar_tahlili",
-        "Qurilmalar",
-        "B2B",
-        "Xalqaro_bozor"
+        "sun’iy_intellekt",
+        "ma’lumotlar_tahlili",
+        "qurilmalar",
+        "b2b",
+        "xalqaro_bozor"
       ],
       "problem": "An’anaviy savdo hisobotlari faqat xaridni amalga oshirgan mijozlarni ko‘rsatadi, biroq do‘konga kirib hech narsa sotib olmasdan chiqib ketgan potensial xaridorlar oqimi hisobga olinmaydi. Shu sababli do‘konlardagi savdo pasayishining haqiqiy sabablari va xodimlar samaradorligi yashirin qoladi.",
       "customer_discovery": "Asoschilar chakana savdo tarmoqlaridagi do‘kon egalari va menejerlarining mijozlar trafigini o‘lchashda va savdo konversiyasini hisoblashda aniq raqamli ma’lumotlar yetishmasligidan aziyat chekayotganini kuzatishgan va shu ehtiyojdan kelib chiqib loyihani boshlashgan.",
@@ -1869,11 +1869,11 @@
         "magistratura"
       ],
       "tags": [
-        "Veb-servis",
-        "SaaS",
-        "B2B",
-        "B2G",
-        "Gidravlika"
+        "veb-servis",
+        "saas",
+        "b2b",
+        "b2g",
+        "gidravlika"
       ],
       "problem": "Suv ta’minoti tarmoqlarini modellashtirish va hisob-kitob qilish uchun qimmatbaho, o‘rnatish va boshqarish murakkab bo‘lgan og‘ir desktop dasturlari talab etiladi. Muhandislik jamoalari o‘rtasida ma’lumot almashish, natijalarni ulashish va turli ish rejimlarini tezkor solishtirishda qiyinchiliklar mavjud.",
       "customer_discovery": "Asoschilar suv ta’minoti va muhandislik infratuzilmasi bilan ishlash jarayonida mavjud dasturiy ta’minotlar eskirgani, kuchli kompyuter talab qilishi va jamoaviy ishlash imkoniyati yo‘qligini ko‘rib, bulutli va brauzerga asoslangan yechim yaratish g‘oyasiga kelishgan.",
@@ -1909,11 +1909,11 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "CRM",
-        "HealthTech",
-        "ERP"
+        "saas",
+        "b2b",
+        "crm",
+        "healthtech",
+        "erp"
       ],
       "problem": "O‘zbekistondagi xususiy klinikalarda qabulxona, shifokorlar, laboratoriya, kassa va apteka alohida dasturlarda yoki qog‘ozda yuritiladi. Bu esa ma'lumotlarning takroriy kiritilishiga, navbatlar ko'payishiga va rahbariyat moliyaviy holatni faqat oy oxirida bilib olishiga olib keladi.",
       "customer_discovery": "Asoschilar tibbiyot muassasalaridagi ichki jarayonlarni kuzatish davomida xodimlar va bemorlar duch keladigan qog‘ozbozlik hamda ma'lumotlar bazasining parokandaligini o'rganib chiqib, yagona avtomatlashtirilgan boshqaruv tizimiga ehtiyoj borligini aniqlashgan.",
@@ -1951,11 +1951,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2C",
-        "Sog‘liqni_saqlash",
-        "Kontent",
-        "Ayollar_salomatligi"
+        "mobil_ilova",
+        "b2c",
+        "sog‘liqni_saqlash",
+        "kontent",
+        "ayollar_salomatligi"
       ],
       "problem": "Homiladorlik va chaqaloq parvarishi bo‘yicha ishonchli, ilmiy asoslangan ma’lumotlar o‘zbek tilida juda kam. Mavjud xalqaro mobil ilovalar esa o‘zbek tilini qo‘llab-quvvatlamaydi va mahalliy shifokorlar tavsiyalarini o‘z ichiga olmaydi.",
       "customer_discovery": "Asoschilar O‘zbekistonda ayollar va yosh onalar o‘z salomatligini kuzatishda va bolalar parvarishida til to‘sig‘iga duch kelishayotganini, shuningdek, ishonchli tibbiy maslahat olishda qiyinchiliklar borligini o‘rganib chiqib, ushbu ilovani yaratishgan.",
@@ -1993,11 +1993,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "Veb-servis",
-        "B2C",
-        "Ish_qidirish",
-        "Marketpleys"
+        "mobil_ilova",
+        "veb-servis",
+        "b2c",
+        "ish_qidirish",
+        "marketpleys"
       ],
       "problem": "Ommaviy kasblar (sotuvchi, kassir, oshpaz va hokazo) bo‘yicha ish qidirayotgan fuqarolar vakansiyalarni Telegram kanallari va turli tartibsiz e’lon saytlarida qidirishga majbur bo‘lishadi. Ish beruvchilar esa ko‘p sonli nomzodlar orasidan o‘zlariga mos mutaxassislarni tez va samarali saralab ola olmaydi, bu esa yollash jarayonini cho‘zib yuboradi.",
       "customer_discovery": "Loyihani yaratgan Jobster.hr jamoasi O‘zbekistonda kadrlar bozori va ommaviy yollash jarayonlaridagi qiyinchiliklarni o‘rganish davomida ish beruvchilar va ish izlovchilar o‘rtasidagi tezkor aloqa yetishmasligini payqagan. Shuningdek, ular o‘zlarining avvalgi rekruting tajribalariga tayanib, oddiy xodimlar uchun maxsus mobil platforma zarurligini aniqlashgan.",
@@ -2034,10 +2034,10 @@
         "magistratura"
       ],
       "tags": [
-        "Telegram_bot",
-        "Mobil_ilova",
-        "B2C",
-        "Tibbiy_xizmatlar",
+        "telegram_bot",
+        "mobil_ilova",
+        "b2c",
+        "tibbiy_xizmatlar",
         "arzon_yechim"
       ],
       "problem": "Kerakli dorini topish uchun bemorlar yoki ularning yaqinlari bir nechta dorixonani piyoda aylanib chiqishga yoki har biriga alohida qo‘ng‘iroq qilishga majbur bo‘lishadi. Bundan tashqari, dorilarning narxi har xil dorixonada turlicha bo‘lib, bu ortiqcha vaqt va mablag‘ sarfiga olib keladi.",
@@ -2076,11 +2076,11 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "Buxgalteriya",
-        "EDO",
-        "API"
+        "saas",
+        "b2b",
+        "buxgalteriya",
+        "edo",
+        "api"
       ],
       "problem": "Qog‘oz hujjatlarni kontragentlarga pochta yoki kuryer orqali yuborish juda sekin va qimmatga tushadi. Shuningdek, minglab qog‘oz hujjatlarni saqlash, arxivlash va kerak paytda topish og‘ir logistik muammolarni keltirib chiqaradi.",
       "customer_discovery": "Asoschilar biznes yuritish jarayonida har oy minglab qog‘oz shartnomalar, dalolatnomalar va hisobvaraq-fakturalarni imzolash uchun qancha vaqt, qog‘oz va kuryer xizmati sarflanayotganini tahlil qilishgan va qog‘ozbozlikka asoslangan buxgalteriya jarayonlarini to‘liq raqamlashtirish zarurligini sezishgan.",
@@ -2116,11 +2116,11 @@
         "magistratura"
       ],
       "tags": [
-        "B2C",
-        "Bolalar_uchun",
-        "Ta'lim",
-        "Robototexnika",
-        "Dasturlash"
+        "b2c",
+        "bolalar_uchun",
+        "ta'lim",
+        "robototexnika",
+        "dasturlash"
       ],
       "problem": "Maktab ta'lim dasturlarida bolalarga zamonaviy IT ko‘nikmalari, dasturlash va robototexnikani yoshiga mos, qiziqarli hamda amaliy tarzda chuqur o‘rgatadigan zamonaviy muassasalar yetishmaydi.",
       "customer_discovery": "Asoschilar bolalarning bo‘sh vaqtini foydali o‘tkazish va kelajakdagi talab yuqori bo‘lgan kasblarga erta yoshdan yo‘naltirish zaruriyatini ko‘rib, ushbu loyihaga asos solishgan.",
@@ -2156,11 +2156,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Veb-servis",
-        "B2C",
-        "Kontent",
-        "EdTech"
+        "sun’iy_intellekt",
+        "veb-servis",
+        "b2c",
+        "kontent",
+        "edtech"
       ],
       "problem": "O‘qituvchilar har bir darsga taqdimot, tarqatma material, krossvord va nazorat ishlarini noldan tayyorlashga juda ko‘p vaqt sarflaydi. Shuningdek, o‘zbek tilidagi sifatli, DTS talablariga mos tayyor raqamli resurslar yetishmaydi.",
       "customer_discovery": "Asoschilar maktab o‘qituvchilarining kundalik ish jarayoni, dars tayyorlashga sarflaydigan ko‘p soatlik vaqti va metodik materiallar taqchilligini kuzatish davomida ushbu muammoni aniqlagan.",
@@ -2198,12 +2198,12 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Mobil_ilova",
-        "B2C",
-        "To‘lovlar",
-        "Kreditlash",
-        "Neobank"
+        "fintech",
+        "mobil_ilova",
+        "b2c",
+        "to‘lovlar",
+        "kreditlash",
+        "neobank"
       ],
       "problem": "An'anaviy banklardan karta yoki kredit olish uchun mijozlar ko‘pincha filialga borishga, uzun navbatlarda turishga va ortiqcha qog‘ozbozlik bilan shug‘ullanishga majbur bo‘ladilar. Shuningdek, mavjud bank xizmatlarining shartlari va yashirin komissiyalari ko'pincha tushunarsiz bo'ladi.",
       "customer_discovery": "Asoschilar O‘zbekiston va boshqa rivojlanayotgan bozorlarda bank xizmatlarini raqamlashtirish darajasini o'rganib, aholining kundalik moliyaviy amaliyotlarini tezkor va masofadan hal qilishga bo'lgan yuqori ehtiyojini payqashgan.",
@@ -2239,11 +2239,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Mobil_ilova",
-        "B2C",
-        "Tibbiy_xizmatlar",
-        "Sog'liqni_saqlash"
+        "sun’iy_intellekt",
+        "mobil_ilova",
+        "b2c",
+        "tibbiy_xizmatlar",
+        "sog'liqni_saqlash"
       ],
       "problem": "Ayollar o'z salomatligi bilan bog'liq savollarga javobni internetning turli tarqoq manbalari, ijtimoiy tarmoqlar yoki ishonchsiz maslahatlardan izlashga majbur bo'ladilar. Mavjud ma'lumotlar ko'pincha o'zbek tilida emas yoki ilmiy asoslanmagan.",
       "customer_discovery": "Asoschilar ayollar duch keladigan tibbiy ma'lumot yetishmovchiligi va konsultatsiya olishdagi qiyinchiliklarni o'z tajribasi hamda jamiyatdagi ehtiyojlardan kelib chiqib aniqlashgan.",
@@ -2281,10 +2281,10 @@
         "magistratura"
       ],
       "tags": [
-        "Veb-servis",
-        "Marketpleys",
-        "B2C",
-        "Ta'lim",
+        "veb-servis",
+        "marketpleys",
+        "b2c",
+        "ta'lim",
         "arzon_yechim"
       ],
       "problem": "Abituriyentlar universitetlar, yo‘nalishlar, kontrakt miqdorlari va grantlar haqidagi ma'lumotlarni turli xil tarqoq sayt va ijtimoiy tarmoq kanallaridan qiyinchilik bilan yig'ishadi. Shuningdek, har bir OTMga hujjat topshirish jarayoni vaqt talab qiladi va shaffof emas.",
@@ -2322,11 +2322,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "SaaS",
-        "B2B",
-        "CRM",
-        "EdTech"
+        "sun’iy_intellekt",
+        "saas",
+        "b2b",
+        "crm",
+        "edtech"
       ],
       "problem": "O‘quv markazlari lidlar, davomat va to‘lovlarni turli xil tarqoq jadvallar hamda messenjerlarda yuritishadi. Buning oqibatida potensial mijozlar murojaatlari yo‘qoladi, to‘lovlar o‘z vaqtida yig‘ilmaydi va ota-onalar bilan aloqa qo‘lda amalga oshirilgani sababli ko‘p vaqt yo‘qotiladi.",
       "customer_discovery": "Asoschilar o‘quv markazlari va o‘quv kurslari faoliyatini yaqindan kuzatib, ma'muriyatning kundalik operatsion jarayonlarda qog‘ozbozlik va tartibsizlikka duch kelishini payqashgan hamda mavjud xorijiy CRM tizimlari mahalliy bozor talablariga to‘liq mos kelmasligini aniqlashgan.",
@@ -2364,10 +2364,10 @@
         "magistratura"
       ],
       "tags": [
-        "Veb-servis",
-        "Marketpleys",
-        "B2C",
-        "Kichik_biznes_uchun"
+        "veb-servis",
+        "marketpleys",
+        "b2c",
+        "kichik_biznes_uchun"
       ],
       "problem": "Go‘zallik ustalari o‘z mijozlarini asosan tartibsiz ravishda Instagram va Telegram orqali izlaydi. Mijozlar uchun esa ishlari va sharhlari ishonchli bo‘lgan ustani topish, narxlarni solishtirish hamda qulay vaqtda navbatga yozilish juda qiyin va vaqt talab qiladi.",
       "customer_discovery": "Asoschilar shaxsiy tajribada go‘zallik salonlari va xususiy ustalarni topishdagi qiyinchiliklarga duch kelishgan. Ijtimoiy tarmoqlardagi tarqoq ma'lumotlar va bo'sh vaqtlarni aniqlashdagi noqulayliklarni ko'rib, yagona raqamli platforma yaratish g'oyasini ilgari surishgan.",
@@ -2404,11 +2404,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "SaaS",
-        "B2B",
-        "CRM",
-        "Xalqaro_bozor"
+        "mobil_ilova",
+        "saas",
+        "b2b",
+        "crm",
+        "xalqaro_bozor"
       ],
       "problem": "O‘quv markazlari va ta’lim muassasalarida o‘quvchilar ro‘yxati, guruhlar, davomat hamda to‘lovlar asosan qog‘oz daftarlarda yoki tartibsiz jadvallarda yuritiladi. Bu esa lidlarning yo‘qolishiga, qarzdorlarni va o‘qituvchilarning oylik ish haqini hisoblash jarayonida ko‘p vaqt yo‘qotilishiga sabab bo‘ladi.",
       "customer_discovery": "Asoschilar Jahongir Po‘latov (Cambridge Learning Centre rahbari) va Ruslan Yuldashev (Yandex edtech dasturchisi) ta’lim sohasidagi boshqaruv jarayonlarida qog‘ozbozlik va nazorat yetishmasligi muammosini o‘zlarining kundalik amaliy tajribasida yaqqol ko‘rib, buni raqamlashtirish zarurligini aniqlashgan.",
@@ -2446,11 +2446,11 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "Kichik_biznes_uchun",
-        "Kreditlash",
-        "CRM_va_savdo"
+        "saas",
+        "b2b",
+        "kichik_biznes_uchun",
+        "kreditlash",
+        "crm_va_savdo"
       ],
       "problem": "Nasiyaga savdo qiluvchi kichik do‘konlar va chakana savdo korxonalari mijozlar shartnomalari, to‘lov jadvallari hamda qarzdorliklarni qo‘lda yoki daftarlarda yuritadi. Bu esa to‘lovlarning muddatidan o‘tib ketishiga, xaridorlarning to‘lov intizomini oldindan baholab bo‘lmasligiga va moliyaviy yo‘qotishlarga olib keladi.",
       "customer_discovery": "Asoschilar an'anaviy bozorlar va kichik do‘konlardagi savdo jarayonlarini kuzatish davomida tadbirkorlar nasiyaga berilgan pullarni undirishda va mijozlar ishonchliligini tekshirishda katta qiyinchiliklarga duch kelishini payqashgan.",
@@ -2487,11 +2487,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "Marketpleys",
-        "B2C",
-        "Yetkazib_berish",
-        "Elektron_tijorat"
+        "mobil_ilova",
+        "marketpleys",
+        "b2c",
+        "yetkazib_berish",
+        "elektron_tijorat"
       ],
       "problem": "Gul do‘konlari savdosi ko‘pincha Instagram va Telegram orqali tartibsiz olib boriladi. Xaridorlar uchun turli do‘konlarning narxlari va buket turlarini solishtirish, sifatiga ishonch hosil qilish hamda yetkazib berish vaqtini aniq rejalashtirish qiyinchilik tug‘dirardi.",
       "customer_discovery": "Asoschilar (Prezident maktabi bitiruvchilari) avvalgi chipta xizmatlarini yaratish jarayonida mahalliy xizmat ko‘rsatish va elektron tijorat sohasidagi bo‘shliqlarni tahlil qilishgan. Ular gul bozorida mijozlar duch keladigan ishonchsizlik va noqulayliklarni yaqindan kuzatib, ushbu marketpleys g‘oyasini topishgan.",
@@ -2530,11 +2530,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "Marketpleys",
-        "B2C",
-        "Yetkazib_berish",
-        "IT"
+        "mobil_ilova",
+        "marketpleys",
+        "b2c",
+        "yetkazib_berish",
+        "it"
       ],
       "problem": "Viloyat markazlari va tumanlarda aholi umumiy ovqatlanish shoxobchalaridan taom buyurtma qilish uchun har bir maskanga alohida qo‘ng‘iroq qilishga majbur bo‘lardi. Menyuni solishtirish, narxlar va yetkazib berish vaqtini aniqlash qiyinligi mijozlar va tadbirkorlar uchun katta noqulaylik tug‘dirar edi.",
       "customer_discovery": "Asoschilar viloyat shaharlarida restoran va kafelarning onlayn buyurtma qabul qilish tizimi yetishmasligini, mijozlar va muassasalar o‘rtasida yagona raqamli aloqa ko‘prigi yo‘qligini shaxsiy tajribada ko‘rib, hududiy bozor ehtiyojidan kelib chiqib bu xizmatni yaratishgan.",
@@ -2572,11 +2572,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "Marketpleys",
-        "B2C",
-        "B2B",
-        "Avtotransport"
+        "mobil_ilova",
+        "marketpleys",
+        "b2c",
+        "b2b",
+        "avtotransport"
       ],
       "problem": "Avtomobil xaridori e'lonlar, diler narxlari, bank takliflari va mashina tarixini turli xil tarqoq manbalardan izlashga majbur bo'ladi. Sotuvchilar va dilerlar esa o'z mijozlari uchun ishonchli hamda yagona savdo kanalini topishda qiyinchiliklarga duch kelishadi.",
       "customer_discovery": "Asoschilar o'zlarining shaxsiy avtomobil oldi-sotdi jarayonida duch kelgan vaqt yo'qotishlari, shaffof bo'lmagan bozor narxlari hamda avtohisobotlarni tekshirishdagi qiyinchiliklarni tahlil qilishgan holda ushbu muammoni aniqlashgan.",
@@ -2613,11 +2613,11 @@
         "magistratura"
       ],
       "tags": [
-        "Logistika",
-        "B2B",
-        "Yetkazib_berish",
-        "Fulfillment",
-        "Veb-servis"
+        "logistika",
+        "b2b",
+        "yetkazib_berish",
+        "fulfillment",
+        "veb-servis"
       ],
       "problem": "Internet-do‘konlar va tadbirkorlarga butun O‘zbekiston hududi bo‘ylab buyurtmalarni tez, xavfsiz va to‘liq kuzatiladigan tarzda yetkazib berish, shuningdek, qaytarish jarayonlarini boshqarish murakkablik tug‘diradi.",
       "customer_discovery": "Asoschilar elektron tijorat va internet-do‘konlar rivojlanib borayotgan bir paytda mamlakat bo‘ylab yagona va tezkor logistika tarmog‘i, shuningdek, sifatli ombor xizmatlariga (fulfilment) bo‘lgan ehtiyoj yuqoriligini payqab, ushbu loyihaga asos solishgan.",
@@ -2655,11 +2655,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2B",
-        "CRM",
-        "Gamifikatsiya",
-        "Ta'lim"
+        "mobil_ilova",
+        "b2b",
+        "crm",
+        "gamifikatsiya",
+        "ta'lim"
       ],
       "problem": "O‘quv markazlarida o‘quvchilar uy vazifasini o‘z vaqtida bajarmaydi, darsga kech qoladi, to‘lovlar doimiy kechikib keladi. Ota-onalar bilan aloqa yetishmaydi, ma'muriyat esa dars jadvallari va hisobotlarni qo‘lda yuritishga ko‘p vaqt yo‘qotadi.",
       "customer_discovery": "Asoschilar ta'lim markazlaridagi kundalik tartibsizlikni, ma'muriy ishlarning ko‘pligini va o‘quvchilarda motivatsiya yetishmasligini o‘zlari ta'lim sohasida ishlagan paytda kuzatib, ushbu jarayonlarni to‘liq avtomatlashtirish zarurligini tushunishgan.",
@@ -2695,11 +2695,11 @@
         "magistratura"
       ],
       "tags": [
-        "B2C",
-        "Onlayn_ta'lim",
-        "Bolalar_uchun",
-        "Xalqaro_bozor",
-        "EdTech"
+        "b2c",
+        "onlayn_ta'lim",
+        "bolalar_uchun",
+        "xalqaro_bozor",
+        "edtech"
       ],
       "problem": "Xorijda yashovchi o‘zbek oilalariga o‘z farzandlari uchun sifatli, tizimli va milliy o‘zligini ham saqlab qolgan holda qo‘shimcha ta’lim topish katta qiyinchilik tug‘diradi. Mavjud xalqaro platformalar mahalliy mentalitet va madaniy xususiyatlarni hisobga olmaydi.",
       "customer_discovery": "Asoschisi Shuxrat Fayziyev shaxsiy farzandining ta’limidan kelib chiqqan ehtiyoj tufayli eng yaxshi o‘qituvchilarni mustaqil qidirishni boshlagan. Boshqa tanish ota-onalar ham o‘z farzandlarini o‘qitishni so‘ragach, bu g‘oya muvaffaqiyatli xizmatga aylangan.",
@@ -2737,11 +2737,11 @@
         "magistratura"
       ],
       "tags": [
-        "Marketpleys",
-        "Mobil_ilova",
-        "PropTech",
-        "B2C",
-        "Ipoteka"
+        "marketpleys",
+        "mobil_ilova",
+        "proptech",
+        "b2c",
+        "ipoteka"
       ],
       "problem": "Yangi uy izlayotgan xaridorlar har bir qurilish kompaniyasining ofisiga borishi yoki alohida saytlarini ko‘rib chiqishi talab etiladi. Narxlar, planirovkalar, muddatli to‘lov hamda ipoteka shartlarini o‘zaro solishtirish murakkab va ko‘p vaqt oladi.",
       "customer_discovery": "Asoschilar ko‘chmas mulk bozorida shaxsiy uylarini izlash jarayonida yuzaga kelgan qiyinchiliklar va mavjud ma'lumotlarning tartibsizligini ko‘rib, barcha quruvchilarni yagona raqamli platformaga jamlash g‘oyasini topishgan.",
@@ -2779,11 +2779,11 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "Kreditlash",
-        "Fintech",
-        "Avtomatlashtirish"
+        "saas",
+        "b2b",
+        "kreditlash",
+        "fintech",
+        "avtomatlashtirish"
       ],
       "problem": "O‘zbekistondagi mikromoliya tashkilotlari va lombardlar mijozlar bazasi, garovlar, shartnomalar hamda Markaziy bankka topshiriladigan majburiy hisobotlarni qo‘lda yoki o‘zaro integratsiyalanmagan eski dasturlarda yuritishadi. Bu esa vaqt yo‘qotilishiga, xatoliklarga va regulyator talablariga tez moslasha olmaslik muammolariga olib keladi.",
       "customer_discovery": "Asoschilar moliya sektori va nobank kredit tashkilotlari faoliyatini chuqur tahlil qilib, ular duch kelayotgan byurokratik to‘siqlar, hisobot topshirishdagi qiyinchiliklar hamda zamonaviy IT yechimlar yetishmasligini o‘rganish natijasida ushbu mahsulot g‘oyasini topishgan.",
@@ -2821,10 +2821,10 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "Buxgalteriya",
-        "FaceID",
+        "saas",
+        "b2b",
+        "buxgalteriya",
+        "faceid",
         "elektron_hujjat"
       ],
       "problem": "Kompaniyalar o‘rtasidagi shartnoma, dalolatnoma va hisob-fakturalar qog‘ozda chop etilib, kuryerlar yordamida yuboriladi. Bu esa imzolash jarayonining kunlab cho‘zilishiga va muhim hujjatlarning yo‘qolish xavfiga olib keladi.",
@@ -2864,11 +2864,11 @@
         "magistratura"
       ],
       "tags": [
-        "Veb-servis",
-        "Marketpleys",
-        "B2C",
-        "Kreditlash",
-        "Fintech"
+        "veb-servis",
+        "marketpleys",
+        "b2c",
+        "kreditlash",
+        "fintech"
       ],
       "problem": "Omonat yoki kredit tanlash uchun o‘nlab bank saytlarini birma-bir ko‘rib chiqish kerak. Foiz va shartlarni solishtirish qiyin, banklarning yashirin shartlari ko‘p bo‘lib, kredit berilishini oldindan bilib bo‘lmaydi.",
       "customer_discovery": "Asoschilar shaxsiy hayotda bank xizmatlaridan foydalanishda eng qulay shartlarni topish qiyinligiga duch kelishgan va O‘zbekiston bank bozorida yagona shaffof solishtiruv platformasi yo‘qligini payqashgan.",
@@ -2906,11 +2906,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "SaaS",
-        "B2B",
-        "B2G",
-        "LegalTech"
+        "sun’iy_intellekt",
+        "saas",
+        "b2b",
+        "b2g",
+        "legaltech"
       ],
       "problem": "Yuristlar vaqtining katta qismi amaldagi qonun normalarini qidirish, sud amaliyotini o‘rganish va bir xil turdagi hujjatlarni qayta tayyorlashga sarflanadi. Shuningdek, yuridik firma va korxonalarning asosiy bilimlari turli papkalar hamda xodimlar xotirasida tarqoq holda saqlanadi.",
       "customer_discovery": "Asoschilar yuridik kompaniyalar va korporativ yuristlarning kundalik ish jarayonini kuzatish davomida hujjat aylanishi o‘ta sekin ekanini va qonunchilikdagi o‘zgarishlarni kuzatish uchun ko‘p vaqt yo‘qotilishini aniqlashgan.",
@@ -2949,11 +2949,11 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "Mobil_ilova",
-        "FaceID",
-        "HRM"
+        "saas",
+        "b2b",
+        "mobil_ilova",
+        "faceid",
+        "hrm"
       ],
       "problem": "Korxonalarda kadrlar hisobi, xodimlarning ish vaqti davomati va oylik maoshlarini hisoblash jarayonlari turli xil dasturlar hamda Excel jadvallarida qo‘lda olib boriladi. Bu esa HR mutaxassislari va buxgalterlar uchun ko‘p vaqt yo‘qotilishiga, inson omili tufayli xatolarga yo‘l qo‘yilishiga sabab bo‘ladi.",
       "customer_discovery": "Asoschilar kichik va o‘rta biznes subyektlarida kadrlar boshqaruvi va ish vaqtini nazorat qilishda qog‘ozbozlik hamda qo‘lda hisob-kitob qilish jarayoni juda qiyin va samarasiz ekanligini kuzatishgan. Ayniqsa, chakana savdo, ishlab chiqarish va xizmat ko‘rsatish sohalarida davomatni avtomatlashtirishga katta ehtiyoj borligini payqashgan.",
@@ -2991,11 +2991,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "SaaS",
-        "B2B",
-        "Sport_va_fitnes",
-        "Avtomatlashtirish"
+        "mobil_ilova",
+        "saas",
+        "b2b",
+        "sport_va_fitnes",
+        "avtomatlashtirish"
       ],
       "problem": "Fitnes studiyalarida jadval, mijozlarning yozilishlari va abonementlar ko‘pincha daftar yoki messenjerlar orqali qo‘lda yuritiladi. Bu jarayon mijozlarning abonement muddatini o‘tkazib yuborishiga va administratorlarning ortiqcha vaqt sarflashiga olib keladi.",
       "customer_discovery": "Asoschilar mahalliy sport zallari va fitnes markazlarining kundalik ish jarayonini kuzatib, boshqaruvning qog‘ozbozlik va qo‘lda bajariladigan amallarga asoslangani hamda mijozlar bilan aloqa o‘rnatishda muammolar borligini payqashgan.",
@@ -3034,11 +3034,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2B",
-        "Kichik_biznes_uchun",
-        "Avtomatlashtirish",
-        "CRM"
+        "mobil_ilova",
+        "b2b",
+        "kichik_biznes_uchun",
+        "avtomatlashtirish",
+        "crm"
       ],
       "problem": "Deraza va eshik ustalari hamda kichik tsexlar narxni qog‘ozda yoki oddiy kalkulyatorda qo‘lda hisoblaydi. Bu jarayonda hisob-kitob xatolari ko‘p uchraydi, mijozga narxni aytish kechikadi va buyurtmalar hamda to‘lovlar tarixi yo‘qolib ketadi.",
       "customer_discovery": "Asoschilar qurilish va ta’mirlash bozoridagi kichik ustalarning kundalik muammolarini o‘rganib, ularning narx chiqarishga ko‘p vaqt yo‘qotishini hamda qo‘lda hisob-kitob qilishda inson omili tufayli ko‘p xatoga yo‘l qo‘yishini kuzatishgan.",
@@ -3077,11 +3077,11 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "Kichik_biznes_uchun",
-        "Yetkazib_berish",
-        "POS"
+        "saas",
+        "b2b",
+        "kichik_biznes_uchun",
+        "yetkazib_berish",
+        "pos"
       ],
       "problem": "Restoran egalari pul oqimi, kassa, oshxona, ombor va yetkazib berish jarayonlarini alohida dasturlarda yoki qog‘ozda yuritishadi. Bu esa xarajatlarning chalkashishiga, mahsulotlar o‘g‘irlanishi yoki nobud bo‘lishiga hamda moliyaviy nazoratning yo‘qolishiga olib keladi.",
       "customer_discovery": "Asoschilar mahalliy umumiy ovqatlanish shoxobchalari va choyxonalardagi hisob-kitob jarayoni qog‘ozda yoki eskirgan dasturlarda chalkashib ketishini, shuningdek internet uzilishlarida kassa ishdan chiqishidan qiynalayotganini kuzatib, ushbu muammoni hal qilishga qaror qilishgan.",
@@ -3119,11 +3119,11 @@
         "magistratura"
       ],
       "tags": [
-        "Marketpleys",
-        "B2C",
-        "Kreditlash",
-        "PropTech",
-        "Ipoteka"
+        "marketpleys",
+        "b2c",
+        "kreditlash",
+        "proptech",
+        "ipoteka"
       ],
       "problem": "O‘zbekistonda uy-joy yoki yer sotib olish, ijaraga qo‘yish jarayonida e’lonlar Telegram kanallar va turli xil saytlarga tarqalib ketgan. Ipoteka krediti olish uchun esa har bir tijorat bankiga alohida bormoq, hujjat yig‘moq va navbat kutish talab etiladi, bu esa ortiqcha vaqt hamda energiya sarfiga sabab bo‘ladi.",
       "customer_discovery": "Asoschilar shaxsiy tajribada kvartira qidirish va ipoteka rasmiylashtirish jarayonida yuzaga kelgan byurokratik to‘siqlar, shuningdek, bozor haqidagi ma’lumotlarning tartibsiz va shaffof emasligini kuzatishgan holda ushbu muammoni hal etishga qaror qilishgan.",
@@ -3161,11 +3161,11 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "Qurilmalar",
-        "Xalqaro_bozor",
-        "AndroidTV"
+        "saas",
+        "b2b",
+        "qurilmalar",
+        "xalqaro_bozor",
+        "androidtv"
       ],
       "problem": "Restoran, kiyim-kechak do‘konlari va savdo nuqtalaridagi ekranlarda reklama yoki menyuni almashtirish uchun har safar flesh-disk bilan har bir obyektga jismoniy borishga to‘g‘ri keladi. Bu esa vaqt va resurslarning behuda ketishiga, aksiyalarning kechikib chiqishiga hamda ekranlarning samarasiz ishlashiga olib keladi.",
       "customer_discovery": "Mualliflar va tadbirkorlar kundalik savdo va xizmat ko‘rsatish shoxobchalarida turli aksiyalarni o‘tkazishda marketing materiallarini ekranlarga chiqarish naqadar qiyin va qo‘lbola usullarda bajarilishini ko‘rib, ushbu jarayonni raqamlashtirish va avtomatlashtirish zarurligini tushunishgan.",
@@ -3244,11 +3244,11 @@
         "magistratura"
       ],
       "tags": [
-        "TibbiyKiosk",
-        "B2B",
-        "Sog‘liqniSaqlash",
-        "IoT",
-        "Avtomatlashtirish"
+        "tibbiykiosk",
+        "b2b",
+        "sog‘liqnisaqlash",
+        "iot",
+        "avtomatlashtirish"
       ],
       "problem": "Klinikalarda bemorlarning asosiy fiziologik ko‘rsatkichlarini o‘lchash hamshiraning qimmatli vaqtini oladi va qabulxonalarda uzun navbatlarni keltirib chiqaradi. Bundan tashqari, qo‘lda yozilgan natijalar ko‘pincha qog‘ozda yo‘qolib qoladi yoki bemorning elektron tarixiga to‘liq kiritilmaydi.",
       "customer_discovery": "Asoschilar oddiy shifoxona va poliklinikalardagi uzun navbatlarni, hamshiralarning ortiqcha qog‘ozbozlik va o‘lchov ishlari bilan bandligini kuzatish davomida ushbu jarayonni to‘liq avtomatlashtirish zarurligini payqashgan.",
@@ -3286,11 +3286,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "B2B",
-        "To‘lovlar",
-        "API",
-        "Skoring"
+        "fintech",
+        "b2b",
+        "to‘lovlar",
+        "api",
+        "skoring"
       ],
       "problem": "Ko‘p tadbirkorlar va kichik bizneslar uchun onlayn to‘lovlarni qabul qilishni yo‘lga qo‘yish uzoq va murakkab bukratiy jarayonlarni talab qiladi. Shuningdek, fiskal cheklar va to‘lovlarni qaytarish amaliyotlari qo‘lda bajarilib, ko‘p vaqt yo‘qotilishiga sabab bo‘ladi.",
       "customer_discovery": "Asoschilar mahalliy tadbirkorlar va internet-do‘konlar egusalari duch keladigan to‘lov tizimlarini ulashdagi qiyinchiliklar, banklararo integratsiyaning sekinligi va OFD cheklarini chiqarishdagi muammolarni o‘rganish jarayonida ushbu ehtiyojni aniqlashgan.",
@@ -3325,11 +3325,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Kiberxavfsizlik",
-        "Veb-servis",
-        "B2C",
-        "Chrome"
+        "sun’iy_intellekt",
+        "kiberxavfsizlik",
+        "veb-servis",
+        "b2c",
+        "chrome"
       ],
       "problem": "Odamlar sun’iy intellekt modellariga ish yuzasidan shartnomalar, mijozlar ro‘yxati yoki shaxsiy hujjatlarni yuborgan paytda bank karta raqamlari, pasport ma’lumotlari va maxfiy parollar uchinchi tomon serverlariga o‘tib ketishi va ma’lumotlar sizib chiqish xavfi mavjudligi.",
       "customer_discovery": "Asoschilar kundalik hayotda ChatGPT va Claude kabi sun'iy intellekt vositalaridan foydalanish jarayonida foydalanuvchilar o‘zlarining shaxsiy va maxfiy ma'lumotlarini ehtiyotsizlik tufayli xavfsiz bo'lmagan chatlarga yozib yuborayotganini kuzatib, ushbu xavfsizlik bo'shlig'ini yopish ehtiyojini sezishgan.",
@@ -3367,10 +3367,10 @@
         "magistratura"
       ],
       "tags": [
-        "B2B",
+        "b2b",
         "fintech",
-        "Kichik_biznes_uchun",
-        "Kreditlash",
+        "kichik_biznes_uchun",
+        "kreditlash",
         "arzon_yechim"
       ],
       "problem": "Yetkazib beruvchi tovarni jo‘natadi, lekin puli xaridorning 30–60 kunlik kechiktirish muddati tugaguncha muzlab qoladi: xomashyo, maosh va keyingi yetkazib berish uchun aylanma mablag‘ yetishmaydi. Qog‘ozbozlik va uzoq bank jarayonlari kichik biznesni qiyin ahvolga soladi.",
@@ -3408,10 +3408,10 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "B2B",
-        "SaaS",
-        "Buxgalteriya",
+        "sun’iy_intellekt",
+        "b2b",
+        "saas",
+        "buxgalteriya",
         "avtomatlashtirish"
       ],
       "problem": "Kichik va o‘rta biznes subyektlarida shartnoma tuzish, soliq oqibatlarini hisoblash hamda kontragentlarni tekshirish ko‘p vaqt talab qiladi. Shuningdek, hujjat aylanishi jarayoni ko‘pincha qog‘ozbozlik va kuryer xizmatlariga bog‘lanib qolgan.",
@@ -3448,11 +3448,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2C",
-        "Toʻlovlar",
-        "Fintech",
-        "Kommunal"
+        "mobil_ilova",
+        "b2c",
+        "toʻlovlar",
+        "fintech",
+        "kommunal"
       ],
       "problem": "Har bir kommunal xizmat turi uchun alohida shaxsiy hisob raqamlar, alohida ilovalar yoki to‘lov shoxobchalari mavjudligi aholiga qiyinchilik tug‘diradi. Qarz miqdorini tekshirish, ularni o‘z vaqtida nazorat qilish va har safar turli xizmat ko‘rsatuvchilarga kirish ko‘p vaqt va energiya sarfini talab qiladi.",
       "customer_discovery": "Asoschilar har oy har xil turdagi kommunal to‘lovlarni to‘lash jarayonida yuzaga keladigan buurokratik to‘siqlar, vaqt yo‘qotishlari va shaxsiy budjetni nazorat qilishdagi qiyinchiliklarni o‘z hayotiy tajribalaridan kelib chiqib aniqlashgan.",
@@ -3491,11 +3491,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Ma’lumotlar_tahlili",
-        "Qurilmalar",
-        "B2B",
-        "Xalqaro_bozor"
+        "sun’iy_intellekt",
+        "ma’lumotlar_tahlili",
+        "qurilmalar",
+        "b2b",
+        "xalqaro_bozor"
       ],
       "problem": "Do‘kon va kichik biznes egalari kuniga qancha mijoz kelganini, qaysi soatlarda gavjum bo‘lishini va xodimlar ish vaqtiga qat’iy rioya qilayotganini aniq nazorat qila olmaydi. Natijada barcha boshqaruv qarorlari taxminlar asosida qabul qilinadi va resurslar samarali taqsimlanmaydi.",
       "customer_discovery": "Asoschilar mahalliy savdo do‘konlari va chakana savdo nuqtalaridagi boshqaruv jarayonlarini kuzatish davomida tadbirkorlar vaqt va mijozlar oqimini hisoblashda qo‘lda qilinadigan ishlardan qiynalayotganini payqashgan. Shu muammoni texnologiya yordamida avtomatlashtirish g‘oyasi tug‘ilgan.",
@@ -3534,11 +3534,11 @@
         "magistratura"
       ],
       "tags": [
-        "Ma_lumotlar_tahlili",
-        "Qurilmalar",
-        "B2B",
-        "Reklama",
-        "IoT"
+        "ma_lumotlar_tahlili",
+        "qurilmalar",
+        "b2b",
+        "reklama",
+        "iot"
       ],
       "problem": "An'anaviy tashqi va transport reklamalarida uni haqiqatan kim va necha kishi ko‘rgani aniq statistikada ko‘rinmaydi. Reklama beruvchilar ekran yoki banner ishlagan umumiy vaqt uchun haq to‘laydi, lekin real qamrov va samaradorlikni aniq o‘lchay olmaydi.",
       "customer_discovery": "Asoschilar shahar bo‘ylab harakatlanish davomida transport vositalaridagi bannerlar va e'lonlar samarasiz ekanligini, tadbirkorlar o‘z budjetini real mijozlarga yetkaza olmayotganini kuzatish davomida bu g‘oyaga kelishgan.",
@@ -3577,11 +3577,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2C",
-        "Onlayn_ta'lim",
-        "EdTech",
-        "Avto"
+        "mobil_ilova",
+        "b2c",
+        "onlayn_ta'lim",
+        "edtech",
+        "avto"
       ],
       "problem": "Ko‘pchilik haydovchilik imtihoniga savollarni shunchaki yodlab tayyorlanadi. Natijada ular yangi yoki o‘zgargan savolga duch kelganda adashadi, eng yomoni esa amalda rul boshqarib ketayotganda qoidaning asl mohiyatini tushunmaydi.",
       "customer_discovery": "Asoschilar haydovchilik guvohnomasini olish jarayonidagi qiyinchiliklar va an’anaviy avtomaktablardagi eskirgan o‘qitish metodikasini kuzatish davomida odamlar qoidalarni tushunmasdan yodlashga majbur bo‘layotganini aniqlashgan.",
@@ -3618,11 +3618,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2C",
-        "B2B2C",
-        "Sodiqlik_dasturi",
-        "Elektron_tijorat"
+        "mobil_ilova",
+        "b2c",
+        "b2b2c",
+        "sodiqlik_dasturi",
+        "elektron_tijorat"
       ],
       "problem": "Chegirma va aksiyalar har bir do‘kon va restoranning o‘z ijtimoiy tarmoq yoki aloqa kanallarida tarqoq holda e’lon qilinadi. Natijada mijoz eng yaxshi takliflardan o‘z vaqtida bexabar qoladi, mahalliy bizneslar esa yangi xaridorlarga yetib borishda qiynaladi.",
       "customer_discovery": "Asoschilar shahar bo‘ylab turli xil kafe, do‘kon va xizmat ko‘rsatish shoxobchalaridagi chegirmalarni kuzatib, ularni yagona platformaga jamlash va mijozlar uchun foydali sodiqlik tizimini yaratish g‘oyasini ilgari surishgan.",
@@ -3660,11 +3660,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "SaaS",
-        "B2B",
-        "CRM_va_savdo",
-        "Chatbot"
+        "sun’iy_intellekt",
+        "saas",
+        "b2b",
+        "crm_va_savdo",
+        "chatbot"
       ],
       "problem": "Bizneslar messenjerdagi xabarlar, telefon qo‘ng‘iroqlari va do‘kondagi yuzma-yuz suhbatlarning barchasiga o‘z vaqtida ulgurmaydi. Natijada javobsiz qolgan mijozlar raqobatchilarga ketib qoladi, xodimlarning savdo ko‘nikmalari esa doimiy nazorat qilinmaydi.",
       "customer_discovery": "Asoschilar kichik va o‘rta biznes egalari kundalik faoliyatida mijozlar oqimini boshqarishda qiynalayotganini, menejerlar va sotuvchilar esa ko‘plab xabarlarga kech javob berishi sababli daromad yo‘qotayotganini o‘rganish jarayonida aniqlagan.",
@@ -3703,11 +3703,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2B",
-        "Yetkazib_berish",
-        "Xalqaro_bozor",
-        "Logistika"
+        "mobil_ilova",
+        "b2b",
+        "yetkazib_berish",
+        "xalqaro_bozor",
+        "logistika"
       ],
       "problem": "Onlayn do‘konlar uchun viloyatlarga yuk va hujjatlarni yetkazib berish jarayoni qimmat, shuningdek, ishonchsiz ishlaydi. Jo‘natmalarni real vaqt rejimida kuzatib bo‘lmasligi va tez-tez kuzatiladigan kechikishlar oxirgi mijozlarning jiddiy noroziligiga sabab bo‘ladi.",
       "customer_discovery": "Asoschilar elektron tijorat va onlayn savdo hajmining keskin oshishi fonida mahalliy kuryerlik xizmatlarining eskirgan tizimlari, qo‘lda hisob-kitob qilish va shaffoflik yo‘qligidan kelib chiqadigan muammolarni o‘rganish natijasida ushbu g‘oyaga kelishgan.",
@@ -3746,11 +3746,11 @@
         "magistratura"
       ],
       "tags": [
-        "Marketpleys",
-        "B2B",
-        "ElektronTijorat",
-        "SuniyIntellekt",
-        "Biznes"
+        "marketpleys",
+        "b2b",
+        "elektrontijorat",
+        "suniyintellekt",
+        "biznes"
       ],
       "problem": "Kompaniyalar ofis va xo‘jalik uchun kerakli narsalarni o‘nlab yetkazib beruvchilardan alohida-alohida sotib oladi. Har bir ta’minotchi bilan alohida shartnoma, hisob-faktura va yetkazib berish jarayonlari boshqarilib, narxlarni solishtirish va hujjatlarni rasmiylashtirish ko'p vaqt oladi.",
       "customer_discovery": "Asoschilar korxonalar uchun har oylik ofis xarajatlari va ta’minot zanjirini boshqarishdagi qog‘ozbozlik hamda yetkazib beruvchilarning ko‘pligi sababli yuzaga keladigan vaqt yo‘qotishlarini o‘rganish jarayonida ushbu muammoni aniqlashgan.",
@@ -3788,11 +3788,11 @@
         "magistratura"
       ],
       "tags": [
-        "Telegram_bot",
-        "SaaS",
-        "B2B",
-        "CRM_va_savdo",
-        "Yetkazib_berish"
+        "telegram_bot",
+        "saas",
+        "b2b",
+        "crm_va_savdo",
+        "yetkazib_berish"
       ],
       "problem": "Restoran va kafelarga buyurtmalar agregatorlar, veb-sayt va Telegram orqali har xil planshet hamda dasturlarga tushishi sababli xodimlar chalkashib ketadi, buyurtmalar kechikib yetkaziladi va mijozlarni ushlab qolish qiyinlashadi.",
       "customer_discovery": "Asoschilar umumiy ovqatlanish shoxobchalarida xizmat ko‘rsatish tezligini oshirish va turli xil yetkazib berish kanallarini boshqarish qanchalik mashaqqatli ekanini o‘z tajribalaridan kelib chiqib aniqlashgan.",
@@ -3830,11 +3830,11 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "Kichik_biznes_uchun",
-        "To‘lovlar",
-        "Turizm"
+        "saas",
+        "b2b",
+        "kichik_biznes_uchun",
+        "to‘lovlar",
+        "turizm"
       ],
       "problem": "Kichik mehmonxona, mehmon uylari va hostellarda bronlar, to‘lovlar va mehmonlar ro‘yxati asosan daftar, Excel jadvallari va messenjerlarda tartibsiz yuritiladi. Oqibatda bronlar ustma-ust tushib qoladi, to‘lovlarni nazorat qilish qiyinlashadi va rahbar daromad hamda xonalarning bandligini faqat oy oxirida bilib oladi.",
       "customer_discovery": "Asoschilar kichik turizm obyektlari va xususiy mehmon uylarida ish jarayonlari raqamlashtirilmagani, menejer va resepshn xodimlari mijozlar oqimini boshqarishda qo‘shaloq xatoliklarga yo‘l qo‘yayotganini kuzatish davomida ushbu bozor ehtiyojini aniqlashgan.",
@@ -3873,11 +3873,11 @@
         "magistratura"
       ],
       "tags": [
-        "Qurilmalar",
-        "Mobil_ilova",
-        "B2C",
-        "Yashil_texnologiyalar",
-        "Xalqaro_bozor"
+        "qurilmalar",
+        "mobil_ilova",
+        "b2c",
+        "yashil_texnologiyalar",
+        "xalqaro_bozor"
       ],
       "problem": "Shahar ichida yurgan paytda mobil telefon quvvati tugab qolsa, foydalanuvchilar aloqasiz va xizmatlarsiz qolishadi. Har doim o‘zi bilan zaryadlovchi qurilma yoki poverbank olib yurish noqulay, shahar hududida ommaviy zaryadlash nuqtalari yetishmaydi.",
       "customer_discovery": "Asoschilar shahar aholisi va metro yo‘lovchilarining kun davomida smartfon quvvati tugashi bilan bog‘liq kundalik muammolarini kuzatish davomida ushbu g‘oyani topishgan. Odamlarga harakatlanish vaqtida uzluksiz aloqada bo‘lish uchun qulay va arzon mobil yechim kerakligi aniqlangan.",
@@ -3916,11 +3916,11 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "CRM",
-        "Avtomatlashtirish",
-        "ERP"
+        "saas",
+        "b2b",
+        "crm",
+        "avtomatlashtirish",
+        "erp"
       ],
       "problem": "Ko‘p bizneslarda savdo, ombor, moliya va xodimlar hisobi qog‘ozda yoki bir-biriga ulanmagan turli dasturlarda yuritiladi. Buning oqibatida qoldiqlar chalkashadi, soliq va xarajatlar nazorati buziladi, rahbar esa biznesning real holatini o‘z vaqtida ko‘ra olmaydi.",
       "customer_discovery": "Asoschilar kichik va o‘rta biznes egalari kundalik faoliyatida ombor qoldig‘ini topish, xodimlar savdosini hisoblash va kundalik tushumini aniqlash uchun bir nechta alohida jadvallar va qog‘ozlardan foydalanayotganini kuzatishgan. Ayniqsa chakana savdo va kichik ishlab chiqarish korxonalarida bu jarayon juda ko'p vaqt va mablag' yo'qotishiga olib kelishi aniqlangan.",
@@ -3958,11 +3958,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "SaaS",
-        "B2B",
-        "B2G",
-        "VoiceAI"
+        "sun’iy_intellekt",
+        "saas",
+        "b2b",
+        "b2g",
+        "voiceai"
       ],
       "problem": "Call-markazlarda operator yetishmovchiligi kuzatilib, yuklama vaqtida mijozlar navbatda uzoq kutadi va ko‘pchiligi aloqani uzib qo‘yadi. Shuningdek, operatorlarni doimiy o‘qitish va tungi smenalarni tashkil etish kompaniyalar uchun katta xarajatlarni keltirib chiqaradi.",
       "customer_discovery": "Asoschilar mahalliy kompaniyalar va davlat idoralari murojaatlar markazlaridagi ulkan navbatlar hamda mijozlarning xizmat ko‘rsatish tezligidan noroziligini kuzatib, ushbu jarayonni to‘liq avtomatlashtirish zarurligini payqashgan.",
@@ -4001,11 +4001,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "Marketpleys",
-        "B2C",
-        "Kreditlash",
-        "Avto"
+        "mobil_ilova",
+        "marketpleys",
+        "b2c",
+        "kreditlash",
+        "avto"
       ],
       "problem": "Yangi avtomobil sotib olmoqchi bo'lgan xaridorlar har bir rasmiy dilerning saloniga alohida borishi yoki ularning shartlarini birma-bir o'rganishi talab etiladi. Bozor narxlari va muddatli to'lov shartlarini yagona bazada shaffof solishtirish imkoniyati yo'qligi vaqt va qulaylikni yo'qotadi.",
       "customer_discovery": "Asoschilar shaxsiy tajribada yangi avtomobil qidirish va uning kredit/muddatli to'lov shartlarini hisoblash jarayoni o'ta murakkab hamda shaffof emasligini payqab, xaridorlar va avtosalonlar o'rtasida raqamli ko'prik yaratish g'oyasini ilgari surishgan.",
@@ -4042,11 +4042,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Marketpleys",
-        "B2B",
-        "Kontent",
-        "Telegram_bot"
+        "sun’iy_intellekt",
+        "marketpleys",
+        "b2b",
+        "kontent",
+        "telegram_bot"
       ],
       "problem": "Telegram, Instagram va YouTube’da reklama berish jarayoni ko‘pincha shubhali vositachilar orqali, kafolatsiz, kelishilmagan narxlarda va oldindan to‘lov sharti bilan amalga oshiriladi. Shuningdek, reklama beruvchilar uchun kanal statistikasining haqqoniyligini tekshirish va natijalarni o‘lchash juda qiyin kechadi.",
       "customer_discovery": "Asoschilar o‘zlarining shaxsiy SMM va marketing agentliklarini boshqarish jarayonida mahalliy blogerlar bilan ishlashdagi tartibsizliklarni va shaffoflik yo‘qligini bevosita boshdan kechirishdi. Shartnomasiz ishlash va pul yo‘qotish holatlari ularni bitta yagona xavfsiz birja yaratish fikriga olib keldi.",
@@ -4084,9 +4084,9 @@
         "magistratura"
       ],
       "tags": [
-        "Telegram_bot",
-        "Marketpleys",
-        "B2C",
+        "telegram_bot",
+        "marketpleys",
+        "b2c",
         "elektron_tijorat",
         "pet_tech"
       ],
@@ -4124,11 +4124,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Veb-servis",
-        "B2C",
-        "Kontent",
-        "Agregator"
+        "sun’iy_intellekt",
+        "veb-servis",
+        "b2c",
+        "kontent",
+        "agregator"
       ],
       "problem": "Kun davomidagi muhim voqealardan xabardor bo‘lish uchun o‘nlab nashr va telegram kanallarni alohida aylanib chiqishga to‘g‘ri keladi. Bir xil voqea turli saytlarda turlicha yoritilib, qayta-qayta takrorlanishi foydalanuvchining vaqtini oladi va uni charchatadi.",
       "customer_discovery": "Asoschilar o‘zlarining kundalik hayotida barcha yangiliklarni kuzatib borish uchun ko‘p vaqt sarflashayotganini va axborot shovqini juda ko‘pligini payqab, barcha O‘zbekiston ommaviy axborot vositalarini bitta aqlli platformaga birlashtirish g‘oyasini o‘ylab topishgan.",
@@ -4164,11 +4164,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Telegram_bot",
-        "Mobil_ilova",
-        "B2C",
-        "Til_o‘rganish"
+        "sun’iy_intellekt",
+        "telegram_bot",
+        "mobil_ilova",
+        "b2c",
+        "til_o‘rganish"
       ],
       "problem": "Ko‘pchilik fuqarolar yillab darsliklar va qoidalar yodlab ham amalda chet tilida erkin gapira olmaydi. O‘zbek tilida tushuntiradigan, talaffuzni to‘g‘rilab beradigan va gapirishga o‘rgatadigan qulay onlayn raqamli kurslar va mahalliy platformalar yetarli emas.",
       "customer_discovery": "Asoschilar an'anaviy o'quv markazlari va kitobiy darsliklarning samarasizligini, odamlar gramatika bilsa-da real hayotda gapira olmasligini hamda chet tilini ona tilimiz — o'zbek tilida o'rgatuvchi zamonaviy metodika yetishmasligini kuzatib, ushbu loyihaga asos solishgan.",
@@ -4204,11 +4204,11 @@
         "magistratura"
       ],
       "tags": [
-        "Veb-servis",
-        "B2C",
-        "Onlayn_ta'lim",
-        "Dizayn",
-        "CSS"
+        "veb-servis",
+        "b2c",
+        "onlayn_ta'lim",
+        "dizayn",
+        "css"
       ],
       "problem": "O'zbekistonlik yosh dizaynerlar va o'quvchilar uchun qaysi ranglar bir-biriga mos kelishini aniqlash qiyin. Shu bilan birga, rang nazariyasi va dizayn asoslari bo'yicha o'zbek tilidagi sifatli, tushunarli o'quv manbalari deyarli mavjud emas.",
       "customer_discovery": "Asoschilar veb-dizayn yoki interyer loyihalarini tayyorlash jarayonida rang tanlash qiyinligiga duch kelishgan hamda boshlang'ich darajadagi foydalanuvchilar uchun ona tilimizdagi tushunarli rang generatorlari yetishmasligini payqashgan.",
@@ -4243,11 +4243,11 @@
         "magistratura"
       ],
       "tags": [
-        "Telegram_bot",
-        "Veb-servis",
-        "B2C",
-        "Kontent",
-        "Sport_va_fitnes"
+        "telegram_bot",
+        "veb-servis",
+        "b2c",
+        "kontent",
+        "sport_va_fitnes"
       ],
       "problem": "O‘zbekiston futbol ishqibozlari so‘nggi yangiliklarni kuzatish uchun o‘nlab turli Telegram kanallarga obuna bo‘lishga majbur bo‘ladilar. Natijada bir xil voqea har bir kanalda takroran yoritilib, vaqt sarflanishiga va axborot shovqiniga olib keladi.",
       "customer_discovery": "Mualliflar o‘z kundalik tajribalarida futbol yangiliklarini o‘qish jarayonida ko‘plab bir xil xabarlarga duch kelishgani va barcha manbalarni bir joyda jamlaydigan qulay vosita yetishmasligini sezishgan.",
@@ -4283,11 +4283,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2B2C",
-        "Tanishuv",
-        "Afisha",
-        "Chiptalar"
+        "mobil_ilova",
+        "b2b2c",
+        "tanishuv",
+        "afisha",
+        "chiptalar"
       ],
       "problem": "An'anaviy tanishuv ilovalarida cheksiz svayp qilish real hayotdagi uchrashuvlarga kamdan-kam holatlarda olib keladi. Madaniy yoki ko'ngilochar tadbirlarga borishni istagan odamlar esa ko'pincha yolg'iz borishga majbur bo'ladilar va o'xshash qiziqishdagi sherik topishda qiynalishadi.",
       "customer_discovery": "Asoschilar zamonaviy yoshlarning bo'sh vaqtini o'tkazish odatlarini o'rganib, Toshkent shahridagi konsert, ko'rgazma va turli kechalarga bormoqchi bo'lganlar o'zaro tanishish uchun qulay platforma yo'qligini payqashgan va UzCombinator akseleratorida bu g'oyani shakllantirishgan.",
@@ -4325,10 +4325,10 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Telegram_bot",
-        "SaaS",
-        "B2B",
+        "sun’iy_intellekt",
+        "telegram_bot",
+        "saas",
+        "b2b",
         "avtomatlashtirish"
       ],
       "problem": "Yuristlar va advokatlik byurolarining kundalik amaliyoti Telegram, Word fayllari, qog'oz daftarlar va inson xotirasi o'rtasida tarqoq holda qolmoqda. Qog'ozbozlikka ko'p vaqt sarflanishi natijasida muhim sud muddatlari va to'lovlar o'tkazib yuboriladi, mavjud global AI vositalari esa o'zbek tilining og'zaki nutqini va mahalliy qonunchilik bazasini yaxshi tushunmaydi.",
@@ -4367,11 +4367,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Veb-servis",
-        "B2C",
-        "Dizayn",
-        "Interyer"
+        "sun’iy_intellekt",
+        "veb-servis",
+        "b2c",
+        "dizayn",
+        "interyer"
       ],
       "problem": "O‘zbekistonda uyni ta’mirlashni rejalashtirish jarayoni ko‘pincha taxminlarga asoslanadi. Qimmat dizayner yollashga to‘g‘ri keladi yoki xonalar qo‘lda o‘lchanib, xatoliklarga yo‘l qo‘yiladi. Shuningdek, mavjud global ilovalar O‘zbekiston bozoridagi mahalliy mebel narxlarini va milliy brendlarni hisobga olmaydi.",
       "customer_discovery": "Asoschilar uy ta’mirlash vaqtida dizayn topish, o‘lchamlarni hisoblash va mahalliy bozor narxlarini solishtirish qanchalik qiyin va vaqt talab qilishini o‘z tajribalaridan kelib chiqib payqashgan va bu jarayonni raqamlashtirishga qaror qilishgan.",
@@ -4409,11 +4409,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Marketpleys",
-        "B2C",
-        "Mobil_ilova",
-        "AI"
+        "sun’iy_intellekt",
+        "marketpleys",
+        "b2c",
+        "mobil_ilova",
+        "ai"
       ],
       "problem": "Juftliklar uchrashuvlarni tashkil qilishda vaqt va byudjetni rejalashtirishda qiynalishadi. Shuningdek, munosabatlarni mustahkamlashga va qulay sovg‘a tanlashga yordam beradigan mahalliy raqamli vositalar yetishmaydi.",
       "customer_discovery": "Asoschilar shaxsiy hayotdagi kundalik muammolar va uchrashuv joylarini tanlashdagi qiyinchiliklarni kuzatish davomida ushbu g‘oyaga kelishgan. Shahar bo‘ylab qulay joylarni topish va vaqtni rejalashtirish ko‘pchilik yoshlar uchun bosh og‘rig‘i ekanligi aniqlangan.",
@@ -4450,11 +4450,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Telegram_bot",
-        "Veb-servis",
-        "Kontent",
-        "B2C"
+        "sun’iy_intellekt",
+        "telegram_bot",
+        "veb-servis",
+        "kontent",
+        "b2c"
       ],
       "problem": "O‘zbek tilidagi videolarga subtitr qo‘yish jarayoni juda qimmat va ko‘p vaqt talab qiladi. Mavjud xalqaro sun'iy intellekt vositalari o‘zbek nutqini atigi 40-50% aniqlikda taniydi, natijada har bir jumla va so‘zni qo‘lda qayta to‘g‘rilashga to‘g‘ri keladi.",
       "customer_discovery": "Asoschilar o‘zbek tilidagi kontent yaratuvchilar, blogerlar va media agentliklarining video montaj qilish jarayonida duch keladigan vaqt yo‘qotishlari hamda xalqaro dasturlarning tilimiz xususiyatlarini tushunmasligini kuzatib, ushbu muammoni hal qilishga qaror qilishgan.",
@@ -4490,11 +4490,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Veb-servis",
-        "B2C",
-        "Onlayn_ta’lim",
-        "Til_o‘rganish"
+        "sun’iy_intellekt",
+        "veb-servis",
+        "b2c",
+        "onlayn_ta’lim",
+        "til_o‘rganish"
       ],
       "problem": "Viloyatlarda IELTS va milliy sertifikat imtihonlari uchun mock testlar deyarli mavjud emas, mavjudlari esa qimmat va vaqt talab qiladi. Talabalar imtihondan oldin o'z bilim darajasini aniq baholay olmay, qaysi qismlar ustida ishlash kerakligini bilishmaydi.",
       "customer_discovery": "Asoschilar hududlardagi yoshlarning xalqaro va milliy sertifikatlarga tayyorlanish jarayonida duch kelayotgan qiyinchiliklarini o'rganib chiqib, qog'ozbozlik va inson omiliga bog'liq qimmat baholash jarayonlarini raqamlashtirish zarurligini tushunishgan.",
@@ -4531,11 +4531,11 @@
         "magistratura"
       ],
       "tags": [
-        "IoT",
-        "Qurilmalar",
-        "B2C",
-        "Fokus",
-        "Displey"
+        "iot",
+        "qurilmalar",
+        "b2c",
+        "fokus",
+        "displey"
       ],
       "problem": "Talabalar, mutaxassislar va masofadan ishlovchilar kompyuterda ishlaganda bildirishnomalar va ijtimoiy tarmoqlar tufayli diqqatini tezda yo‘qotadi. Muhim vazifalar va eslatmalar esa turli ilovalar orasida qolib ketib, vaqt samarali taqsimlanmaydi.",
       "customer_discovery": "Asoschilar zamonaviy ofis xodimlari va frilanserlarning kompyuter ekrani va telefon chalg‘ituvchi omillar tufayli samaradorligi tushib ketishini kuzatishgan. Shaxsiy tajribadan kelib chiqib, asosiy vazifalar doimo ko‘z o‘ngda turadigan jismoniy yordamchi kerakligini tushunishgan.",
@@ -4572,11 +4572,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "Marketpleys",
-        "B2B",
-        "Kontent",
-        "SaaS"
+        "mobil_ilova",
+        "marketpleys",
+        "b2b",
+        "kontent",
+        "saas"
       ],
       "problem": "Brendlar uchun mos blogerni topish, ular bilan narx-navo bo‘yicha kelishish va marketing kampaniyasi natijalarini kuzatish ko‘p vaqt talab qiladi. Shuningdek, jarayonlar turli tarqoq messenjerlar va kanallar orqali amalga oshirilgani sababli nazorat qilish qiyinlashadi.",
       "customer_discovery": "Asoschilar influencer-marketing bozoridagi tartibsizlikni, kichik va o‘rta biznes egalari reklama berishda duch keladigan qiyinchiliklarni kuzatish davomida aniqlashgan. Shuningdek, ijodkorlar va blogerlar o‘z xizmatlarini taklif qilish uchun yagona bazaga ehtiyoj sezishgan.",
@@ -4613,11 +4613,11 @@
         "magistratura"
       ],
       "tags": [
-        "AgTech",
-        "Ma’lumotlar_tahlili",
-        "Mobil_ilova",
-        "B2B",
-        "Qishloq_xo‘jaligi"
+        "agtech",
+        "ma’lumotlar_tahlili",
+        "mobil_ilova",
+        "b2b",
+        "qishloq_xo‘jaligi"
       ],
       "problem": "Ko'pgina fermerlar tuproq tahlilini murakkab laboratoriya hisobotlari shaklida olishadi, lekin ularni amalda qanday qo'llashni tushunishmaydi. Natijada, o'g'itlar bo'yicha qarorlar aniq dala ma'lumotlarisiz, taxminiy qabul qilinadi va resurslar behuda sarflanadi.",
       "customer_discovery": "Asoschilar Mahalliy fermerlar bilan muloqot chog'ida ko'pchilik tuproq tarkibini to'liq bilmasdan turib haddan tashqari ko'p yoki kam o'g'it ishlatishini payqashgan. Fermerlarga ilmiy asoslangan, lekin tushunarli va tayyor ko'rsatma yetishmasligi aniqlangan.",
@@ -4655,11 +4655,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "SaaS",
-        "B2B",
-        "HR",
-        "FaceID"
+        "mobil_ilova",
+        "saas",
+        "b2b",
+        "hr",
+        "faceid"
       ],
       "problem": "Ko‘pgina kompaniyalarda xodimlarning ish vaqti davomati va bajarilgan vazifalari qog‘ozda yoki tarqoq Excel fayllarida yuritiladi. Bu esa bonuslarni adolatsiz hisoblanishiga, ish vaqti bo‘yicha nizolarga va rahbarlarning vaqti ko‘p sarflanishiga olib keladi.",
       "customer_discovery": "Asoschilar korxonalarda kadrlar bilan ishlash jarayonida ish vaqtini hisobga olish va davomatni nazorat qilishda qog‘ozbozlik va inson omili xatolari ko‘p ekanligini ko‘rib, ushbu muammoni avtomatlashtirish zarurligini payqashgan.",
@@ -4697,11 +4697,11 @@
         "magistratura"
       ],
       "tags": [
-        "Elektron_tijorat",
-        "B2B2C",
-        "Marketing",
-        "Mobil_ilova",
-        "Chegirmalar"
+        "elektron_tijorat",
+        "b2b2c",
+        "marketing",
+        "mobil_ilova",
+        "chegirmalar"
       ],
       "problem": "Mahalliy bizneslarda mijoz oqimi past bo‘lib, an’anaviy reklama va savdo kanallari kichik hamda o‘rta tadbirkorlar uchun juda qimmatga tushadi. Xaridorlar esa turli xizmatlar va tovarlarga chegirmalarni yagona joydan topa olmaydi.",
       "customer_discovery": "Asoschilar kichik biznes egalarining reklama budjeti cheklanganligi va mijoz topishda qiynalayotganini ko‘rib, bozor tahlili orqali ushbu ehtiyojni aniqlashgan.",
@@ -4739,12 +4739,12 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2C",
-        "Bolalar_uchun",
-        "Sport_va_fitnes",
-        "Ta'lim",
-        "EdTech"
+        "mobil_ilova",
+        "b2c",
+        "bolalar_uchun",
+        "sport_va_fitnes",
+        "ta'lim",
+        "edtech"
       ],
       "problem": "Ota-onalar o‘z farzandiga mos keladigan to‘garak yoki mashg‘ulot turini topish uchun har bir o‘quv markaziga alohida pul to‘lab, qimmat obunalar sotib olishga majbur bo‘lishadi. Natijada bolaning aniq qiziqishi va qobiliyatini topish jarayoni ota-onalar uchun qimmatga tushadi va ortiqcha vaqt talab qiladi.",
       "customer_discovery": "Loyihaning asoschilari ota-onalarning farzandlarini turli to‘garaklarga qatnashtirishdagi moliyaviy va vaqt bo‘yicha yo‘qotishlarini ko‘rib, bolalar uchun yagona universal to‘lov mexanizmi va moslashuvchan jadval yetishmasligini payqashgan.",
@@ -4782,10 +4782,10 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "CRM",
-        "HoReCa",
+        "saas",
+        "b2b",
+        "crm",
+        "horeca",
         "avtomatlashtirish"
       ],
       "problem": "Restoranlar, go‘zallik salonlari va turizm subyektlarida mijozlar broni hali ham eskirgan usulda, ya'ni telefon qo‘ng‘iroqlari va qog‘oz daftarlar orqali yuritiladi. Bu esa mijozlar bazasining yo‘qolishiga, bo‘sh o‘rinlar qolishi va marketing imkoniyatlarining boy berilishiga olib keladi.",
@@ -4823,11 +4823,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2C",
-        "Bolalar_uchun",
-        "Kontent",
-        "EdTech"
+        "mobil_ilova",
+        "b2c",
+        "bolalar_uchun",
+        "kontent",
+        "edtech"
       ],
       "problem": "Ochiq video platformalarida bolalar tez-tez zararli, yoshiga mos kelmaydigan reklamalar va agressiv kontentga duch kelishadi. Bu esa ularning ruhiyatiga salbiy ta'sir ko'rsatib, ota-onalarni doimiy xavotirda saqlaydi.",
       "customer_discovery": "Asoschilar ota-onalarning farzandlarini internetdagi xavfli kontentdan himoya qilishdagi kundalik muammolarini kuzatib, ochiq manbalardagi filtrlanmagan videolarga muqobil yopiq muhit yaratish zarurligini payqashgan.",
@@ -4865,11 +4865,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Mobil_ilova",
-        "SaaS",
-        "B2B",
-        "Ko‘chmas_mulk"
+        "sun’iy_intellekt",
+        "mobil_ilova",
+        "saas",
+        "b2b",
+        "ko‘chmas_mulk"
       ],
       "problem": "Boshqaruv kompaniyalari va uylar egalari uy-joy bilan bog‘liq arizalar, to‘lovlar va ma'lumotlarni Telegram guruhlari, qog‘oz daftarlar va tartibsiz Excel fayllarida yuritishadi. Buning natijasida arizalar yo‘qoladi, kommunal to‘lovlar kechikadi va aholi bilan doimiy tushunmovchiliklar kelib chiqadi.",
       "customer_discovery": "Asoschilar ko‘p qavatli uylarda yashash davomida va boshqaruv kompaniyalari faoliyatini kuzatish jarayonida kommunal xizmatlar ko‘rsatish, to‘lovlarni yig‘ish va nosozliklarni bartaraf etish tizimi eskirganini payqashgan va bu bo‘yicha bozor ehtiyojini o‘rganishgan.",
@@ -4907,11 +4907,11 @@
         "magistratura"
       ],
       "tags": [
-        "Marketpleys",
-        "ElektronTijorat",
-        "SuniyIntellekt",
-        "B2B",
-        "MobilIlova"
+        "marketpleys",
+        "elektrontijorat",
+        "suniyintellekt",
+        "b2b",
+        "mobililova"
       ],
       "problem": "O‘zbekistonda qurilish bozori juda tarqoq bo‘lib, materiallar, ishonchli pudratchilar va maxsus texnikalarni qidirish ko‘p vaqt oladi. Narx va sifatni shaffof solishtirish imkoniyati yo‘qligi sababli jarayon ko‘pincha tanish-bilish va ortiqcha ovvoragarchiliklar orqali amalga oshiriladi.",
       "customer_discovery": "Asoschilar shaxsiy qurilish jarayonlarida material tanlash, yetkazib beruvchilarni topish va maxsus texnika ijaraga olishdagi qiyinchiliklarni o‘z boshidan kechirib, bozordagi ushbu bo‘shliqni payqashgan va UzCombinator akseleratorida loyihani shakllantirishgan.",
@@ -4948,10 +4948,10 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "SaaS",
-        "B2B",
-        "GPU",
+        "sun’iy_intellekt",
+        "saas",
+        "b2b",
+        "gpu",
         "infratuzilma"
       ],
       "problem": "Xorijiy yopiq sun’iy intellekt modellarining API xizmatlari masshtabda juda qimmatga tushadi va foydalanuvchilarning maxfiy ma’lumotlarini chet el serverlariga yuboradi. Ochiq kodli modellarni mahalliy darajada o‘zi o‘rnatib ishlatish esa qimmatbaho GPU qurilmalari va malakali muhandislarni talab qiladi.",
@@ -4989,11 +4989,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "Veb-servis",
-        "B2C",
-        "O‘yinlar",
-        "Ta'lim"
+        "mobil_ilova",
+        "veb-servis",
+        "b2c",
+        "o‘yinlar",
+        "ta'lim"
       ],
       "problem": "O‘zbek tilida zamonaviy, sifatli va foydalanuvchini jalb qiluvchi raqamli so‘z o‘yinlari yetishmaydi. Mavjud xorijiy o‘yinlar esa o‘zbek alifbosining o‘ziga xos xususiyatlarini, jumladan SH, CH, O‘ va G‘ kabi harflarning qo‘shaloq yozilishini hisobga olmaydi.",
       "customer_discovery": "Asoschilar kundalik hayotda ona tilimizda o‘ynash uchun sifatli mobil o‘yinlar yo‘qligini va mavjud universal o‘yinlar o‘zbek tilining fonetik xususiyatlariga mos kelmasligini kuzatishgan holda ushbu loyihani boshlashgan.",
@@ -5029,11 +5029,11 @@
         "magistratura"
       ],
       "tags": [
-        "B2C",
-        "Kontent",
-        "Ijtimoiy_ta’sir",
-        "Ta’lim",
-        "EdTech"
+        "b2c",
+        "kontent",
+        "ijtimoiy_ta’sir",
+        "ta’lim",
+        "edtech"
       ],
       "problem": "Alisher Navoiyning boy ilmiy merosi, asarlari va u haqdagi ishonchli manbalar internet tarmog‘ida juda tarqoq holda joylashgan. Bugungi yoshlar uchun ularni o‘qish, tushunish va qulay shaklda topish imkoniyatini beruvchi yagona markazlashgan raqamli platforma yetishmayapti.",
       "customer_discovery": "Asoschilar yoshlar va talabalarning mumtoz adbiyotni o‘rganishda duch kelayotgan qiyinchiliklarini, shuningdek, Navoiy nomidagi stipendiyalarga tayyorgarlik ko‘rishdagi ma’lumot yetishmasligini kuzatish davomida ushbu g‘oyani topishgan.",
@@ -5070,11 +5070,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Marketpleys",
-        "B2B",
-        "Logistika",
-        "Telegram_bot"
+        "sun’iy_intellekt",
+        "marketpleys",
+        "b2b",
+        "logistika",
+        "telegram_bot"
       ],
       "problem": "Yuk va mashina e’lonlari yuzlab Telegram guruhlarida tartibsiz holda tarqoq joylashgan. Vositachilar va dispetcherlar har bir bitimdan 10-15% miqdorida yuqori komissiya olib, jarayonni qiyinlashtiradi.",
       "customer_discovery": "Asoschilar yuk tashish jarayonidagi tartibsizliklar, haydovchilarning bo‘sh qatnovlari va guruhlardagi e’lonlarni qo‘lda qidirish qiyinligini ko‘rib, logistika bozoridagi shaffoflik yo‘qligini tahlil qilishgan va ushbu platformani yaratishgan.",
@@ -5113,11 +5113,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Telegram_bot",
-        "Veb-servis",
-        "B2B",
-        "Agrotech"
+        "sun’iy_intellekt",
+        "telegram_bot",
+        "veb-servis",
+        "b2b",
+        "agrotech"
       ],
       "problem": "Ekinlardagi kasalliklar faqatgina ular yaqqol ko‘zga tashlana boshlagandagina aniqlanadi, bu vaqtda esa o‘simlikka va hosildorlikka jiddiy zarar yetib ulgurgan bo‘ladi. Shuningdek, zamonaviy va erta tashxislash vositalari ko‘pincha mayda fermerlar uchun qimmat va murakkablik qiladi.",
       "customer_discovery": "Mualliflar qishloq xo‘jaligi sohasidagi fermerlar va agronomlarning har kuni yuzma-yuz keladigan muammolarini, xususan, hosilni o‘z vaqtida saqlab qolishdagi qiyinchiliklarni o‘rganish jarayonida ushbu g‘oyaga kelishgan. Mayda dehqonlar uchun qulay, qo‘shimcha qurilma talab qilmaydigan arzon mobil yechim yo‘qligi aniqlangan.",
@@ -5156,11 +5156,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Telegram_bot",
-        "SaaS",
-        "Onlayn_ta’lim",
-        "B2B2C"
+        "sun’iy_intellekt",
+        "telegram_bot",
+        "saas",
+        "onlayn_ta’lim",
+        "b2b2c"
       ],
       "problem": "Haydovchilik guvohnomasini olish uchun nazariy imtihonga tayyorlanishda savollarni yodlash jarayoni zerikarli va samarasiz bo‘lib, mavjud test bazalari eskirgan. Shuningdek, ko‘plab avtomaktablar o‘quvchilar hisob-kitobi, davomat va to‘lovlarni hamon qog‘ozda yoki qo‘lda yuritadi, bu esa boshqaruvni qiyinlashtiradi.",
       "customer_discovery": "Asoschilar haydovchilik guvohnomasini olish jarayonidagi qiyinchiliklar, o‘quvchilarning testlardan o‘ta olmasligi hamda avtomaktablardagi byurokratiya va shaffof emasligini o‘rganish natijasida ushbu muammoni hal qilishga qaror qilishgan.",
@@ -5196,11 +5196,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2C",
-        "Kontent",
-        "EdTech",
-        "Oflayn"
+        "mobil_ilova",
+        "b2c",
+        "kontent",
+        "edtech",
+        "oflayn"
       ],
       "problem": "O‘zbek tilidagi kitoblarning qonuniy raqamli nusxalarini internetda yagona joydan topish juda qiyin. Shu sababli kitobxonlar sifatli kontentga ega bo‘lolmayapti, mahalliy mualliflar esa raqamli asarlaridan yetarli darajada daromad ko‘rmayapti.",
       "customer_discovery": "Asoschilar o‘zbek tilidagi kitoblarni o‘qish jarayonida qog‘oz kitoblar qimmatligi, ularni har doim olib yurish noqulayligi hamda raqamli muhitda piratlik avj olganini ko‘rib bu muammoni hal qilishga qaror qilishgan.",
@@ -5238,11 +5238,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "B2B",
-        "Tibbiy_xizmatlar",
-        "AI",
-        "OflaynAI"
+        "sun’iy_intellekt",
+        "b2b",
+        "tibbiy_xizmatlar",
+        "ai",
+        "oflaynai"
       ],
       "problem": "Radiolog va shifokorlarning MRT, KT va rentgen tasvirlarini hamda ko‘plab tibbiy hujjatlarni qo‘lda ko‘rib chiqishga vaqti yetmaydi. Shuningdek, bemorlarning shaxsiy ma’lumotlarini xorijiy yoki noma’lum bulutli serverlarga yuborish jiddiy maxfiylik xavfini tug‘diradi.",
       "customer_discovery": "Asoschilar shifokorlar va tibbiyot muassasalari xodimlari bilan muloqot qilib, ular kundalik ish jarayonida minglab tibbiy hujjatlar va tasvirlarni tahlil qilishda ortiqcha vaqt yo‘qotishayotganini va ma’lumotlar xavfsizligi eng og‘riqli nuqta ekanini payqashgan.",
@@ -5278,11 +5278,11 @@
         "magistratura"
       ],
       "tags": [
-        "Bolalar_uchun",
-        "Onlayn_ta'lim",
-        "Xalqaro_bozor",
-        "B2C",
-        "EdTech"
+        "bolalar_uchun",
+        "onlayn_ta'lim",
+        "xalqaro_bozor",
+        "b2c",
+        "edtech"
       ],
       "problem": "Ko'plab maktab o'quvchilari maktab dasturidan tashqariga chiqib o'z bilimlarini sinab ko'rish, xalqaro miqyosdagi tengdoshlari bilan bellashish hamda o'z potensialini global darajada baholash imkoniyatiga ega emas.",
       "customer_discovery": "Ta'lim sohasidagi mutaxassislar va o'qituvchilar an'anaviy fan olimpiadalarining faqat mahalliy darajada qolib ketayotganini, chekka hududlardagi iqtidorli bolalarning xalqaro musobaqalarga yetib borishi qiyinligini kuzatishgan holda ushbu g'oyani topishgan.",
@@ -5319,10 +5319,10 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "Marketpleys",
-        "B2C",
-        "Tibbiy_xizmatlar"
+        "mobil_ilova",
+        "marketpleys",
+        "b2c",
+        "tibbiy_xizmatlar"
       ],
       "problem": "Uy sharoitida bemorlarga ukol, tomchilatma yoki tibbiy muolajalar zarur bo‘lganda ishonchli, malakali hamshiralarni tezda topish qiyin. Shuningdek, xizmat narxlarining oldindan kelishilmagani va shaffof emasligi fuqarolarga qiyinchilik tug‘diradi.",
       "customer_discovery": "Asoschilar kundalik hayotda oila a'zolari yoki tanishlari kasal bo‘lganda malakali hamshirani uyni tark etmasdan topish qanchalik mashaqqatli ekanini va bu jarayonda narxlar nazoratsizligini o‘z boshidan kechirib, ushbu muammoni texnologiya yordamida hal qilishga qaror qilishgan.",
@@ -5359,11 +5359,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun-iy_intellekt",
-        "Telegram_bot",
-        "B2C",
-        "Til_organish",
-        "EdTech"
+        "sun-iy_intellekt",
+        "telegram_bot",
+        "b2c",
+        "til_organish",
+        "edtech"
       ],
       "problem": "IELTS Speaking imtihoniga tayyorlanayotgan talabalar uchun professional repetitorlar yoki native speaker'lar bilan mock test topshirish juda qimmat turadi va har doim ham o'quvchining vaqtiga mos keladigan imtihonchi topilmaydi. Oqibatda talabalar o'z xatolarini mustaqil ravishda to'g'ri baholay olishmaydi va band score'ni oshirishda qiynalishadi.",
       "customer_discovery": "Asoschilar o'zlarining va tanishlarining IELTS imtihoniga tayyorgarlik jarayonidagi moliyaviy qiyinchiliklarni hamda malakali imtihonchilar yetishmasligi muammosini o'rganish davomida ushbu g'oyaga kelishgan. Xususan, hududlardagi yoshlar uchun arzon va istalgan vaqtda ishlaydigan baholash vositasi yo'qligi aniqlangan.",
@@ -5399,11 +5399,11 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "SaaS",
-        "B2B",
-        "VoiceAI",
-        "OvozliAgent"
+        "sun’iy_intellekt",
+        "saas",
+        "b2b",
+        "voiceai",
+        "ovozliagent"
       ],
       "problem": "Global nutq texnologiyalari o‘zbek tilini tushunishda qiynaladi va sun’iy talaffuz qiladi. Shuningdek, mahalliy bizneslar mijozlarning qo‘ng‘iroqlariga tunu kun 24/7 rejimda javob berish uchun yetarlicha operator topa olmaydi va call-markaz xarajatlari yuqori bo‘ladi.",
       "customer_discovery": "Asoschilar Toshkentda bizneslar bilan muloqot qilish davomida mijozlarga xizmat ko‘rsatish bo‘limlarida qo‘ng‘iroqlar ko‘pligini, operatorlar ulgurmayotganini hamda mavjud xalqaro ovozli botlar o‘zbek tilini mutlaqo tushunmasligini kuzatib, ushbu loyihaga asos solishgan.",
@@ -5441,10 +5441,10 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "B2B",
-        "CRM",
-        "Tibbiy_xizmatlar",
+        "saas",
+        "b2b",
+        "crm",
+        "tibbiy_xizmatlar",
         "avtomatlashtirish"
       ],
       "problem": "Ko‘p stomatologiya klinikalarida bemorlarni yozish va shifokorlar jadvali haligacha qog‘oz daftarlarda yuritiladi. Bu esa navbatlar chalkashishiga, bemorlarning vaqtida kelmasligiga va moliyaviy hisobotlarni yuritishda xatoliklarga olib keladi.",
@@ -5481,11 +5481,11 @@
         "magistratura"
       ],
       "tags": [
-        "Mobil_ilova",
-        "B2C",
-        "Ish_qidirish",
-        "Xalqaro_bozor",
-        "Aggregator"
+        "mobil_ilova",
+        "b2c",
+        "ish_qidirish",
+        "xalqaro_bozor",
+        "aggregator"
       ],
       "problem": "Chet elda ishlayotgan va yashayotgan o‘zbekistonliklar o‘zlari uchun zarur bo‘lgan bo‘sh ish o‘rinlari, uy-joy ijarasi va pochta xizmatlari haqidagi ma’lumotlarni topishda qiynalishadi. Chunki bu kabi e’lonlar o‘nlab tartibsiz Telegram guruhlari va ijtimoiy tarmoq sahifalariga sochilib ketgan bo‘lib, kerakli ma’lumotni qidirish ko‘p vaqt oladi.",
       "customer_discovery": "Asoschilar xorijdagi vatandoshlar duch keladigan kundalik qiyinchiliklarni, xususan, Telegram guruhlaridagi e’lonlar oqimi tartibsiz ekanligini va ishonchli manba topish muammosini shaxsiy kuzatuv hamda muloqotlar davomida aniqlashgan.",
@@ -5521,11 +5521,11 @@
         "magistratura"
       ],
       "tags": [
-        "DeveloperTools",
-        "B2B",
-        "Design2Code",
-        "Automation",
-        "HTML_CSS"
+        "developertools",
+        "b2b",
+        "design2code",
+        "automation",
+        "html_css"
       ],
       "problem": "Dizaynerlar tayyorlagan PSD yoki boshqa dizayn maketlarini dasturchilar noldan HTML va CSS kodiga o'tkazishda juda ko'p vaqt va resurs yo'qotadilar. Bu jarayon takroriy va ko'pincha qo'l mehnati talab qilishi sababli mahsulotni bozorga chiqarish muddatini kechiktiradi.",
       "customer_discovery": "Asoschilar veb-ishlab chiqish va dizayn agentliklarida ishlagan paytlarida dizaynerlar va frontend dasturchilar o'rtasidagi kommunikatsiya hamda kod yozishdagi takroriy jarayonlar qanchalik ko'p vaqt olishini o'z tajribalarida ko'rib, ushbu muammoni avtomatlashtirish g'oyasiga kelishgan.",
@@ -5561,10 +5561,10 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "Telegram_bot",
-        "Mobil_ilova",
-        "B2C",
+        "sun’iy_intellekt",
+        "telegram_bot",
+        "mobil_ilova",
+        "b2c",
         "arzon_yechim"
       ],
       "problem": "Yangi foydali odatni boshlash juda oson, biroq uni har kuni barqaror davom ettirish qiyin. Tizimli kuzatuv va eslatma tizimi bo‘lmagani sababli, boshlangan ezgu odatlar ko‘pincha bir-ikki hafta ichida tashlab qo‘yiladi.",
@@ -5602,10 +5602,10 @@
         "magistratura"
       ],
       "tags": [
-        "Sun’iy_intellekt",
-        "B2C",
-        "Onlayn_ta’lim",
-        "EdTech",
+        "sun’iy_intellekt",
+        "b2c",
+        "onlayn_ta’lim",
+        "edtech",
         "test_simulyatori"
       ],
       "problem": "Talabalar va o‘quvchilar qo‘lidagi o‘tgan imtihon materiallari, konspektlar tartibsiz va ulardan samarali mashq testi tuzib chiqish ko‘p vaqt talab qiladi. An'anaviy usulda savollar bazasini shakllantirish va bilimlarni tekshirish jarayoni avtomatlashtirilmagan.",
@@ -5642,11 +5642,11 @@
         "magistratura"
       ],
       "tags": [
-        "Telegram_bot",
-        "B2C",
-        "Oyinlar",
-        "Sport_va_fitnes",
-        "Gamifikatsiya"
+        "telegram_bot",
+        "b2c",
+        "oyinlar",
+        "sport_va_fitnes",
+        "gamifikatsiya"
       ],
       "problem": "Odamlar sport, siyosat va iqtisodiy voqealar bo‘yicha o‘z taxminlarini bahslashishni yaxshi ko‘radi, biroq qimor o‘yinlari va pul tikish qonunga zid hamda moliyaviy xavfli hisoblanadi. Natijada, do‘stlar davrasidagi qizg‘in bahslarni xavfsiz va qonuniy tarzda raqobat muhitiga aylantirish imkoniyati yo‘q edi.",
       "customer_discovery": "Asoschilar do‘stlar va tanishlar o‘rtasida futbol o‘yinlari va valyuta kurslari bo‘yicha tez-tez garovsiz bahslar bo‘lib o‘tishini, lekin bu bahslar natijasi qayd etilmay qolib ketishini kuzatib, ushbu jarayonni o‘yin (gamification) formatiga o‘tkazish g‘oyasini o‘ylab topishgan.",
@@ -5683,8 +5683,8 @@
         "magistratura"
       ],
       "tags": [
-        "HRTech",
-        "B2B",
+        "hrtech",
+        "b2b",
         "marketplace",
         "remote_work",
         "recruiting"
@@ -5723,11 +5723,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Payments",
-        "B2B",
-        "PaaS",
-        "API"
+        "fintech",
+        "payments",
+        "b2b",
+        "paas",
+        "api"
       ],
       "problem": "Lotin Amerikasi va rivojlanayotgan bozorlarda bizneslar uchun zamonaviy va tezkor raqamli to‘lov tizimlarini integratsiya qilish qiyin va qimmatga tushadi. Mavjud an'anaviy bank infratuzilmasi esa kichik va o‘rta biznes ehtiyojlarini to‘liq qondira olmaydi.",
       "customer_discovery": "Asoschilar xalqaro pul o‘tkazmalari va transchegaraviy to‘lovlardagi qiyinchiliklarni o‘rganish jarayonida har qanday kompaniya o‘zining to‘lov tizimiga ega bo‘lishi uchun yagona API platformasi yetishmasligini payqashgan.",
@@ -5762,11 +5762,11 @@
         "magistratura"
       ],
       "tags": [
-        "DevOps",
-        "CloudComputing",
-        "B2B",
-        "DeveloperTools",
-        "PaaS"
+        "devops",
+        "cloudcomputing",
+        "b2b",
+        "developertools",
+        "paas"
       ],
       "problem": "Kompaniyalar va dasturchilar o'z ilovalarini joylashtirish va tarqatish uchun AWS, GCP yoki Azure kabi bulutli platformalarda infratuzilmani o'zlari boshqarishda ko'p vaqt va resurs yo'qotadilar. An'anaviy usulda xavfsizlik va muvofiqlikni ta'minlash murakkab va qimmatga tushadi.",
       "customer_discovery": "Asoschilar dasturiy ta'minotni ishlab chiqish jarayonida infratuzilmani sozlash va boshqarish jamoalar uchun asosiy vaqtni oluvchi to'siq ekanligini o'z tajribalarida ko'rib, bu jarayonni avtomatlashtirish kerakligini tushunishgan.",
@@ -5802,10 +5802,10 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "translation",
-        "B2B",
-        "SaaS",
+        "b2b",
+        "saas",
         "localization"
       ],
       "problem": "Global bozorga chiqishni istagan yirik kompaniyalar turli tillardagi mijozlar bilan muloqot qilishda va tarjima jarayonini boshqarishda til to'siqlariga duch kelishadi. An'anaviy tarjima agentliklari juda sekin ishlaydi va qimmatga tushadi.",
@@ -5843,11 +5843,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "SaaS",
-        "Soliq",
-        "B2B",
-        "RaqamliMoliya"
+        "fintech",
+        "saas",
+        "soliq",
+        "b2b",
+        "raqamlimoliya"
       ],
       "problem": "Kichik va o'rta bizneslar uchun soliq hisobotlarini topshirish, elektron hisob-fakturalarni yuritish va moliyaviy boshqaruv jarayonlari juda murakkab, ko'p vaqt va qog'ozbozlik talab qiladi. An'anaviy usullar xatolarga yo'l qo'yish ehtimolini oshiradi va moliyaviy resurslarni isrof qiladi.",
       "customer_discovery": "Asoschilar Hindistonda soliq tizimi va biznes hisob-kitoblari o'ta murakkabligini hamda tadbirkorlar har oy soliq va buxgalteriya ishoralariga juda ko'p vaqt sarflayotganini o'z tajribalari va bozor tahlili orqali aniqlashgan.",
@@ -5884,11 +5884,11 @@
         "magistratura"
       ],
       "tags": [
-        "SolarPower",
-        "Fintech",
-        "Climate",
-        "B2C",
-        "RenewableEnergy"
+        "solarpower",
+        "fintech",
+        "climate",
+        "b2c",
+        "renewableenergy"
       ],
       "problem": "Rivojlanayotgan mamlakatlarda uy xo‘jaliklari uchun elektr energiyasi tarifi qimmat va an'anaviy elektr tarmoqlari tez-tez uzilishlarga uchraydi. Shu bilan birga, quyosh panelini sotib olish uchun aholida boshlang‘ich mablag‘ yetishmaydi.",
       "customer_discovery": "Asoschilar Meksikada elektr energiyasi narxi AQShdagiga qaraganda yuqori, quyosh nuri esa yetarlicha ko‘p ekanligini, biroq aholi qimmat uskunalarni birdaniga sotib ololmasligini payqab, moliyalashtirish va yetkazib berish zanjirini birlashtiruvchi model yaratishdi.",
@@ -5925,11 +5925,11 @@
         "magistratura"
       ],
       "tags": [
-        "MedTech",
-        "Onkologiya",
-        "Biotibbiyot",
-        "TibbiyApparat",
-        "Soglik"
+        "medtech",
+        "onkologiya",
+        "biotibbiyot",
+        "tibbiyapparat",
+        "soglik"
       ],
       "problem": "Saraton kasalligini tashxislash jarayoni ko‘pincha juda ko‘p vaqt talab etadi va tibbiyot tizimiga katta yuklama beradi. Bir nechta bosqichli tahlillar natijasini kutish esa bemor hayoti uchun qimmatli vaqtni yo‘qotishga olib keladi.",
       "customer_discovery": "Asoschilar tibbiy laboratoriyalardagi tahlil natijalarini yetkazishdagi kechikishlar va mavjud sitologik tekshiruv usullarining eskirganligini o‘rganish jarayonida ushbu muammoni hal qilish zarurligini tushunib yetishgan.",
@@ -5966,11 +5966,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Payments",
-        "Banking",
-        "SaaS",
-        "B2B"
+        "fintech",
+        "payments",
+        "banking",
+        "saas",
+        "b2b"
       ],
       "problem": "Hindistonda onlayn to'lovlar sohasi juda qoloq bo'lib, kichik va o'rta bizneslar, shuningdek startaplar uchun to'lovlarni qabul qilish murakkab, qimmat va uzoq vaqt talab qiluvchi jarayon edi.",
       "customer_discovery": "Asoschilar Harshil Mathur va Shashank Kumar 2014-yilda Hindistondagi raqamli to'lovlar tizimining muammolarini o'zlarining biznes urinishlari davomida ko'rib, kichik tadbirkorlar duch kelayotgan moliyaviy to'siqlarni tushunib yetishdi.",
@@ -6005,11 +6005,11 @@
         "magistratura"
       ],
       "tags": [
-        "Kiberxavfsizlik",
-        "B2B",
-        "IT",
-        "TarmoqHimoyasi",
-        "DasturiyTa'minot"
+        "kiberxavfsizlik",
+        "b2b",
+        "it",
+        "tarmoqhimoyasi",
+        "dasturiyta'minot"
       ],
       "problem": "Zamonaviy tashkilotlar o'zlarining IT tarmoqlariga kirib kelgan yashirin va davlat darajasidagi xakerlik guruhlarining (APT) harakatlarini o'z vaqtida aniqlay olmaydi. Kiberjinoyatchilar ko'pincha himoya tizimlaridan oldinda yurib, tarmoq bo'ylab sezilmay harakat qilishadi va muhim ma'lumotlarni o'g'irlashadi.",
       "customer_discovery": "Xavfsizlik bo'yicha mutaxassis Gadi Evron korxonalarning kiberhujumlarga qarshi kurashishda doimo himoyalanish holatida qolayotganini va tajovuzkorlarni o'z vaqtida to'xtata olmayotganini kuzatib, ushbu loyihaga asos solgan.",
@@ -6045,11 +6045,11 @@
         "magistratura"
       ],
       "tags": [
-        "DesignTools",
-        "DeveloperTools",
-        "SaaS",
-        "B2B",
-        "Collaboration"
+        "designtools",
+        "developertools",
+        "saas",
+        "b2b",
+        "collaboration"
       ],
       "problem": "Dizaynerlar tayyorlagan maketlar dasturchilarga yetib borguncha ko'plab tushunmovchiliklar yuzaga keladi va o'lchamlar, ranglar hamda shriftlar bo'yicha doimiy aniqlashtirishlar talab etiladi. Bu esa mahsulotni bozorga chiqarish muddatini kechiktiradi va jamoalar o'rtasidagi vaqt yo'qotilishiga olib keladi.",
       "customer_discovery": "Asoschilar o'zlarining oldingi dasturlash va dizayn faoliyatida mahsulot ishlab chiqish jarayonidagi tartibsizliklarni va jamoalararo aloqa uzilishlarini shaxsan boshidan kechirishgan. Ular dizayner va dasturchi tilini birdek tushunadigan yagona ko'prik yaratish zarurligini payqashgan.",
@@ -6209,9 +6209,9 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "B2B",
-        "AI",
+        "fintech",
+        "b2b",
+        "ai",
         "savdo_moliya",
         "startap"
       ],
@@ -6249,11 +6249,11 @@
         "magistratura"
       ],
       "tags": [
-        "Solar",
-        "Climate",
-        "Energy",
-        "OffGrid",
-        "B2C"
+        "solar",
+        "climate",
+        "energy",
+        "offgrid",
+        "b2c"
       ],
       "problem": "Rivojlanayotgan hududlarning olis qishloqlarida markazlashgan elektr tarmog‘iga ulanmagan xonadonlar doimiy elektr taqchilligidan aziyat chekadi. An’anaviy dizel generatorlari esa qimmat, ekologiyaga zararli va kundalik ehtiyojlarni qoplash uchun noqulay hisoblanadi.",
       "customer_discovery": "Asoschilar Nilmi Senaratna va Dan Rosa 2015-yilda G‘arbiy Afrikaning qishloq hududlariga safar qilib, mahalliy aholining elektr energiyasiga bo‘lgan o‘tkir ehtiyojini va mavjud qimmat muqobillar qanchalik og‘irlik qilishini o‘rganish natijasida ushbu muammoni aniqlashgan.",
@@ -6289,11 +6289,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Payments",
-        "B2B",
-        "Banking",
-        "Y_Combinator"
+        "fintech",
+        "payments",
+        "b2b",
+        "banking",
+        "y_combinator"
       ],
       "problem": "Janubi-Sharqiy Osiyo mintaqasida turli davlatlar va banklar o'rtasida transchegaraviy onlayn to'lovlarni amalga oshirish murakkab, qimmat va texnik jihatdan parchalangan edi.",
       "customer_discovery": "Asoschilar mintaqada elektron tijorat va internet banking rivojlanayotgan bir paytda yagona to'lov standartlari va API interfeyslari yo'qligini, kichik bizneslar mijozlardan pul qabul qilishda qiynalayotganini o'z tajribalarida payqashgan.",
@@ -6330,11 +6330,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Payments",
-        "B2B",
-        "Infratuzilma",
-        "API"
+        "fintech",
+        "payments",
+        "b2b",
+        "infratuzilma",
+        "api"
       ],
       "problem": "Rivojlanayotgan davlatlarda internet orqali savdo qiluvchi kichik va o‘rta bizneslar uchun xaridorlardan onlayn to‘lovlarni qabul qilish murakkab, qimmat va texnik jihatdan og‘ir jarayon edi. Mavjud bank tizimlari esa zamonaviy veb-saytlar va mobil ilovalar bilan oson integratsiyalanmasdi.",
       "customer_discovery": "Asoschilar Lagos shahrida biznes yuritish va elektron tijoratni rivojlantirish jarayonida mahalliy tadbirkorlar to‘lovlarni qabul qilishda qanday byurokratik va texnik to‘qnashuvlarga duch kelayotganini shaxsan o‘zlarida sinab ko‘rib aniqlashgan.",
@@ -6370,11 +6370,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "DeveloperTools",
-        "SaaS",
-        "B2B",
-        "Mobile"
+        "ai",
+        "developertools",
+        "saas",
+        "b2b",
+        "mobile"
       ],
       "problem": "Mobil ilovalarni ishlab chiqish jarayonida xatoliklar va ishlashdagi nosozliklarni o'z vaqtida aniqlash hamda ularni bartaraf etish dasturchilar uchun ko'p vaqt va resurs talab qiladigan og'riqli jarayon hisoblanadi. An'anaviy monitoring vositalari esa ko'pincha keraksiz ma'lumotlarni ko'paytirib yuboradi va muammoning asl sababini topishni qiyinlashtiradi.",
       "customer_discovery": "Asoschilar mobil ilovalar yaratish jarayonida xatolarni qo'lda qidirish va ularni foydalanuvchilar shikoyat qilgandagina aniqlash jamoalar samaradorligini keskin tushirayotganini o'z tajribalaridan kelib chiqib payqashgan. Dasturlash jarayonini tezlashtiruvchi va xatolarni avtomat hal qiluvchi vositalarga bo'lgan ehtiyoj ularni ushbu platformani yaratishga undagan.",
@@ -6410,11 +6410,11 @@
         "magistratura"
       ],
       "tags": [
-        "Kiberxavfsizlik",
-        "API",
-        "SuniyIntellekt",
-        "B2B",
-        "Cloud"
+        "kiberxavfsizlik",
+        "api",
+        "suniyintellekt",
+        "b2b",
+        "cloud"
       ],
       "problem": "Zamonaviy ilovalar va raqamli xizmatlar API (dasturiy interfeys) texnologiyalariga tayanadi, biroq ular yetarli darajada himoyalanmagani sababli kiberjinatchilar uchun asosiy nishonga aylanmoqda. An'anaviy xavfsizlik vositalari API orqali amalga oshiriladigan murakkab va yashirin hujumlarni o'z vaqtida aniqlay olmaydi.",
       "customer_discovery": "Asoschilar korporativ tarmoqlar va bulutli ilovalarning jadal raqamlashuvi jarayonida ayniqsa moliya va elektron tijorat tizimlarida API orqali sodir etilayotgan ma'lumotlar sizib chiqishi holatlarini o'rganish chog'ida ushbu bo'shliqni payqashgan.",
@@ -6450,11 +6450,11 @@
         "magistratura"
       ],
       "tags": [
-        "Ecommerce",
-        "Logistika",
-        "B2C",
-        "RivojlanayotganBozor",
-        "OnlaynSavdo"
+        "ecommerce",
+        "logistika",
+        "b2c",
+        "rivojlanayotganbozor",
+        "onlaynsavdo"
       ],
       "problem": "Rivojlanayotgan davlatlarda xalqaro brendlar va talab yuqori bo‘lgan sifatli mahsulotlarni mahalliy bozorga to‘g‘ridan-to‘g‘ri, qulay va hamyonbop narxda olib kelishda logistika, bojxona hamda yetkazib berish muammolari mavjud.",
       "customer_discovery": "Asoschilar Misr va Yaqin Sharq bozorida iste'molchilar chet eldan sifatli kiyim-kechak hamda kosmetika mahsulotlarini sotib olishda yuqori to‘lovlar va uzoq kutish vaqtlaridan qiynalishayotganini ko‘rib, ushbu xizmatga ehtiyoj yuqoriligini aniqlashgan.",
@@ -6490,11 +6490,11 @@
         "magistratura"
       ],
       "tags": [
-        "Marketplace",
-        "Logistics",
-        "B2B",
-        "Transport",
-        "India"
+        "marketplace",
+        "logistics",
+        "b2b",
+        "transport",
+        "india"
       ],
       "problem": "Shaharlararo yuk tashish va logistika sohasida yuk egalari va haydovchilar o‘rtasidagi shaffoflikning yo‘qligi, bo‘sh qolgan yuk mashinalari va ortiqcha vositachilar sababli xarajatlarning yuqoriligi katta muammo edi. Yuklarni o‘z vaqtida va xavfsiz yetkazish uchun tezkor aloqa tizimi yetishmas edi.",
       "customer_discovery": "Asoschilar Hindistonning yirik logistika markazlari va Haydarobod shahrida yuk tashish bozoridagi tartibsizliklarni, yuk mashinasi haydovchilarining mijoz topishdagi qiyinchiliklarini va kichik bizneslarning ortiqcha xarajat qilayotganini kuzatib, ushbu muammoni aniqlashgan.",
@@ -6530,11 +6530,11 @@
         "magistratura"
       ],
       "tags": [
-        "Supply_Chain",
-        "Agriculture",
-        "AgTech",
-        "B2B",
-        "Logistika"
+        "supply_chain",
+        "agriculture",
+        "agtech",
+        "b2b",
+        "logistika"
       ],
       "problem": "An'anaviy qishloq xo'jaligi ta'minot zanjiri juda parchalangan bo'lib, vositachilar ko'pligi sababli shaffof emas va fermerlar o'z mahsulotlari uchun adolatli daromad olisholmaydi. Shuningdek, qog'ozbozlik va hosil sifatini baholashda inson omilining yuqoriligi jarayonni sekinlashtiradi.",
       "customer_discovery": "Asoschilar qishloq xo'jaligi bozorlaridagi ulkan tafovutni va kichik fermerlarning bozorga to'g'ridan-to'g'ri chiqish imkoni yo'qligini kuzatib, ta'minot zanjirini raqamlashtirish zarurligini tushunishgan.",
@@ -6652,10 +6652,10 @@
         "magistratura"
       ],
       "tags": [
-        "Ecommerce",
-        "Retail",
-        "B2B",
-        "Marketplace",
+        "ecommerce",
+        "retail",
+        "b2b",
+        "marketplace",
         "arzon_yechim"
       ],
       "problem": "Kichik uy-joy tadbirkorlari va kichik do'kon egalari yuqori komissiya to'lovlari, murakkab logistika hamda onlayn savdo platformalarini boshqarish qiyinligi sababli raqamli bozorga chiqishda qiynalishadi.",
@@ -6693,11 +6693,11 @@
         "magistratura"
       ],
       "tags": [
-        "HealthTech",
-        "Biotech",
-        "Diagnostics",
-        "ArzonYechim",
-        "Tibbiyot"
+        "healthtech",
+        "biotech",
+        "diagnostics",
+        "arzonyechim",
+        "tibbiyot"
       ],
       "problem": "Rivojlanayotgan hududlarda infeksion kasalliklarni tezkor aniqlash qimmat va uzoq vaqt talab qiladi. Qishloq joylarida laboratoriya jihozlari va malakali mutaxassislar yetishmasligi o‘z vaqtida tashxis qo‘yishga to‘sqinlik qiladi.",
       "customer_discovery": "Ta'sischilar tibbiy xizmatlar yetib borishi qiyin bo'lgan hududlardagi shifoxonalarda bemorlar laboratoriya natijalarini kunlab kutishga majbur bo'layotganini ko'rib, ushbu muammoni hal qilishga qaror qilishgan.",
@@ -6734,11 +6734,11 @@
         "magistratura"
       ],
       "tags": [
-        "B2B",
-        "SportsTech",
-        "Ticketing",
-        "FraudPrevention",
-        "SaaS"
+        "b2b",
+        "sportstech",
+        "ticketing",
+        "fraudprevention",
+        "saas"
       ],
       "problem": "Tadbirlar va sport o'yinlari uchun chiptalarni sotishda firibgarlik holatlari va spekulyatsiya (qora bozor) keng tarqalgan. Tashkilotchilar ikkilamchi bozorni nazorat qila olmagani sababli daromaddan ayriladi va haqiqiy muxlislar qimmat narxlarda chipta sotib olishga majbur bo'ladi.",
       "customer_discovery": "Asoschilar Lotin Amerikasidagi yirik konsert va futbol o'yinlariga chipta xarid qilishdagi qiyinchiliklarni, shuningdek, chiptalarni qalbaki tarzda qayta sotish holatlarini shaxsan kuzatib, tashkilotchilar duch keladigan moliyaviy yo'qotishlarni o'rganish natijasida ushbu g'oyaga kelishgan.",
@@ -6817,7 +6817,7 @@
         "dron",
         "xavfsizlik",
         "robototexnika",
-        "AI",
+        "ai",
         "mudofaa"
       ],
       "problem": "Zamonaviy shaharlar va muhim obyektlar hududiga ruxsatsiz uchuvchisiz uchish apparatlari (dronlar) kirib kelishi jiddiy xavfsizlik va josuslik muammolarini keltirib chiqarmoqda. An'anaviy havo mudofaa tizimlari kichik dronlarga nisbatan samarasiz va qimmat turadi.",
@@ -6896,11 +6896,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "B2B",
-        "Sales",
-        "Automation",
-        "CRM"
+        "ai",
+        "b2b",
+        "sales",
+        "automation",
+        "crm"
       ],
       "problem": "Savdo jamoalari har kuni yuzlab sovuq va issiq potensial mijozlarga (leads) qo‘ng‘iroq qilish va elektron xat yuborish kabi bir xil turdagi zerikarli ma'muriy ishlarga juda ko‘p vaqt sarflaydi. Natijada malakali mijozlarni o‘z vaqtida aniqlash va ular bilan bog‘lanish jarayoni sekinlashib, savdo samaradorligi pasayib ketadi.",
       "customer_discovery": "Asoschilar B2B kompaniyalarining savdo bo‘limlari va menejerlari mijozlar bazasini qayta ishlash va CRM tizimiga ma'lumot kiritish kabi qo‘l mehnati talab qiladigan ishlarga ish vaqtining yarmidan ko‘pini sarflashini kuzatishgan. Shu muammoni hal qilish uchun sun'iy intellekt yordamida mijozlar bilan avtomatik muloqot qiluvchi yordamchi yaratish g‘oyasi tug‘ilgan.",
@@ -6940,7 +6940,7 @@
         "kovorking",
         "ofis",
         "frilanser",
-        "B2B",
+        "b2b",
         "startap_markazi"
       ],
       "problem": "Rivojlanayotgan hududlarda yangi tashkil etilgan startaplar, kichik korxonalar va frilanserlar uchun qulay joylashgan, barcha zarur infratuzilma bilan ta'minlangan va arzon narxdagi ofis maydonlarini topish qiyin. An'anaviy ofisni ijaraga olish esa yuqori boshlang'ich xarajatlar va uzoq muddatli shartnomalarni talab qiladi.",
@@ -7018,9 +7018,9 @@
         "magistratura"
       ],
       "tags": [
-        "CivicTech",
-        "GovTech",
-        "B2G",
+        "civictech",
+        "govtech",
+        "b2g",
         "demokratiya",
         "onlayn_ovoz"
       ],
@@ -7058,11 +7058,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "Healthcare",
-        "Telemedicine",
-        "Consumer",
-        "Skincare"
+        "ai",
+        "healthcare",
+        "telemedicine",
+        "consumer",
+        "skincare"
       ],
       "problem": "Dermatologik va teri parvarishi bo'yicha mutaxassislarga uchrashish qimmat, navbatlar esa uzoq vaqt oladi. Aksariyat odamlar oddiy teri va soch muammolari uchun malakali tibbiy maslahat olishda qiyinchiliklarga duch kelishadi.",
       "customer_discovery": "Asoschilar teri muammolarini davolash jarayonidagi qiyinchiliklar va professional dermatologik yordamning hammaga birdek yetishmasligini kuzatib, ushbu sohani raqamlashtirish zaruriyatini payqashgan.",
@@ -7099,11 +7099,11 @@
         "magistratura"
       ],
       "tags": [
-        "Community",
-        "Social",
-        "MobileApp",
-        "B2C",
-        "Beauty"
+        "community",
+        "social",
+        "mobileapp",
+        "b2c",
+        "beauty"
       ],
       "problem": "Ayollar o'zlarining soch turmaklarini tez-tez o'zgartiradilar va har safar yangi uslub, salon, ishlatilgan mahsulotlar hamda narxlar haqida ishonchli ma'lumot topishda qiynalishadi. Ko'pincha ular begona odamlardan ko'chada so'rab yurishga yoki ijtimoiy tarmoqlardan uzoq qidirishga majbur bo'lishadi.",
       "customer_discovery": "Asoschilarning o'zlari ham zamonaviy soch turmaklari va ularga xizmat ko'rsatuvchi salonlar haqida ma'lumot izlashda qiyinchiliklarga duch kelishgan. Ular ayollarning soch parvarishiga qanchalik talabchan ekanini va bu borada yagona ma'lumotlar bazasi yo'qligini tushunib yetishgan.",
@@ -7140,11 +7140,11 @@
         "magistratura"
       ],
       "tags": [
-        "AudioContent",
-        "Subscription",
-        "CreatorEconomy",
-        "MobileApp",
-        "B2C"
+        "audiocontent",
+        "subscription",
+        "creatoreconomy",
+        "mobileapp",
+        "b2c"
       ],
       "problem": "Ispan tilida so'zlashuvchi aholi uchun sifatli audio kitoblar, meditatsiyalar va mualliflik audiolari tarqoq holda joylashgan edi. Kontent yaratuvchilar o'z ijodidan adolatli va barqaror daromad topishda qiynalishgan, foydalanuvchilar esa bitta qulay platformada turli xil audio mahsulotlarni topa olishmagan.",
       "customer_discovery": "Asoschilar lotin amerikalik foydalanuvchilar orasida kitob o'qishga vaqt yetishmasligi, lekin audio formatga qiziqish yuqoriligini sezishgan. Shuningdek, mintaqadagi ijodkorlarning o'z muxlislaridan bevosita monetizatsiya qilish imkoniyati yo'qligini tahlil qilib, ushbu ilovani yaratishgan.",
@@ -7180,11 +7180,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Kredit",
-        "Mikrosugurta",
-        "BaaS",
-        "MoliyaviyInklyuziya"
+        "fintech",
+        "kredit",
+        "mikrosugurta",
+        "baas",
+        "moliyaviyinklyuziya"
       ],
       "problem": "Rivojlanayotgan mamlakatlarda aholining katta qismi bank xizmatlari bilan to'liq qamrab olinmagan va rasmiy kredit olishda jiddiy to'qnashuvlarga duch keladi. Banklar esa mijozlarning kredit tarixini baholashda qiyinchiliklarga duch kelib, mikrokreditlash jarayonini sekinlashtiradi.",
       "customer_discovery": "Asoschilar Nigeriya va boshqa Afrika davlatlarida oddiy aholi va kichik biznes egalari uchun shoshilinch moliyaviy yordam olish naqadar qiyin ekanini ko'rib, ushbu xizmatni raqamlashtirish zarurligini payqashgan.",
@@ -7223,11 +7223,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "B2B",
-        "SupplyChain",
-        "GlobalTrade",
-        "Platform"
+        "fintech",
+        "b2b",
+        "supplychain",
+        "globaltrade",
+        "platform"
       ],
       "problem": "Sanoat korxonalari va yirik zavodlar uchun zarur bo'lgan ehtiyot qismlar, xomashyo hamda sanoat mollarini (MRO) topish, xarid qilish va moliyalashtirish jarayoni juda murakkab, ko'p vaqt talab qiluvchi va shaffof bo'lmagan tizimga ega edi.",
       "customer_discovery": "Asoschilar yirik ishlab chiqarish korxonalari va davlat tashkilotlari ta'minot zanjirida vositachilar ko'pligidan qiynalayotganini, shuningdek, uzoq muddatli moliyalashtirish yetishmasligini o'zlarining shaxsiy logistika va savdo tajribalarida aniqlashgan.",
@@ -7265,11 +7265,11 @@
         "magistratura"
       ],
       "tags": [
-        "HealthTech",
-        "AI",
+        "healthtech",
+        "ai",
         "diagnostika",
         "radiologiya",
-        "B2B",
+        "b2b",
         "arzon_yechim"
       ],
       "problem": "Rivojlanayotgan hududlardagi shifoxonalar malakali radiologlar yetishmasligi, zamonaviy diagnostika uskunalari qimmatligi hamda internet va elektr ta'minotidagi uzilishlar sababli bemorlarga sifatli xizmat ko'rsata olmaydi.",
@@ -7307,11 +7307,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Raqamli_hamyon",
-        "Pul_otkazmalari",
-        "B2C",
-        "Mobil_ilova"
+        "fintech",
+        "raqamli_hamyon",
+        "pul_otkazmalari",
+        "b2c",
+        "mobil_ilova"
       ],
       "problem": "Ko'plab migrantlar va bank hisobiga ega bo'lmagan ishchilar o'z ish haqini naqdlashtirishda, uni xavfsiz saqlashda va oilasiga xalqaro miqyosda pul yuborishda katta to'siqlar hamda yuqori komissiya to'lovlariga duch kelishadi.",
       "customer_discovery": "Asoschilar immigrantlar va bank xizmatlari yetib bormagan qatlamlar har kuni moliyaviy amaliyotlarda qanday qiyinchiliklar va ortiqcha xarajatlarga duch kelayotganini tahlil qilish jarayonida ushbu ehtiyojni aniqlashgan.",
@@ -7348,10 +7348,10 @@
         "magistratura"
       ],
       "tags": [
-        "Marketplace",
-        "HomeServices",
-        "B2C",
-        "B2B",
+        "marketplace",
+        "homeservices",
+        "b2c",
+        "b2b",
         "servis",
         "avtomatlashtirish"
       ],
@@ -7389,11 +7389,11 @@
         "magistratura"
       ],
       "tags": [
-        "Marketplace",
-        "B2B",
-        "E-Commerce",
-        "Logistika",
-        "Savdo"
+        "marketplace",
+        "b2b",
+        "e-commerce",
+        "logistika",
+        "savdo"
       ],
       "problem": "Afrika qit'asidagi kichik va o'rta bizneslar uchun xalqaro va mintaqaviy savdoni amalga oshirish, ishonchli hamkorlarni topish hamda to'lov shartlarini kelishish juda murakkab va xavfli jarayon edi. Xalqaro logistika va ta'minot zanjiridagi byurokratiya hamda shaffof emaslik tadbirkorlarning rivojlanishiga to'sqinlik qilardi.",
       "customer_discovery": "Asoschilar Afrika davlatlari o'rtasidagi savdo-sotiq an'anaviy ravishda juda ko'p qog'ozbozlik va vositachilarga tayanib qolganini, bu esa kichik bizneslarning xarajatlarini keskin oshirib yuborishini o'z tajribalari va bozor tahlillari davomida aniqlashgan.",
@@ -7429,11 +7429,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Neobank",
-        "SME",
-        "B2B",
-        "RaqamliMoliya"
+        "fintech",
+        "neobank",
+        "sme",
+        "b2b",
+        "raqamlimoliya"
       ],
       "problem": "Rivojlanayotgan Afrika mamlakatlarida kichik va o'rta biznes vakillari an'anaviy bank xizmatlaridan foydalanishda katta qiyinchiliklarga duch kelishadi. Hisob ochish jarayonining murakkabligi, to'lovlarni o'tkazishdagi yuqori komissiyalar va shaffof emaslik tadbirkorlarning rivojlanishini sekinlashtiradi.",
       "customer_discovery": "Asoschilar mahalliy bozorlarni o'rganish davomida minglab kichik va o'rta biznes egalari ofislarida naqd pul bilan ishlashga majbur bo'layotgani va ularda zamonaviy raqamli to'lov terminallari hamda B2B bank xizmatlari yetishmasligini kuzatishgan.",
@@ -7471,11 +7471,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "EnergyData",
-        "B2B",
-        "BillPayment",
-        "EmergingMarkets"
+        "fintech",
+        "energydata",
+        "b2b",
+        "billpayment",
+        "emergingmarkets"
       ],
       "problem": "Afrika davlatlarida, xususan Nigeriyada kommunal to'lovlarni amalga oshirish, elektr energiyasi uchun haq to'lash jarayonlari qog'ozbozlik va eskirgan tizimlar tufayli juda murakkab va noqulay edi. Shuningdek, kichik bizneslar xalqaro hamkorlarga to'lov qilishda va moliyaviy muassasalar mijozlarning to'lov qobiliyatini baholashda ishonchli ma'lumot topa olmay qiynalardi.",
       "customer_discovery": "Asoschilar kundalik hayotda elektr energiyasi va kommunal xizmatlar uchun navbatda turish, to'lovlarni o'z vaqtida o'tkazishdagi qiyinchiliklarni o'z boshlaridan kechirib, aholi uchun bu jarayonni raqamlashtirish zarurligini anglab yetishgan.",
@@ -7552,11 +7552,11 @@
         "magistratura"
       ],
       "tags": [
-        "Telekommunikatsiya",
-        "WiFI",
-        "ArzonYechim",
-        "Infratuzilma",
-        "Web3"
+        "telekommunikatsiya",
+        "wifi",
+        "arzonyechim",
+        "infratuzilma",
+        "web3"
       ],
       "problem": "Rivojlanayotgan hududlarda aholi va qurilmalar uchun yuqori tezlikdagi internet narxi juda qimmat bo‘lib, sifatli ulanish yetishmaydi. Bu esa foydalanuvchilarning internet xizmatlaridan to‘liq foydalanishiga to‘sqinlik qiladi.",
       "customer_discovery": "Asoschilar so‘nggi o‘n yil davomida mobil ilovalar sohasida ishlash jarayonida foydalanuvchilarning xizmatdan voz kechishiga eng asosiy sabab arzon internet yo‘qligini tushunib yetishdi. Yerda ishlash va foydalanuvchilarni jalb qilish chog‘ida doimiy yomon aloqa muammosiga duch kelib, ushbu muammoni hal qilishga qaror qilishdi.",
@@ -7593,11 +7593,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "ComputerVision",
-        "DataLabeling",
-        "Crowdsourcing",
-        "B2B"
+        "ai",
+        "computervision",
+        "datalabeling",
+        "crowdsourcing",
+        "b2b"
       ],
       "problem": "Kompyuter va sun'iy intellekt modellari tasvirlar va videolarni o'zi mustaqil taniy olishi uchun ularga juda ko'p miqdorda sifatli belgilangan (annotatsiya qilingan) ma'lumotlar kerak bo'ladi. Ushbu ma'lumotlarni qo'lda tayyorlash kompaniyalar uchun juda ko'p vaqt va inson resursini talab qiladigan og'riqli jarayondir.",
       "customer_discovery": "Asoschilar mashinani o'rganish va avtonom transport vositalari bilan ishlayotganda AI modellariga ma'lumot tayyorlash naqadar qiyin va qimmat turishini o'z tajribalarida ko'rib, yirik korxonalar uchun yordamchi jamoa va platforma yaratish g'oyasini o'ylab topishgan.",
@@ -7633,11 +7633,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "SaaS",
-        "API",
-        "Kreditlash",
-        "Moliyaviy_inklyuziya"
+        "fintech",
+        "saas",
+        "api",
+        "kreditlash",
+        "moliyaviy_inklyuziya"
       ],
       "problem": "Ko'plab kichik moliya tashkilotlari va notijorat banklar zamonaviy kreditlash va skoring tizimlarini noldan ishlab chiqish uchun katta mablag' hamda vaqt sarflashga majbur bo'ladi.",
       "customer_discovery": "Asoschilar Hindiston bozorida raqamli moliyaviy xizmatlarga bo'lgan talab yuqoriligi va mavjud bank infratuzilmasi eskirganini ko'rib, ushbu muammoni hal qilishga qaror qilishgan.",
@@ -7676,8 +7676,8 @@
         "fintech",
         "neobank",
         "payments",
-        "B2B",
-        "SaaS"
+        "b2b",
+        "saas"
       ],
       "problem": "Janubi-Sharqiy Osiyo va rivojlanayotgan bozorlardagi kichik va o'rta bizneslar, shu jumladan kichik do'konlar an'anaviy bank xizmatlaridan foydalanishda katta qiyinchiliklarga duch kelishadi. To'lovlarni qabul qilish, hisob-kitob qilish, kredit olish va inventarni boshqarish jarayonlari juda murakkab va tarqoq holatda edi.",
       "customer_discovery": "Asoschilar Amazon, Grab, Quora va Traveloka kabi yetakchi kompaniyalarda ishlagan davrida kichik tadbirkorlar va chakana savdo nuqtalari kundalik moliyaviy amaliyotlarda duch keladigan to'siqlar va naqd pulsiz iqtisodiyotga o'tishdagi yetishmovchiliklarni o'rganish natijasida ushbu muammoni aniqlashgan.",
@@ -7714,11 +7714,11 @@
         "magistratura"
       ],
       "tags": [
-        "Klimat",
-        "Biochar",
-        "Agrotexnika",
-        "ChiqqindilarniQaytaIshlash",
-        "UglerodNeytralligi"
+        "klimat",
+        "biochar",
+        "agrotexnika",
+        "chiqqindilarniqaytaishlash",
+        "uglerodneytralligi"
       ],
       "problem": "Afrika qishloq xo'jaligida iqlim o'zgarishi natijasida haroratning keskin ko'tarilishi fermerlar hosildorligini pasaytirmoqda va oziq-ovqat hamda qishloq xo'jaligi chiqindilari ekologiyaga jiddiy zarar yetkazmoqda.",
       "customer_discovery": "Asoschilar qishloq xo'jaligi mahsulotlarini qayta ishlash jarayonida yuzaga keladigan ko'plab organik chiqindilar va palm yong'og'i qobig'idan oqilona foydalanish mumkinligini payqab, ushbu loyihaga asos solishgan.",
@@ -7754,11 +7754,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Superapp",
-        "Banking",
-        "MobileWallet",
-        "B2C"
+        "fintech",
+        "superapp",
+        "banking",
+        "mobilewallet",
+        "b2c"
       ],
       "problem": "Lotin Amerikasi aholisining katta qismi an'anaviy bank xizmatlaridan foydalana olmaydi va bank filiallariga bormasdan turib onlayn to'lovlarni amalga oshirishda qiyinchiliklarga duch keladi.",
       "customer_discovery": "Asoschilar mintaqadagi aholining bank xizmatlari bilan qamrab olinmaganligini va kundalik moliyaviy amaliyotlar uchun oddiy mobil ilova yetishmasligini o'rganish jarayonida aniqlashgan.",
@@ -7794,11 +7794,11 @@
         "magistratura"
       ],
       "tags": [
-        "HealthTech",
-        "DigitalHealth",
-        "Insurance",
-        "Telemedicine",
-        "B2C"
+        "healthtech",
+        "digitalhealth",
+        "insurance",
+        "telemedicine",
+        "b2c"
       ],
       "problem": "Rivojlanayotgan davlatlarda aholi uchun sifatli tibbiy sug‘urta olish va malakali shifokorlar xizmatidan foydalanish juda qimmat hamda murakkab muammo hisoblanadi. An’anaviy tibbiyot tizimlari byurokratik va shaffof emasligi sababli oddiy fuqarolar o‘z vaqtida davolana olmaydi.",
       "customer_discovery": "Asoschilar Nigeriya va boshqa rivojlanayotgan hududlarda aholining tibbiy xizmatlarga to‘lov qobiliyati pastligi hamda sug‘urta qoplamasi yetishmasligini o‘rganish jarayonida bu ehtiyojni aniqlashgan. Shifoxonalardagi uzun navbatlar va qog‘ozbozlik tizimini raqamlashtirish zarurligini tushunishgan.",
@@ -7875,10 +7875,10 @@
         "magistratura"
       ],
       "tags": [
-        "MedTech",
-        "EMR",
-        "HealthcareIT",
-        "B2B",
+        "medtech",
+        "emr",
+        "healthcareit",
+        "b2b",
         "raqamli_tibbiyot"
       ],
       "problem": "Rivojlanayotgan mamlakatlardagi shifoxonalar va tibbiyot muassasalarida bemorlar ma'lumotlarini qog'ozda yuritish keng tarqalgan bo'lib, bu ma'lumotlarning yo'qolishiga, qog'ozbozlikka va tibbiy xizmat sifatining pasayishiga olib keladi. Shuningdek, tibbiyot muassasalarining moliyaviy resurslarga ega chiqishi va davlat statistikasini yuritish murakkab jarayon hisoblanadi.",
@@ -7918,7 +7918,7 @@
       ],
       "tags": [
         "cloud_kitchen",
-        "QSR",
+        "qsr",
         "foodtech",
         "avtomatlashtirish",
         "yetkazib_berish"
@@ -7957,11 +7957,11 @@
         "magistratura"
       ],
       "tags": [
-        "DeepLearning",
-        "GenerativeAI",
-        "AI",
-        "B2B",
-        "VideoTech"
+        "deeplearning",
+        "generativeai",
+        "ai",
+        "b2b",
+        "videotech"
       ],
       "problem": "Raqamli olamda va videolarda yuz qismlarini tanib olish dasturlaridan himoyalanish hamda inson qiyofasini raqamlashtirishda yuqori sifatli va tabiiy animatsiyalarni yaratish qiyin va qimmat jarayon hisoblanadi. Oddiy ijodkorlar va dasturchilar uchun realistik video personajlarni tayyorlash texnik jihatdan murakkab muammo bo'lib qolmoqda.",
       "customer_discovery": "Asoschilar raqamli xavfsizlik va yuzni tanish texnologiyalarining shaxsiy maxfiylikka tahdidini o'rganish jarayonida ushbu ehtiyojni aniqlashgan. Keyinchalik chuqur o'rganish va sun'iy intellekt yordamida shaxsiy ma'lumotlarni himoya qilish bilan birga, statik rasmlarni jonlantirish imkoniyatini yaratish g'oyasiga kelishgan.",
@@ -7996,11 +7996,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Payments",
-        "B2B",
+        "fintech",
+        "payments",
+        "b2b",
         "arzon_yechim",
-        "India"
+        "india"
       ],
       "problem": "Hindistondagi bizneslar mijozlardan har oylik obuna, ijara, o'qish to'lovlari yoki kredit qoldiqlarini yig'ishda qog'ozbozlik va qo'lda bajariladigan bank o'tkazmalari sababli katta vaqt hamda mablag' yo'qotishardi. An'anaviy to'lov usullari murakkab va xatolarga moyil edi.",
       "customer_discovery": "Asoschilar Hindistonda moliyaviy xizmatlar va kichik bizneslar o'rtasidagi to'lov jarayonlarining o'ta qog'ozga asoslanganligini kuzatishgan. Ayniqsa, mikro moliya va ta'lim muassasalari muntazam to'lovlarni yig'ishda qiynalayotganini payqab, raqamli yechim yaratishga qaror qilishgan.",
@@ -8037,11 +8037,11 @@
         "magistratura"
       ],
       "tags": [
-        "AssistiveTech",
-        "IoT",
-        "Hardware",
-        "Accessibility",
-        "Sensors"
+        "assistivetech",
+        "iot",
+        "hardware",
+        "accessibility",
+        "sensors"
       ],
       "problem": "Ko'zi ojiz va zaif ko'radigan insonlar kundalik hayotda, gavjum ko'chalarda mustaqil harakatlanishda va to'siqlarni o'z vaqtida sezishda jiddiy qiyinchiliklarga duch kelishadi. An'anaviy hassa yoki yo'lboshlovchi itlar har doim ham barcha xavf-xatarlarni, ayniqsa tana qismidan yuqoridagi to'siqlarni o'z vaqtida aniqlay olmaydi.",
       "customer_discovery": "Asoschilar ko'zi ojiz insonlarning jamiyatda mustaqil yashashi uchun zamonaviy texnologik yechimlar yetishmasligini kuzatishgan. Ko'zi ojiz foydalanuvchilar bilan bevosita muloqot qilib, ularning kundalik harakatlanishidagi og'riqli nuqtalarini chuqur o'rganishgan holda ushbu g'oyani ishlab chiqishgan.",
@@ -8077,10 +8077,10 @@
         "magistratura"
       ],
       "tags": [
-        "HRTech",
-        "Recruiting",
-        "B2B",
-        "SaaS",
+        "hrtech",
+        "recruiting",
+        "b2b",
+        "saas",
         "arzon_yechim"
       ],
       "problem": "Hindistonda mehnat bozori jadal sur'atlar bilan o'sib borayotgan bir paytda, ish beruvchilar ko'plab spam va soxta rezyumelar oqibatida haqiqiy va malakali kadrlarni topishda qiynalishadi. Oddiy rezyume platformalari keraksiz ma'lumotlarga to'lib ketgani sababli vaqt yo'qotishga olib keladi.",
@@ -8117,7 +8117,7 @@
         "magistratura"
       ],
       "tags": [
-        "Marketplace",
+        "marketplace",
         "transport",
         "ijara",
         "agregator",
@@ -8157,11 +8157,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Payments",
-        "API",
-        "B2B",
-        "Banking"
+        "fintech",
+        "payments",
+        "api",
+        "b2b",
+        "banking"
       ],
       "problem": "Hindistonda internet bizneslar va marketpleyslar uchun ommaviy to‘lovlarni qabul qilish, pulni tezkor taqsimlash hamda mijozlarning bank hisob raqamlarini avtomatik tekshirish jarayonlari murakkab va eskirgan bank tizimlari tufayli juda sekin ishlar edi.",
       "customer_discovery": "Asoschilar mamlakatda elektron tijorat va xizmat ko‘rsatish sektori jadal rivojlanayotgan paytda, tadbirkorlar har bir tranzaksiya va to‘lovni qayta ishlashda banklar bilan bog‘liq ko‘plab byurokratik to‘siqlarga duch kelayotganini payqashgan.",
@@ -8198,10 +8198,10 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "SaaS",
-        "B2B",
-        "NoCode",
+        "fintech",
+        "saas",
+        "b2b",
+        "nocode",
         "avtomatlashtirish"
       ],
       "problem": "Korxonalarning moliya va buxgalteriya bo‘limlari turli manbalardan keladigan millionlab tranzaksiyalarni qo‘lda solishtirish va tekshirishga majbur bo‘lishadi. Bu jarayon juda ko‘p vaqt oladi, inson xatolari ehtimolini oshiradi va moliyaviy nazoratni qiyinlashtiradi.",
@@ -8279,11 +8279,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Consumer",
-        "Payments",
-        "RaqamliHamyon",
-        "B2C"
+        "fintech",
+        "consumer",
+        "payments",
+        "raqamlihamyon",
+        "b2c"
       ],
       "problem": "Ko'pgina aholi an'anaviy bank xizmatlaridan foydalana olmaydi yoki bank hisob raqamini ochish va uni yuritish jarayonlari murakkabligi sababli moliyaviy xizmatlardan chetda qoladi. Naqd pul bilan ishlash kundalik xaridlarda va shaxslararo o'tkazmalarda ko'plab noqulayliklarni keltirib chiqaradi.",
       "customer_discovery": "Asoschilar Lotin Amerikasi va Meksika bozorida bank xizmatlari bilan qamrab olinmagan aholi ulushi yuqoriligini hamda kundalik to'lovlarda raqamli vositalarga ehtiyoj katta ekanini o'rganish jarayonida aniqlashgan.",
@@ -8322,11 +8322,11 @@
         "magistratura"
       ],
       "tags": [
-        "Robot_Jarrohligi",
-        "Tibbiy_Uskunalar",
-        "Suniy_Intellekt",
-        "Sog_liqni_Saqlash",
-        "B2B"
+        "robot_jarrohligi",
+        "tibbiy_uskunalar",
+        "suniy_intellekt",
+        "sog_liqni_saqlash",
+        "b2b"
       ],
       "problem": "Murakkab jarrohlik amaliyotlarida, xususan tizza va son bo'g'imlarini almashtirish operatsiyalarida inson omili xatoliklari yuqori bo'lib, bemorning anatomik tuzilishiga mos implant tanlash va rejalashtirish ko'p vaqt va yuqori aniqlik talab qiladi.",
       "customer_discovery": "Asoschilar tibbiy muassasalardagi jarrohlik amaliyotlarini kuzatish jarayonida mavjud navigatsiya va robototexnika tizimlari yetarlicha moslashuvchan dasturiy ta'minotga ega emasligini va bu jarayonni avtomatlashtirish zarurligini payqashgan.",
@@ -8363,11 +8363,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "SaaS",
-        "Payments",
-        "B2B",
-        "Neobank"
+        "fintech",
+        "saas",
+        "payments",
+        "b2b",
+        "neobank"
       ],
       "problem": "Kichik va o‘rta biznes egalari o‘zlarining kundalik moliyaviy amaliyotlarini, xarajatlarini boshqarish va xalqaro to‘lovlarni amalga oshirishda bir nechta turli xizmatlardan foydalanishga majbur bo‘lishadi. An’anaviy banklar esa bu jarayonlarni sekin, murakkab va ortiqcha byurokratiya bilan ta’minlaydi, bu esa tadbirkorlarning vaqtini oladi.",
       "customer_discovery": "Asoschilar Janubi-Sharqiy Osiyoda yangi startap ochish jarayonida duch kelgan moliyaviy byurokratiya va an’anaviy bank xizmatlarining eskirganligini o‘z tajribalaridan kelib chiqib payqashgan. Ular bizneslar uchun barcha moliyaviy vositalarni yagona va tezkor platformaga jamlash zarurligini tushunishgan.",
@@ -8404,10 +8404,10 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
+        "fintech",
         "soliq",
         "avtomatlashtirish",
-        "B2C",
+        "b2c",
         "moliya"
       ],
       "problem": "Rivojlanayotgan davlatlarda jismoniy shaxslar uchun daromad solig‘ini hisoblash va uni davlat idoralariga topshirish jarayoni juda murakkab, qog‘ozbozlikka asoslangan va tushunarsiz. Odamlar ko‘pincha soliq hisobotlarini o‘zlari mustaqil topshirolmay, buxgaltrlarga ortiqcha pul to‘lashga majbur bo‘ladilar yoki xatolar tufayli jarimaga tortiladilar.",
@@ -8444,11 +8444,11 @@
         "magistratura"
       ],
       "tags": [
-        "Web3",
-        "Crypto",
-        "Fintech",
-        "Stablecoin",
-        "Blockchain"
+        "web3",
+        "crypto",
+        "fintech",
+        "stablecoin",
+        "blockchain"
       ],
       "problem": "Turli blokcheyn tarmoqlari va Layer 2 yechimlari o'rtasida stablecoin aktivlarini o'tkazish ko'p vaqt talab qiladi, yuqori komissiya to'lovlari va narx siljishi (slippage) kabi qiyinchiliklarga ega.",
       "customer_discovery": "Asoschilar turli blokcheynlar va markazlashmagan moliya (DeFi) protokollari o'rtasida mablag' o'tkazish jarayonida foydalanuvchilar ortiqcha komissiya to'layotgani va tranzaksiyalar juda sekin ishlayotganini tahlil qilib, ushbu muammoni aniqlashgan.",
@@ -8485,9 +8485,9 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "B2B",
-        "HR",
+        "ai",
+        "b2b",
+        "hr",
         "avtomatlashtirish",
         "tekshiruv"
       ],
@@ -8529,7 +8529,7 @@
         "fintech",
         "education",
         "credit",
-        "B2C",
+        "b2c",
         "arzon_yechim"
       ],
       "problem": "Janubi-Sharqiy Osiyo mamlakatlarida ko'plab yoshlar moliyaviy yetishmovchilik sababli oliy ta'lim olishda qiynalishadi. An'anaviy banklar talabalarga garovsiz yoki qulay shartlarda ta'lim krediti taqdim etmaydi, bu esa yoshlarning kelajakda o'qishini davom ettirishiga to'sqinlik qiladi.",
@@ -8567,11 +8567,11 @@
         "magistratura"
       ],
       "tags": [
-        "DeveloperTools",
-        "SaaS",
-        "B2B",
-        "DesignTools",
-        "AI"
+        "developertools",
+        "saas",
+        "b2b",
+        "designtools",
+        "ai"
       ],
       "problem": "Dizaynerlar yaratgan ishlanmalarni dasturchilar qayta kodlashiga ko'p vaqt ketadi va ko'pincha tayyor mahsulot brend uslubidan chetga chiqib ketadi. Jamoalar orasidagi dizayn va kod integratsiyasi sekin hamda murakkab jarayon hisoblanadi.",
       "customer_discovery": "Asoschilar mahsulot dizayni va dasturlash (R&D) guruhlari o'rtasidagi doimiy aloqa muammolarini kuzatish davomida dizaynni to'g'ridan-to'g'ri toza kodga o'tkazish ehtiyojini payqashgan.",
@@ -8608,10 +8608,10 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "eLearning",
-        "B2B",
-        "HRTech",
+        "saas",
+        "elearning",
+        "b2b",
+        "hrtech",
         "edtech"
       ],
       "problem": "Kompaniyalar o'z xodimlarining malakasini oshirish va ularning yangi ko'nikmalarni o'rganishini boshqarishda zamonaviy, sifatli va ispan tilidagi yagona raqamli tizim topishda qiynalishadi. An'anaviy o'qitish usullari ko'p vaqt talab qiladi va xarajatlari yuqori bo'ladi.",
@@ -8651,7 +8651,7 @@
         "ecommerce",
         "grocery",
         "logistics",
-        "B2B",
+        "b2b",
         "marketplace"
       ],
       "problem": "Katta shaharlardagi ko'p qavatli uylar va yirik ofis binolarida yashovchi hamda ishlovchi insonlar kundalik oziq-ovqat mahsulotlari va maishiy xizmatlarni buyurtma qilishda yuqori logistika xarajatlari va vaqt yo'qotishlariga duch kelishadi. An'anaviy kurerlik xizmatlari har bir xonadon uchun alohida yetkazib berishni amalga oshirgani sababli oxirgi mil (last-mile) xarajatlari juda qimmatga tushadi.",
@@ -8690,11 +8690,11 @@
         "magistratura"
       ],
       "tags": [
-        "IoT",
-        "AI",
+        "iot",
+        "ai",
         "logistika",
         "avtopark",
-        "B2B"
+        "b2b"
       ],
       "problem": "Qurilish, energetika va logistika sohasidagi yirik korxonalar o'zlarining og'ir texnikalari, transport vositalari va ish joyidagi jarayonlarini samarali boshqarishda qiynaladilar. Texnikalarning kutilmaganda ishdan chiqishi, yoqilg'ining ortiqcha sarflanishi va chiqindilarning ko'payishi kompaniyalarga katta moliyaviy zarar yetkazadi.",
       "customer_discovery": "Asoschilar Yaqin Sharqdagi yirik infratuzilma va qurilish loyihalarida og'ir texnikalarning ish unumdorligi pastligini va ularni nazorat qilish mexanizmlari eskirganini ko'rib, ushbu platformani yaratish g'oyasiga kelishgan.",
@@ -8731,11 +8731,11 @@
         "magistratura"
       ],
       "tags": [
-        "Grocery",
-        "Marketplace",
-        "Logistics",
-        "SupplyChain",
-        "E-commerce"
+        "grocery",
+        "marketplace",
+        "logistics",
+        "supplychain",
+        "e-commerce"
       ],
       "problem": "Oziq-ovqat yetkazib berish bozorida vositachilarning ko'pligi sababli mahsulotlar qimmat sotiladi, tez buziladigan meva-sabzavotlar isrof bo'ladi va yetkazib berish muddati uzoq davom etadi.",
       "customer_discovery": "Ta'sischilar Stanford universitetida o'qib yurgan paytlarida va Meksikada yashaganda an'anaviy bozorlardagi ta'minot zanjiri samarasizligini hamda iste'molchilar ortiqcha pul to'layotganini kuzatib, ushbu loyihaga asos solishgan.",
@@ -8771,11 +8771,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Investitsiya",
-        "Brokerlik",
-        "Moliya",
-        "B2C"
+        "fintech",
+        "investitsiya",
+        "brokerlik",
+        "moliya",
+        "b2c"
       ],
       "problem": "Rivojlanayotgan davlatlarda aholining moliyaviy savodxonligi past bo‘lib, fond bozori va investitsiya vositalariga kirish oddiy fuqarolar uchun juda murakkab, qimmat va byurokratik to‘siqlarga boy edi.",
       "customer_discovery": "Asoschilar Indoneziya yoshlari va oddiy aholisi an'anaviy bank tizimi orqali investitsiya qilishda katta to‘siqlarga duch kelayotganini va moliyaviy xizmatlardan yetarlicha foydalana olmayotganini tahlil qilishgan.",
@@ -8812,11 +8812,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "SaaS",
-        "Payroll",
-        "B2B",
-        "HR"
+        "fintech",
+        "saas",
+        "payroll",
+        "b2b",
+        "hr"
       ],
       "problem": "Lotin Amerikasi mamlakatlarida kichik va o'rta biznes korxonalari xodimlarning ish haqi hisob-kitobi, soliqlar va kadrlar hisobini yuritishda eskirgan va qog'ozbozlikka asoslangan tizimlardan foydalanishadi. Bu esa ko'p vaqt yo'qotilishiga va inson omili tufayli xatolar kelib chiqishiga sabab bo'ladi.",
       "customer_discovery": "Asoschilar mintaqadagi korxonalarning buxgalteriya va kadrlar bo'limlaridagi kundalik qog'ozbozlik hamda murakkab soliq qonunchiligi tufayli yuzaga keladigan og'riqlarni o'rganish chog'ida ushbu muammoni aniqlashgan.",
@@ -8894,11 +8894,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "SaaS",
+        "ai",
+        "saas",
         "avtomatlashtirish",
         "call_center",
-        "tibbiyot_IT"
+        "tibbiyot_it"
       ],
       "problem": "Mahalliy xizmat ko'rsatish shoxobchalari va tibbiyot markazlariga keladigan qo'ng'iroqlarning 25 foizi javobsiz qoladi va mijozlarning 80 foizi ovozli xabar qoldirmaydi. Buning natijasida bizneslar yangi mijozlar va daromadni yo'qotishadi.",
       "customer_discovery": "Asoschilar Emmanuel va Israel Puerto-Rikoda sodir bo'lgan Mariya to'fonidan keyin shifoxonalar va mijozlar o'rtasida aloqa o'rnatish imkonsiz bo'lib qolganini ko'rib, ushbu muammoni hal qilish fikriga kelishgan.",
@@ -8935,10 +8935,10 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "tibbiyot",
-        "SogliqniSaqlash",
-        "B2B",
+        "sogliqnisaqlash",
+        "b2b",
         "raqamli_texnologiyalar"
       ],
       "problem": "Shifokorlar har kuni ko'plab tibbiy ma'lumotlar, dorilar yo'riqnomalari va kasalxona protokollarini o'rganishga juda ko'p vaqt sarflashadi. Tezkor qaror qabul qilish kerak bo'lgan holatlarda kerakli ma'lumotni topish qiyin va vaqtni oladi.",
@@ -8975,11 +8975,11 @@
         "magistratura"
       ],
       "tags": [
-        "Logistika",
-        "SaaS",
-        "Marketplace",
-        "AI_Dispatch",
-        "E-commerce"
+        "logistika",
+        "saas",
+        "marketplace",
+        "ai_dispatch",
+        "e-commerce"
       ],
       "problem": "Elektron tijorat va chakana savdo korxonalari buyurtmalarni yetkazib berish jarayonida ko'plab kurerlik xizmatlari bilan ishlashda, transport hujjatlarini rasmiylashtirishda va jo'natmalarni kuzatishda katta qiyinchiliklarga duch kelishadi. Bu jarayonlar ko'p vaqt talab qiladi va mijozlar mamnuniyatining pasayishiga olib keladi.",
       "customer_discovery": "Asoschilar Meksikadagi kichik va o'rta onlayn do'konlar mijozlarga tovarlarni yetkazib berishda bir nechta logistika kompaniyalari orasida tanlov qilish va ularni boshqarishda qiynalayotganini ko'rib, ushbu jarayonni soddalashtirish zarurligini payqashgan.",
@@ -9056,11 +9056,11 @@
         "magistratura"
       ],
       "tags": [
-        "Marketplace",
-        "Consumer",
-        "Ecommerce",
-        "Logistics",
-        "SocialCommerce"
+        "marketplace",
+        "consumer",
+        "ecommerce",
+        "logistics",
+        "socialcommerce"
       ],
       "problem": "Indoneziyaning kichik shahar va qishloqlarida kundalik iste'mol tovarlarini yetkazib berish juda qimmatga tushadi va an'anaviy logistika tarmog'i yaxshi rivojlanmagan. Hududlardagi aholi poytaxtdagi ulgurji narxlardan foydalana olmaydi va vositachilar sababli tovarlar qimmat sotib olinadi.",
       "customer_discovery": "Asoschilar kichik shaharlardagi aholi shaharliklardan ko'ra kundalik ehtiyoj mollari uchun ko'proq pul sarflayotganini kuzatishgan. Mahalliy do'konlar va jamoa yetakchilarining o'z jamoatchiligiga tovar sotishga bo'lgan ehtiyojini o'rganib chiqib, ushbu ijtimoiy savdo modelini yaratishgan.",
@@ -9178,11 +9178,11 @@
         "magistratura"
       ],
       "tags": [
-        "GenerativeAI",
-        "Chatbot",
-        "EnterpriseSoftware",
-        "AIAssistant",
-        "B2B"
+        "generativeai",
+        "chatbot",
+        "enterprisesoftware",
+        "aiassistant",
+        "b2b"
       ],
       "problem": "Kompaniyalardagi HR, IT va moliya mutaxassislari o'z ish vaqtining yarmini xodimlarning oddiy savollari va so'rovlariga javob berishga sarflashadi. O'z navbatida, oddiy xodimlar ham shaxsiy ma'lumotlar yoki maosh bo'yicha kichik savollarga javob olish uchun uzoq vaqt kutishga majbur bo'ladilar.",
       "customer_discovery": "Asoschilar yirik korxonalarda ish jarayonini kuzatish davomida xodimlar va ma'muriyat o'rtasidagi kommunikatsiyada juda ko'p vaqt yo'qotilayotganini va bu ichki samaradorlikni tushirib yuborishini aniqlashgan.",
@@ -9219,11 +9219,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "FinOps",
-        "Payments",
-        "SMB",
-        "B2B",
+        "fintech",
+        "finops",
+        "payments",
+        "smb",
+        "b2b",
         "arzon_yechim"
       ],
       "problem": "Hindistondagi 50 milliondan ortiq kichik va o'rta biznes egalari kundalik savdolarni qog'oz daftarlarda yuritadi. Mijozlarga berilgan nisyalar va qarzlar qo'lda hisoblangani bois ularni yig'ish va solishtirish jarayoni ko'p vaqt oladi hamda katta moliyaviy yo'qotishlarga olib keladi.",
@@ -9260,7 +9260,7 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
+        "fintech",
         "moliya",
         "mobil_ilovalar",
         "arzon_yechim",
@@ -9301,9 +9301,9 @@
         "magistratura"
       ],
       "tags": [
-        "EdTech",
-        "AI",
-        "Marketplace",
+        "edtech",
+        "ai",
+        "marketplace",
         "talim",
         "repetitor"
       ],
@@ -9343,11 +9343,11 @@
         "magistratura"
       ],
       "tags": [
-        "Logistika",
-        "B2B",
-        "E-tijorat",
-        "Ombor",
-        "AI"
+        "logistika",
+        "b2b",
+        "e-tijorat",
+        "ombor",
+        "ai"
       ],
       "problem": "Janubi-Sharqiy Osiyoda kichik va o'rta e-tijorat sotuvchilari o'z ombor va yetkazib berish jarayonlarini boshqarishda yuqori xarajatlar hamda kechikishlarga duch kelishadi. An'anaviy logistika xizmatlari qimmat va kichik biznes uchun moslashuvchan emas.",
       "customer_discovery": "Asoschilar mintaqadagi minglab kichik onlayn do'kon egalari buyurtmalarni o'z vaqtida yetkazib berishda qiynalayotganini va ombor ijarasi biznes uchun og'irlik qilishini kuzatishgan. Shundan so'ng ular markazlashmagan omborlarni tarmoqqa birlashtirish g'oyasini o'ylab topishgan.",
@@ -9384,7 +9384,7 @@
         "magistratura"
       ],
       "tags": [
-        "AgTech",
+        "agtech",
         "fintech",
         "qishloq_xujaligi",
         "b2b",
@@ -9426,11 +9426,11 @@
         "magistratura"
       ],
       "tags": [
-        "Logistika",
-        "B2B",
-        "Suniy_intellekt",
-        "Tauminot_zanjiri",
-        "Transport"
+        "logistika",
+        "b2b",
+        "suniy_intellekt",
+        "tauminot_zanjiri",
+        "transport"
       ],
       "problem": "Afrika qit’asida ta’minot zanjiri va logistika sohasida katta samarasizliklar mavjud bo‘lib, ishlab chiqaruvchilar o‘z yuklarini tashish uchun yuk mashinasi haydovchilarini topishda qiyinchiliklarga duch kelishar edi. Shaffoflikning yo‘qligi va kommunikatsiya bo‘shliqlari xarajatlarning oshishiga olib kelgan.",
       "customer_discovery": "Asoschilar Afrika bozoridagi logistika jarayonlarining qoloqligini, xomashyo va tayyor mahsulotlarni portlardan oxirgi iste’molchiga yetkazishdagi ortiqcha ovoragarchiliklarni o‘rganish natijasida ushbu muammoni hal qilishga qaror qilishgan.",
@@ -9466,11 +9466,11 @@
         "magistratura"
       ],
       "tags": [
-        "Kubernetes",
-        "DeveloperTools",
-        "SaaS",
-        "B2B",
-        "Cloud"
+        "kubernetes",
+        "developertools",
+        "saas",
+        "b2b",
+        "cloud"
       ],
       "problem": "Dasturchilar o‘z kodlarini sinovdan o‘tkazishda mahalliy kompyuter va bulutli serverlar o‘rtasidagi tafovutlar sababli ko‘plab xatoliklarga duch kelishadi. Har bir yangi funksiya yoki o‘zgarish uchun Kubernetes muhitini qo‘lda sozlash ko‘p vaqt oladi va resurslarni isrof qiladi.",
       "customer_discovery": "Asoschilar yirik dasturiy ta'minot jamoalarida ishlaganda, ishlab chiqish (development) va sinov (staging) muhitlarini birxillashtirish qanchalik qiyinligini o‘z tajribalaridan kelib chiqib aniqlashgan.",
@@ -9506,11 +9506,11 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "Remittances",
-        "Immigration",
-        "Neobank",
-        "B2C"
+        "fintech",
+        "remittances",
+        "immigration",
+        "neobank",
+        "b2c"
       ],
       "problem": "Xorijga, jumladan AQShga migratsiya qilayotgan mutaxassislar mahalliy moliyaviy tizimda kredit tarixiga ega bo‘lmagani sababli bank hisobini ochish, kredit karta olish va aloqa xizmatlariga ulanishda katta to‘siqlarga duch kelishadi. Shuningdek, pul o‘tkazmalari va xalqaro to‘lovlar uchun yuqori komissiya to‘lovlari mijozlarga moliyaviy zarar keltiradi.",
       "customer_discovery": "Asoschilar o‘zlarining shaxsiy migratsiya tajribasidan kelib chiqib, yangi ko‘chib kelganlar AQShning bank va kredit tizimiga moslashishda qanday qiyinchiliklarga duch kelishini o‘rganishgan. Har yili AQShga ko‘chib kelayotgan yuz minglab hindistonlik muhojirlarning ehtiyojlarini tahlil qilish orqali ushbu mahsulotga talab yuqori ekanini aniqlashgan.",
@@ -9591,11 +9591,11 @@
         "magistratura"
       ],
       "tags": [
-        "HardTech",
-        "Aviatsiya",
-        "Muhandislik",
-        "Turbina",
-        "Vertikal_integratsiya"
+        "hardtech",
+        "aviatsiya",
+        "muhandislik",
+        "turbina",
+        "vertikal_integratsiya"
       ],
       "problem": "Tijoriy aviatsiyada tezlik o'nlab yillar davomida o'zgarmasdan qoldi va mavjud yirik dvigatel ishlab chiqaruvchilar yangi avlod supersonik loyihalarni qo'llab-quvvatlashdan voz kechishdi.",
       "customer_discovery": "Asoschilar havo transportida yo'lovchilar vaqtini tejash zarurligini hamda mavjud Boeing va Airbus kabi gigantlar e'tibor bermayotgan yuqori tezlikdagi yo'nalishlar bo'shlig'ini o'rganish davomida aniqlashgan.",
@@ -9631,10 +9631,10 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "infratuzilma",
         "messenjer",
-        "B2B",
+        "b2b",
         "global"
       ],
       "problem": "Sun'iy intellekt agentlari va zamonaviy ilovalar turli xil aloqa kanallari orqali xavfsiz va masshtablanuvchi tarzda o'zaro xabar almashishda qiyinchiliklarga duch kelmoqda.",
@@ -9674,11 +9674,11 @@
         "magistratura"
       ],
       "tags": [
-        "MedTech",
-        "AI",
-        "Sog_liqni_saqlash",
-        "Avtomatlashtirish",
-        "B2B"
+        "medtech",
+        "ai",
+        "sog_liqni_saqlash",
+        "avtomatlashtirish",
+        "b2b"
       ],
       "problem": "Shifokorlar qabul jarayonida bemor bilan muloqot qilishdan tashqari, ko'p vaqtini qog'ozbozlik va tibbiy hujjatlarni to'ldirishga sarflashadi. Bu esa navbatlar ko'payishiga va shifokorning charchashiga olib keladi.",
       "customer_discovery": "Asoschilar shifokorlarning kundalik ish jarayonidagi qiyinchiliklarini va ularning vaqti hujjat ishlariga ko'p ketishini shaxsiy kuzatuvlar hamda tibbiyot xodimlari bilan suhbatlar davomida aniqlashgan.",
@@ -9716,11 +9716,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "FrontierAI",
-        "MachineLearning",
-        "Agents",
-        "SeriesA"
+        "ai",
+        "frontierai",
+        "machinelearning",
+        "agents",
+        "seriesa"
       ],
       "problem": "Frontier sun'iy intellekt tadqiqotlari va ishlanmalarini yaratish juda katta moliyaviy resurslar, ulkan hisoblash quvvatlari hamda yirik muhandislar jamoasini talab qiladi, bu esa kichik guruhlar va rivojlanayotgan davlatlar uchun kirish to'siqlarini juda baland qiladi.",
       "customer_discovery": "Anthropic, xAI va OpenAI kabi yetakchi kompaniyalarda ishlagan asoschilar tadqiqot jarayonlaridagi ortiqcha byurokratiya va inson resurslariga qaramlikni kuzatib, bu jarayonni sun'iy intellekt agentlari yordamida tubdan o'zgartirish mumkinligini tushunishdi.",
@@ -9758,11 +9758,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "Agentlar",
-        "Governance",
-        "B2B",
-        "Dasturlash"
+        "ai",
+        "agentlar",
+        "governance",
+        "b2b",
+        "dasturlash"
       ],
       "problem": "Korxonalar va yirik kompaniyalar sun'iy intellekt agentlaridan foydalanishni xohlashadi, biroq ularning nazoratsiz harakat qilishidan, xato qilishidan va xavfsizlikni buzishidan qo'rqishadi.",
       "customer_discovery": "Asoschilar dasturchilarning sun'iy intellekt modellarini amaliyotga tatbiq etishda qiynalayotgani, xususan, ularning ishini kuzatish va boshqarish vositalari yetishmasligini o'z tajribalaridan kelib chiqib aniqlashgan.",
@@ -9801,11 +9801,11 @@
         "magistratura"
       ],
       "tags": [
-        "PhysicalAI",
-        "Robotics",
-        "AI",
-        "Dataset",
-        "B2B"
+        "physicalai",
+        "robotics",
+        "ai",
+        "dataset",
+        "b2b"
       ],
       "problem": "Fizik sun'iy intellekt va robototexnika tizimlarini o'qitish uchun real zavod hamda omborxonalardagi inson harakatlari aks etgan sifatli va yirik ma'lumotlar bazasi yetishmaydi. Mavjud ma'lumotlar sun'iy ravishda yaratilgan bo'lib, haqiqiy ishlab chiqarish muhitidagi murakkabliklarni to'liq qamrab olmaydi.",
       "customer_discovery": "Asoschilar robototexnika kompaniyalari o'z mahsulotlarini real dunyo sharoitiga moslashtirishda ma'lumot yetishmovchiligidan qiynalayotganini kuzatishdi. Zavod va omborxonalarda ishchilarning kundalik faoliyatini yozib olish orqali bu muammoni hal qilish mumkinligini tushunib yetishdi.",
@@ -9888,9 +9888,9 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "SaaS",
-        "Claude",
+        "ai",
+        "saas",
+        "claude",
         "korporativ_yechim",
         "startap"
       ],
@@ -9930,11 +9930,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "SaaS",
-        "B2B",
-        "Sales",
-        "VirtualOffice"
+        "ai",
+        "saas",
+        "b2b",
+        "sales",
+        "virtualoffice"
       ],
       "problem": "Masofadan ishlaydigan va savdo bilan shug'ullanuvchi jamoalarda mijozlar bilan muloqot qilish, ularni jalb etish hamda savdo vorikasini boshqarish jarayoni murakkab va vaqt talab qiladi. An'anaviy usullar ko'p resurs sarflaydi va samaradorlik past bo'ladi.",
       "customer_discovery": "Asoschilar 2020-yil oxirida masofaviy jamoalar uchun virtual ofis yaratishdan boshlashgan. Foydalanuvchilar faoliyatini tahlil qilish davomida eng faol va ehtiyoj sezayotgan qatlam savdo jamoalari ekanligini payqab, mahsulotni sun'iy intellektga asoslangan savdo platformasiga yo'naltirishgan.",
@@ -9971,7 +9971,7 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "xavfsizlik",
         "open_source",
         "korporativ_yechim",
@@ -10013,10 +10013,10 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "DevOps",
+        "ai",
+        "devops",
         "avtomatlashtirish",
-        "B2B",
+        "b2b",
         "suniy_intellekt"
       ],
       "problem": "Katta korxonalar va yirik tizimlarda sodir bo'ladigan texnik nosozliklarni (outages) bartaraf etish uchun muhandislardan ko'p vaqt va kuch talab qilinadi. Inson omili sababli nosozlik sababini qidirish vaqt oladi va bu millionlab dollarlik zarar keltirishi mumkin.",
@@ -10056,7 +10056,7 @@
         "magistratura"
       ],
       "tags": [
-        "PhysicalAI",
+        "physicalai",
         "robototexnika",
         "avtomatlashtirish",
         "qurilish",
@@ -10098,10 +10098,10 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "SDK",
+        "ai",
+        "sdk",
         "chatbot",
-        "B2B",
+        "b2b",
         "messaging"
       ],
       "problem": "Foydalanuvchilar yangi ilovalarni yuklab olish va ularni o'rnatish jarayonidan tezda charchaydilar, bu esa yangi dasturiy mahsulotlarni o'zlashtirishda katta to'siqni yuzaga keltiradi. Natijada ko'plab foydali sun'iy intellekt xizmatlari oxirgi iste'molchiga yetib bormasdan yo'qoladi.",
@@ -10139,8 +10139,8 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "DevTools",
+        "ai",
+        "devtools",
         "open_source",
         "coding_agents",
         "context_memory"
@@ -10182,10 +10182,10 @@
         "magistratura"
       ],
       "tags": [
-        "FinTech",
-        "AI",
-        "B2B",
-        "SaaS",
+        "fintech",
+        "ai",
+        "b2b",
+        "saas",
         "solopreneur",
         "moliya"
       ],
@@ -10225,11 +10225,11 @@
         "magistratura"
       ],
       "tags": [
-        "Cybersecurity",
-        "AI",
-        "DevOps",
-        "OpenSource",
-        "B2B"
+        "cybersecurity",
+        "ai",
+        "devops",
+        "opensource",
+        "b2b"
       ],
       "problem": "Sun'iy intellekt agentlari va dasturchilar tomonidan yoziladigan kodlar hajmining keskin oshishi shaxsiy kalitlar, parollar va maxfiy ma'lumotlar sizib chiqish xavfini bir necha barobar oshirgan. Hujumchilar ko'pincha tizimga kirish uchun aynan shunday himoyalanmagan ma'lumotlarni nishonga oladi va inson nazoratsiz ishlaydigan AI agentlari xavfsizlikni zaiflashtiradi.",
       "customer_discovery": "Asoschilar zamonaviy dasturiy ta'minot yaratish jarayonida maxfiy kalitlarni (API keys, passwords) xavfsiz saqlash va jamoa bo'lib ularni boshqarish qanchalik qiyin va qo'lda bajariladigan jarayon ekanligini o'z tajribalaridan kelib chiqib aniqlashgan.",
@@ -10268,11 +10268,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "infratuzilma",
         "serverless",
         "cloud",
-        "B2B"
+        "b2b"
       ],
       "problem": "Sun'iy intellekt modellarini ishga tushirish va ularga xizmat ko'rsatish dasturchilar uchun juda qimmat va texnik jihatdan murakkab jarayon hisoblanadi. ML muhandislari resurslarni boshqarish va serverlarni sozlashga ko'p vaqt yo'qotishadi.",
       "customer_discovery": "Asoschilar mashinali o'qitish va sun'iy intellekt ilovalarini ishlab chiqish jarayonida hisoblash quvvatlarini yetkazib berish va boshqarish naqadar qiyinligini o'z tajribalaridan kelib chiqib aniqlashgan.",
@@ -10312,8 +10312,8 @@
         "magistratura"
       ],
       "tags": [
-        "DeepTech",
-        "AI",
+        "deeptech",
+        "ai",
         "optika",
         "hardware",
         "davralar"
@@ -10359,7 +10359,7 @@
         "suniy_intellekt",
         "sanoat",
         "avtomatlashtirish",
-        "B2B"
+        "b2b"
       ],
       "problem": "Sanoat korxonalarida robotlar faqat oldindan yozilgan qat'iy dasturlar asosida harakat qiladi va kutilmagan vaziyatlarda qaror qabul qila olmaydi. Zavodlardagi murakkab muhit va o'zgaruvchan sharoitlar an'anaviy robotlarning samaradorligini keskin pasaytiradi.",
       "customer_discovery": "Boston Dynamics 15 yildan ortiq vaqt davomida mukammal robototexnika apparat qismini yaratdi, ammo ularga haqiqiy mantiqiy fikrlash yetishmas edi. Google DeepMind esa vizual-til modellari ustida olib borgan tadqiqotlarini jismoniy robotlar bilan birlashtirish zaruriyatini tushundi va hamkorlikni boshladi.",
@@ -10396,11 +10396,11 @@
         "magistratura"
       ],
       "tags": [
-        "AIAgents",
-        "Fintech",
-        "B2B",
-        "AI",
-        "Payments"
+        "aiagents",
+        "fintech",
+        "b2b",
+        "ai",
+        "payments"
       ],
       "problem": "Yillik 98 trillion dollarlik B2B to‘lovlari qo‘lda tasdiqlash jarayonlari tufayli har safar 8 kundan ortiq muddatga cho‘zilib ketadi. Korxonalar o‘rtasidagi moliyaviy hisob-kitoblar va byurokratiya biznes tezligini sezilarli darajada sekinlashtiradi.",
       "customer_discovery": "Asoschilar Madridda boshqa startaplar ustida ishlayotgan paytda tanishishgan va yillar davomidagi do‘stlik natijasida sun'iy intellekt imkoniyatlarini tahlil qilishgan. Ular ichki AI agentlari insonlarning elektron pochta javoblarini kutib kunlab vaqt yo‘qotishini amaliyotda ko‘rib, ushbu loyihaga asos solishgan.",
@@ -10437,10 +10437,10 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "kiberxavfsizlik",
         "agentlar",
-        "B2B",
+        "b2b",
         "global"
       ],
       "problem": "Zamonaviy korxonalar va davlat idoralari o'zlarining axborot tizimlaridagi zaifliklarni qo'lda tekshirishga ulgurmayapti. Kiberxavfsizlik mutaxassislari yetishmasligi va xakerlar hujumlari tezlashgani sababli tizimlar tez-tez kiberxavf ostida qolmoqda.",
@@ -10480,11 +10480,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "Hardware",
-        "LokalModel",
-        "Maxfiylik",
-        "Nvidia"
+        "ai",
+        "hardware",
+        "lokalmodel",
+        "maxfiylik",
+        "nvidia"
       ],
       "problem": "Hozirgi kunda sun'iy intellekt agentlari foydalanishi uchun bulutli (cloud) serverlar va korporativ infratuzilmalardan foydalaniladi. Bu esa foydalanuvchilarning shaxsiy ma'lumotlari xavfsizligi va maxfiyligiga jiddiy xavf tug'diradi hamda internet tezligiga qaramlikni keltirib chiqaradi.",
       "customer_discovery": "Yosh asoschi zamonaviy sun'iy intellekt foydalanuvchilarining o'z ma'lumotlarini uchinchi tomon bulut xizmatlariga berishni istamasligini va mustaqil lokal qurilmalarga ehtiyoj yuqoriligini tahlil qilib, ushbu loyihaga asos solgan.",
@@ -10522,11 +10522,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "Automation",
-        "TypeSafe",
-        "MachineLearning",
-        "DeepTech"
+        "ai",
+        "automation",
+        "typesafe",
+        "machinelearning",
+        "deeptech"
       ],
       "problem": "An'anaviy katta til modellari (LLM) faqat matnli muloqot va chat uchun mo'ljallangan bo'lib, ular avtomatlashtirilgan jarayonlarda xatolarga, gallyutsinatsiyalarga yo'l qo'yadi va juda sekin hamda qimmatga tushadi.",
       "customer_discovery": "Asoschilar bozorda AI texnologiyalari oddiy dasturiy avtomatlashtirish tizimlariga integratsiya qilinganda doimiy ravishda matn tahlil qilish va ma'lumotlarni qayta ishlashda tiqilinchlarga duch kelayotganini tahlil qilishgan va maxsus qarorlar qabul qiluvchi me'moriy yechim yaratish zarurligini payqashgan.",
@@ -10564,11 +10564,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "WebScraping",
-        "API",
-        "DataAgents",
-        "SaaS"
+        "ai",
+        "webscraping",
+        "api",
+        "dataagents",
+        "saas"
       ],
       "problem": "Zamonaviy sun'iy intellekt agentlari internetdagi tarqoq, murakkab va himoyalangan ma'lumotlarni tezda topish hamda ulardan bir vaqtning o'zida foydalanishda jiddiy qiyinchiliklarga duch kelmoqda.",
       "customer_discovery": "Asoschilar avval Mendable nomli hujjatlar uchun AI chat botini yaratish jarayonida veb-ma'lumotlarni tez va sifatli ajratib olish qanchalik qiyin ekanini o'z tajribalarida ko'rib, ushbu muammoni hal qilishga qaror qilishgan.",
@@ -10606,11 +10606,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "LokalModel",
-        "GPU",
-        "OpenSource",
-        "Dasturlash"
+        "ai",
+        "lokalmodel",
+        "gpu",
+        "opensource",
+        "dasturlash"
       ],
       "problem": "Katta hajmli sun'iy intellekt modellarini bulutli serverlarda ishlatish juda qimmatga tushadi va foydalanuvchilarning shaxsiy ma'lumotlari xavfsizligiga tahdid soladi. Shuningdek, oddiy iste'molchi kompyuterlarida yirik modellar uchun yetarli resurslar mavjud emas deb hisoblanardi.",
       "customer_discovery": "Dasturchilar va AI ixlosmandlari bulutli serverlarga qilinadigan doimiy oylik to'lovlar va internet tezligiga bog'lanib qolish muammosini hal qilish zarurligini sezishdi. Jamoat dasturchisi Niko1221 iste'molchi darajasidagi videokartalar imkoniyatlarini o'rganib chiqib, oddiy shaxsiy kompyuterlarda ham yirik modellarni yurgizish mumkinligini aniqladi.",
@@ -10646,11 +10646,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "Inference",
-        "Optimization",
-        "DeepLearning",
-        "B2B"
+        "ai",
+        "inference",
+        "optimization",
+        "deeplearning",
+        "b2b"
       ],
       "problem": "Sun'iy intellekt modellarini ishga tushirish va ularning inference (javob qaytarish) jarayonini qo'lda optimallashtirish juda sekin, qimmatga tushuvchi va bir martalik yechim hisoblanadi. Bu esa yirik korxonalar uchun server xarajatlarini keskin oshirib yuboradi.",
       "customer_discovery": "Asoschilar yirik til modellari (LLM) bilan ishlovchi kompaniyalar server resurslarini tejashda qiynalayotganini va mavjud apparat ta'minotidan to'liq quvvatda foydalana olmayotganini tahlil qilish jarayonida aniqlashgan.",
@@ -10688,11 +10688,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "CustomerService",
-        "Automation",
-        "B2B",
-        "Enterprise"
+        "ai",
+        "customerservice",
+        "automation",
+        "b2b",
+        "enterprise"
       ],
       "problem": "Ko'plab yirik kompaniyalar va xizmat ko'rsatish markazlari mijozlardan kelib tushadigan millionlab murojaatlarga tezkor javob berishda ulkan moliyaviy va inson resurslari muammosiga duch kelishadi. An'anaviy koll-sentrlar ko'p vaqt talab qiladi, xodimlar yetishmovchiligi kuzatiladi va xizmat ko'rsatish tannarxi yuqori bo'ladi.",
       "customer_discovery": "Asoschilar biznes va mijozlar o'rtasidagi aloqalarda qo'llab-quvvatlash xizmatlari doimo sekin ishlayotganini va odamlar oddiy savollarga javob olish uchun uzoq vaqt navbatda turishini kuzatishgan. Tashkilotlarning bu boradagi xarajatlarini tahlil qilish jarayonida mazkur yo'nalishni to'liq avtomatlashtirish zarurligini aniqlashgan.",
@@ -10730,10 +10730,10 @@
         "magistratura"
       ],
       "tags": [
-        "PhysicalAI",
+        "physicalai",
         "robototexnika",
         "chip_dizayn",
-        "3D_idrok",
+        "3d_idrok",
         "investitsiya"
       ],
       "problem": "Robototexnika va avtonom tizimlar uchun real dunyo sharoitida atrof-muhitni aniq 3D formatda o'lchaydigan va tezkor ishlaydigan yuqori sifatli maxsus mikrosxemalar yetishmasligi mavjud.",
@@ -10771,11 +10771,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "simulyatsiya",
         "robototexnika",
         "dronlar",
-        "B2B"
+        "b2b"
       ],
       "problem": "Avtonom tizimlar, dronlar va robotlarni yaratish hamda ularni real sharoitda sinovdan o‘tkazish juda qimmat, xavfli va ko‘p vaqt talab qiladi. Real poligonda xatolikni tuzatish esa qimmatga tushadi.",
       "customer_discovery": "Asoschilar mudofaa va avtonom texnologiyalar bozoridagi jadal o‘sishni kuzatib,injenerlar va dasturchilar uchun mahsulotni real sinovga qadar xavfsiz va arzon tekshiradigan muhit yetishmasligini payqashgan.",
@@ -10812,11 +10812,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "infratuzilma",
         "inference",
         "bulutli_texnologiya",
-        "B2B"
+        "b2b"
       ],
       "problem": "Sun'iy intellekt modellarini o'qitishdan tashqari, ularni millionlab foydalanuvchilar talabiga ko'ra real vaqt rejimida tez va uzluksiz ishga tushirish (inference) juda katta hisoblash quvvati va murakkab infratuzilmani talab qiladi.",
       "customer_discovery": "Asoschilar generativ sun'iy intellekt bozorida modellar yaratishga e'tibor qaratilayotgani, biroq ularni amalda tezkor ishlatish uchun qulay server va dasturiy muhit yetishmayotganini ko'rib, ushbu bozor bo'shlig'ini aniqlashgan.",
@@ -10854,7 +10854,7 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "robototexnika",
         "zavod_avtomatlashtirish",
         "seed",
@@ -10899,11 +10899,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "Inference",
-        "Hardware",
-        "A16z",
-        "B2B"
+        "ai",
+        "inference",
+        "hardware",
+        "a16z",
+        "b2b"
       ],
       "problem": "Agentik sun'iy intellekt tizimlari o'nlab model chaqiruvlarini zanjirsimon bajaradi. Har bir bosqich turlicha apparat ta'minotini talab qiladi va hech qanday yagona chip ularning barchasini birdek samarali bajara olmaydi.",
       "customer_discovery": "Asoschilar zamonaviy sun'iy intellekt modellarini o'qitish va ishlatish jarayonida energiya sarfi yuqori va tezlik cheklanganligini kuzatib, ushbu muammoni hal qilishga qaror qilishgan.",
@@ -10941,11 +10941,11 @@
         "magistratura"
       ],
       "tags": [
-        "SaaS",
-        "Restoran",
-        "Raqamlashtirish",
-        "Avtomatlashtirish",
-        "B2B"
+        "saas",
+        "restoran",
+        "raqamlashtirish",
+        "avtomatlashtirish",
+        "b2b"
       ],
       "problem": "Ko'plab umumiy ovqatlanish shoxobchalari va kichik kafelar buyurtmalarni qabul qilish, mijozlarga xizmat ko'rsatish va ichki jarayonlarni raqamlashtirishda zamonaviy hamda arzon dasturiy ta'minot yetishmasligidan aziyat chekadi. Mavjud xorijiy yechimlar esa ko'pincha qimmat va mahalliy bozor talablariga moslashmagan.",
       "customer_discovery": "Asoschilar hududdagi umumiy ovqatlanish shoxobchalari faoliyatini o'rganib, kafelar egalari buyurtmalarni qog'ozda yuritish va qo'ng'iroqlar orqali boshqarishda ko'plab vaqt va mijoz yo'qotayotganini kuzatishgan hamda shaxsiy tajribadan kelib chiqib ushbu xizmatni yaratishgan.",
@@ -10982,10 +10982,10 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "infratuzilma",
         "fintech",
-        "B2B",
+        "b2b",
         "pre_seed"
       ],
       "problem": "Sun'iy intellektga asoslangan ilovalar va agentlar ko'payib borayotganiga qaramay, ularning ichida to'g'ridan-to'g'ri to'lovlarni qabul qilish, mahsulot sotish va reklama joylashtirish mexanizmlari yetishmaydi. Dasturchilar har safar har bir xizmat uchun alohida to'lov shlyuzlari va tijorat modullarini noldan ulashga majbur bo'lmoqda.",
@@ -11023,11 +11023,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
-        "Dizayn",
-        "Generativ_suniy_intellekt",
-        "Startap",
-        "IT"
+        "ai",
+        "dizayn",
+        "generativ_suniy_intellekt",
+        "startap",
+        "it"
       ],
       "problem": "An'anaviy dizayn jarayonlari ko'p vaqt talab qiladi va marketing hamda biznes uchun unikal, sifatli vektorli va rastrli tasvirlarni tezda yaratish qimmatga tushadi. Mavjud yirik AI modellar har doim ham dizaynerlarning aniq talablari va brend uslubiga mos kelavermaydi.",
       "customer_discovery": "Asoschisi Anna Veronika Yandeksda muhandis bo'lib ishlagan davrida dizaynerlar duch keladigan kundalik vizual kontent yaratishdagi qiyinchiliklarni ko'rgan va o'zining mustaqil sun'iy intellekt modellarini yaratish g'oyasini ilgari surgan.",
@@ -11064,11 +11064,11 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "fintech",
         "kripto",
         "komplayens",
-        "B2B"
+        "b2b"
       ],
       "problem": "Raqamli valyutalar va kriptoaktivlar hajmining keskin o'sishi moliyaviy jinoyatlar, firibgarlik va noqonuniy tranzaksiyalarning ko'payishiga olib keldi. Banklar va birjalar shubhali operatsiyalarni qo'lda kuzatishda va xalqaro regulyatorlar talablarini bajarishda katta qiyinchiliklarga duch kelmoqda.",
       "customer_discovery": "Asoschilar moliyaviy xavfsizlik va bank sektoridagi jarayonlarni tahlil qilish jarayonida tranzaksiyalarni tekshirish va komplayens talablarini ta'minlash mutaxassislar uchun juda ko'p vaqt va resurs talab qilishini payqashgan. Shu sababli jarayonni avtomatlashtirish zarurati tug'ilgan.",
@@ -11105,7 +11105,7 @@
         "magistratura"
       ],
       "tags": [
-        "AI",
+        "ai",
         "video_generatsiya",
         "startup",
         "marketing",
@@ -11146,9 +11146,9 @@
         "magistratura"
       ],
       "tags": [
-        "Fintech",
-        "AI",
-        "R&D",
+        "fintech",
+        "ai",
+        "r&d",
         "tranzaksiya",
         "avtomatlashtirish"
       ],
@@ -11229,7 +11229,7 @@
       "tags": [
         "robototexnika",
         "sanoat_avtomatlashtirish",
-        "AI",
+        "ai",
         "ishlab_chiqarish",
         "startap"
       ],
@@ -11309,9 +11309,9 @@
       "tags": [
         "avto",
         "logistika",
-        "AI",
-        "CRM",
-        "B2B"
+        "ai",
+        "crm",
+        "b2b"
       ],
       "problem": "Avto-transport brokerlari har bir buyurtma (lead) uchun uchinchi tomon platformalariga katta pul sarflaydi, foyda marjasi past, mijozlar bazasi tarqoq va qo‘lda follow-up qilishda ko‘plab buyurtmalar uzilib qoladi.",
       "customer_discovery": "Asoschilar Rustamjon Rashidov va Ulug‘bek Sobirov AQSh avto-transport logistikasi sohasida bevosita ishlab, brokerlarning asosiy yo‘qotishi — mavjud mijozlar bazasidan qayta foydalanmaslik va qo‘lda narx hisoblash ekanini aniqlashgan.",
@@ -11353,9 +11353,9 @@
       "tags": [
         "avto",
         "logistika",
-        "AI",
+        "ai",
         "avtomatlashtirish",
-        "B2B"
+        "b2b"
       ],
       "problem": "Avto-tashish brokerlari kuniga 3 soatdan ortiq vaqtini mijozlarga qo‘lda narx aytish, SMS/qo‘ng‘iroq qilish va hujjatlarni rasmiylashtirishga sarflaydi, tungi vaqtda kelgan so‘rovlar esa javobsiz qolib ketadi.",
       "customer_discovery": "Asoschi Ziyobek Turdiyev o‘zi avto-transport brokerlik kompaniyasini boshqarib, agentlarning qo‘lda ish yuritishdagi tartibsizligini ichkaridan ko‘rgan va shu og‘riqni avtomatlashtirishga kirishgan.",
@@ -11395,7 +11395,7 @@
       ],
       "tags": [
         "agro",
-        "AI",
+        "ai",
         "suv_tejamkorligi",
         "suniy_yoldosh",
         "arzon_yechim"
@@ -11440,9 +11440,9 @@
       "tags": [
         "avtomatlashtirish",
         "robototexnika",
-        "AI",
+        "ai",
         "zavod",
-        "B2B"
+        "b2b"
       ],
       "problem": "Mahalliy zavodlarda sifat nazorati inson omiliga tayanadi: ishchi charchashi sababli nuqsonli (brak) mahsulot bozorga chiqib ketadi, xorijiy avtomatlashtirish tizimlari esa qimmat va liniyani haftalab to‘xtatadi.",
       "customer_discovery": "Asoschi Hojiakbar Habibullayev mahalliy ishlab chiqarish korxonalari rahbarlari bilan gaplashib, ular qimmat kapital xarajat va uzoq to‘xtalishdan qo‘rqishini, 10 kunda ulanadigan RaaS (xizmat sifatida robot) modeliga muhtojligini aniqlagan.",
@@ -11484,7 +11484,7 @@
       "tags": [
         "robototexnika",
         "agro",
-        "IoT",
+        "iot",
         "arzon_yechim",
         "avtonom"
       ],
@@ -11526,9 +11526,9 @@
       "tags": [
         "robototexnika",
         "dron",
-        "EdTech",
+        "edtech",
         "elektronika",
-        "B2B"
+        "b2b"
       ],
       "problem": "Maktab va oliygohlarda dron muhandisligini o‘rgatishda 250 grammdan og‘ir, kamerali/GPS li dronlardan ruxsatnomasiz foydalanish qonunan taqiqlangan, o‘zbek tilida tizimli metodika va o‘qituvchilar ham yetishmaydi.",
       "customer_discovery": "Aerokosmik muhandis Mirzobek Malikov ta’lim muassasalarida robototexnika kurslari amaliy uchish apparatlari yo‘qligi sababli zamondan ortda qolayotganini ko‘rib, qonunchilikka to‘liq mos xavfsiz paket ishlab chiqqan.",
@@ -11569,8 +11569,8 @@
         "60610500"
       ],
       "tags": [
-        "AI",
-        "CAD",
+        "ai",
+        "cad",
         "elektronika",
         "hardware",
         "prototip"
@@ -11611,8 +11611,8 @@
         "70711801"
       ],
       "tags": [
-        "MedTech",
-        "AI",
+        "medtech",
+        "ai",
         "diagnostika",
         "kompyuter_ko‘rishi"
       ],
@@ -11656,8 +11656,8 @@
       "tags": [
         "avto",
         "logistika",
-        "AI",
-        "GPS",
+        "ai",
+        "gps",
         "mobil_ilova"
       ],
       "problem": "Yuk mashinasi haydovchilari kuniga 6–7 ta alohida ilova ochishga majbur: oddiy navigator fura balandligini hisobga olmaydi, yoqilg‘i narxlari eskirgan va ta’mir xarajatlari shaffof emas.",
@@ -11696,10 +11696,10 @@
         "60610100"
       ],
       "tags": [
-        "IoT",
+        "iot",
         "aqlli_uy",
         "servis",
-        "B2C"
+        "b2c"
       ],
       "problem": "Ijara bozoridagi bitimlarning katta qismi norasmiy, soxta e’lonlar ko‘p, ijarachilar 50–100% makler komissiyasi to‘laydi, mulkdorlar esa kvartira bo‘sh turishi va texnik ta’mirdan zarar ko‘radi.",
       "customer_discovery": "3,5 yillik rieltorlik tajribasiga ega asoschi Akbar Komiljonov bozorning ikkala tomonidagi ishonchsizlikni ichkaridan ko‘rib, xodimsiz ko‘rish imkonini beruvchi aqlli qulf modelini joriy qilgan.",
@@ -11736,10 +11736,10 @@
         "70610103"
       ],
       "tags": [
-        "AI",
+        "ai",
         "kiberxavfsizlik",
-        "B2B",
-        "SaaS"
+        "b2b",
+        "saas"
       ],
       "problem": "Xodimlar shaxsiy akkauntlari orqali ChatGPT va boshqa AI xizmatlariga shartnomalar, mijoz ma’lumotlari va manba kodini kiritib yubormoqda; AI ni taqiqlash esa ishlamaydi.",
       "customer_discovery": "17 yoshli asoschi Abdulloh Masaidov kompaniyalar AI dan foydalanishni nazorat qila olmayotgani va ma’lumot sizib chiqishidan xavotirlanishini ko‘rib, qurilma darajasida ishlovchi filtr yaratgan.",
@@ -11778,10 +11778,10 @@
         "70610103"
       ],
       "tags": [
-        "DevOps",
-        "AI",
+        "devops",
+        "ai",
         "telegram_bot",
-        "B2B",
+        "b2b",
         "monitoring"
       ],
       "problem": "IT jamoalar ko‘pincha server uzilishi haqida g‘azablangan mijozlardan bilib oladi, avvalgi tuzatish saboqlari chatlarda yo‘qolib ketadi, Datadog kabi xorijiy tizimlar esa juda qimmat.",
@@ -11818,9 +11818,9 @@
         "70610103"
       ],
       "tags": [
-        "DevTools",
-        "CLI",
-        "API",
+        "devtools",
+        "cli",
+        "api",
         "ochiq_kod"
       ],
       "problem": "Dasturchilar Telegram bot webhook’lari, to‘lov tizimlari yoki mobil ilovalarni lokal kompyuterda sinash uchun har safar serverga yuklash yoki qimmat tunnel servislaridan foydalanishga majbur.",
@@ -11859,11 +11859,11 @@
         "70410801"
       ],
       "tags": [
-        "ERP",
-        "AI",
-        "B2B",
+        "erp",
+        "ai",
+        "b2b",
         "avtomatlashtirish",
-        "SaaS"
+        "saas"
       ],
       "problem": "Ko‘plab korxonalar hanuz Excel yoki bir-biriga ulanmagan dasturlarda ishlaydi; an’anaviy ERP tizimlarini joriy qilish esa oylab vaqt va katta byudjet talab qiladi.",
       "customer_discovery": "Asoschi Tolib Raxmonov korxonalar uchun murakkab sozlashlarsiz, o‘z biznes jarayonini oddiy matnda tushuntirib tayyor tizim olish ehtiyoji borligini aniqlagan.",
@@ -11902,9 +11902,9 @@
       ],
       "tags": [
         "analitika",
-        "AI",
-        "B2B",
-        "SaaS"
+        "ai",
+        "b2b",
+        "saas"
       ],
       "problem": "O‘rta biznes kompaniyalarida ma’lumotlar ko‘p, lekin alohida data-analitik yollash yoki Power BI kabi qimmat vositalarni sozlash qiyin.",
       "customer_discovery": "Asoschi Diyarbek Oralbayev kompaniya rahbarlari muammolarni vaqtida ko‘rish uchun oddiy avtomatik tahlil va ogohlantirishlarga muhtojligini aniqlagan.",
@@ -11942,10 +11942,10 @@
         "70410104"
       ],
       "tags": [
-        "HoReCa",
-        "POS",
-        "AI",
-        "B2B",
+        "horeca",
+        "pos",
+        "ai",
+        "b2b",
         "ombor"
       ],
       "problem": "Restoran va umumiy ovqatlanish nuqtalari kassa, mahsulot qoldig‘i va xodimlar hisobini bir necha alohida dastur va jadvallarda yuritishi natijasida isrof va xatolar ko‘payadi.",
@@ -11985,9 +11985,9 @@
         "70410801"
       ],
       "tags": [
-        "CRM",
+        "crm",
         "mebel",
-        "B2B",
+        "b2b",
         "ishlab_chiqarish"
       ],
       "problem": "Mebel do‘konlari va sexlari buyurtmalar, avans to‘lovlari va yetkazib berish muddatlarini daftar yoki chatlarda yuritgani uchun mijozlar yo‘qoladi va kechikishlar yuz beradi.",
@@ -12025,8 +12025,8 @@
         "70610103"
       ],
       "tags": [
-        "EdTech",
-        "AI",
+        "edtech",
+        "ai",
         "aviatsiya",
         "xavfsizlik"
       ],
@@ -12064,8 +12064,8 @@
         "60210400"
       ],
       "tags": [
-        "EdTech",
-        "AI",
+        "edtech",
+        "ai",
         "gamifikatsiya",
         "mobil_ilova"
       ],
@@ -12103,11 +12103,11 @@
         "60210400"
       ],
       "tags": [
-        "EdTech",
+        "edtech",
         "gamifikatsiya",
         "mobil_ilova",
         "dizayn",
-        "B2C"
+        "b2c"
       ],
       "problem": "Ota-onalar bolalarga kundalik vazifalarni eslatish, ekran vaqtini cheklash va xavfsizligini kuzatish uchun bir nechta tarqoq ilovalardan foydalanishga majbur.",
       "customer_discovery": "Product dizayner Abdulloh Abduvosilov oilalar bilan muloqotda bolalar ota-onasining ovozli xabarlari va real sovg‘alarga almashadigan tangalar tizimiga juda yaxshi javob berishini aniqlagan.",
@@ -12143,10 +12143,10 @@
         "60410100"
       ],
       "tags": [
-        "FoodTech",
-        "AI",
+        "foodtech",
+        "ai",
         "telegram_bot",
-        "B2C"
+        "b2c"
       ],
       "problem": "Oilalar har kuni «nima ovqat qilamiz?» va «bozordan nima olish kerak?» degan savolga tizimsiz yondashib, vaqt va ortiqcha oziq-ovqatga pul sarflaydi.",
       "customer_discovery": "Asoschi Ahmadullo Nurmahamatov mahalliy foydalanuvchilar alohida ilova yuklashdan ko‘ra Telegram-bot orqali tayyor haftalik reja olishni afzal ko‘rishini aniqlagan.",
@@ -12183,9 +12183,9 @@
         "60410800"
       ],
       "tags": [
-        "AI",
-        "CRM",
-        "B2B",
+        "ai",
+        "crm",
+        "b2b",
         "avtomatlashtirish"
       ],
       "problem": "Millionlab odamlar ish, savdo va muloqotni Telegram’da olib boradi, lekin oddiy messenjer xabarlarni tushunmaydi — muhim vazifalar va mijoz kelishuvlari chatlar orasida yo‘qoladi.",
@@ -12223,11 +12223,11 @@
         "60610100"
       ],
       "tags": [
-        "SEO",
-        "AI",
+        "seo",
+        "ai",
         "marketing",
-        "SaaS",
-        "B2B"
+        "saas",
+        "b2b"
       ],
       "problem": "Kompaniyalar Google’dan tashqari endi ChatGPT, Gemini va Perplexity kabi AI qidiruvlarida ham ko‘rinishi shart, ammo kalit so‘z tahlili va doimiy kontent yozish katta resurs talab qiladi.",
       "customer_discovery": "Asoschi Yunusjon Yusupov B2B kompaniyalar AI qidiruv (GEO/AEO) orqali mijoz oqimini yo‘qotayotganini ko‘rib, to‘liq avtomatik SEO/GEO tizimini ishlab chiqqan.",
@@ -12264,9 +12264,9 @@
       ],
       "tags": [
         "marketing",
-        "AI",
+        "ai",
         "media",
-        "B2C"
+        "b2c"
       ],
       "problem": "Blogerlar va ta’lim/biznes kanallari doimiy g‘oya topish, e’tiborni tortuvchi sarlavha (hook) yozish va o‘sish barqarorligini saqlashda qiynaladi.",
       "customer_discovery": "Asoschi Abdulaziz Otaboyev kontent mualliflari bilan ishlab, aynan har bir yo‘nalishga xos viral ssenariylar tayyorlashda AI katta vaqt tejashini ko‘rsatgan.",
@@ -12304,10 +12304,10 @@
       ],
       "tags": [
         "e-tijorat",
-        "AI",
+        "ai",
         "marketing",
         "eksport",
-        "B2B"
+        "b2b"
       ],
       "problem": "Marketpleys sotuvchilari har bir tovar kartochkasi uchun sifatli rasm, video va reklama tahlili tayyorlashga katta mablag‘ va vaqt sarflaydi.",
       "customer_discovery": "Asoschi Jamshid To‘rayev e-commerce sotuvchilari bilan ishlab, vizual kontent va analitikani bitta AI oqimiga jamlash savdoni tezlashtirishini aniqlagan.",
@@ -12347,7 +12347,7 @@
         "fintech",
         "bank",
         "mobil_ilova",
-        "B2B"
+        "b2b"
       ],
       "problem": "An’anaviy banklar mijozning kundalik raqamli hayotida juda kam vaqt ishtirok etadi, chunki xizmatlar faqat pul o‘tkazmasi bilan cheklangan.",
       "customer_discovery": "Asoschi Amon Otajonov banklar bilan ishlashda kundalik servislarni (chipta, xarid, to‘lovlar) yagona ekotizimga birlashtirish mijoz sodiqligini keskin oshirishini aniqlagan.",
@@ -12383,9 +12383,9 @@
         "60610100"
       ],
       "tags": [
-        "AI",
+        "ai",
         "telegram_bot",
-        "B2C",
+        "b2c",
         "mahalliy_mentalitet"
       ],
       "problem": "Mahalliy mentalitetga mos, jiddiy oila qurish uchun qadriyatlar va maqsadlari mos insonni topish ko‘p vaqt va tartibsiz tanish-bilish izlashni talab qiladi.",
@@ -12425,7 +12425,7 @@
         "hamjamiyat",
         "ijtimoiy_tarmoq",
         "produktivlik",
-        "B2C"
+        "b2c"
       ],
       "problem": "O‘z oldiga katta maqsad qo‘ygan yoshlar atrofdan qo‘llab-quvvatlash va hamfikrlar topolmagani uchun ko‘pincha yarim yo‘lda to‘xtab qoladi.",
       "customer_discovery": "Asoschi Ahrorbek To‘xtasinov yoshlar jamoaviy muhitda va natijalarni birga nishonlaganda intizomi bir necha barobar oshishini kuzatgan.",
@@ -12462,7 +12462,7 @@
         "60411200"
       ],
       "tags": [
-        "AI",
+        "ai",
         "dizayn",
         "media",
         "avtomatlashtirish"
