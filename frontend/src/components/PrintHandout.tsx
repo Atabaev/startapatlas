@@ -2,6 +2,7 @@ import type { Startup } from "../types/startup";
 import {
   getClusterById,
   getRegionById,
+  getStageMeta,
   getStartupSpecialties,
 } from "../utils/taxonomyHelpers";
 
@@ -16,6 +17,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
   if (!startup) return null;
 
   const region = getRegionById(startup.region);
+  const stage = getStageMeta(startup.stage);
   const specialties = getStartupSpecialties(startup);
 
   return (
@@ -33,11 +35,16 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
 
         <div className="text-right text-[10px] text-slate-600 shrink-0">
           <div className="font-semibold text-slate-900">
-            Miqyos: {region?.shortLabel ?? startup.region}
+            Miqyos: {region?.shortLabel ?? startup.region} • {stage.shortLabel}
           </div>
           <div>
             Davlat: {startup.country} ({startup.founded_year})
           </div>
+          {(startup.funding_amount || startup.funding_type) && (
+            <div className="font-medium text-slate-800 mt-0.5">
+              {[startup.funding_type, startup.funding_amount].filter(Boolean).join(": ")}
+            </div>
+          )}
           {startup.website && <div className="font-mono mt-0.5">{startup.website}</div>}
         </div>
       </div>

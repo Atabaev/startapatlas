@@ -35,6 +35,7 @@ DEFAULT_MODEL = "gemini-3.8-flash"
 FALLBACK_MODELS = ("gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite")
 VALID_REGIONS = {"uzbekistan", "central_asia", "emerging_local", "global"}
 VALID_DEGREES = {"bakalavr", "magistratura"}
+VALID_STAGES = {"idea_mvp", "launched", "growth", "unicorn"}
 
 
 class StartupExtraction(BaseModel):
@@ -80,6 +81,26 @@ class StartupExtraction(BaseModel):
     )
     andijan_adaptation: str = Field(
         description="4. Mahalliy sharoitga moslashtirish (AI maslahat): Shu modelni O‘zbekiston va mahalliy bozor sharoitida qanday qo‘llash mumkin? O‘zbek tilida aniq amaliy g‘oya."
+    )
+    stage: str = Field(
+        default="launched",
+        description="Bosqichi (faqat bittasi): 'idea_mvp' (g‘oya/MVP), 'launched' (ishga tushgan faol), 'growth' (o‘sish/investitsiya olgan), 'unicorn' ($1B+ gigant).",
+    )
+    funding_type: str = Field(
+        default="",
+        description="Mablag‘ manbasi agar matnda aniq bo‘lsa (masalan: 'Venchur fond', 'Akselerator', 'Grant', 'Bootstrapped'), aks holda bo‘sh satr.",
+    )
+    funding_amount: str = Field(
+        default="",
+        description="Jalb qilingan aniq investitsiya/grant summasi agar matnda yozilgan bo‘lsa (masalan: '$560 ming', '$5.5M Seed'), aks holda bo‘sh satr.",
+    )
+    raising_target: str = Field(
+        default="",
+        description="Hozir izlanayotgan investitsiya maqsadi agar e'lon qilingan bo‘lsa (masalan: '$100 ming'), aks holda bo‘sh satr.",
+    )
+    traction: str = Field(
+        default="",
+        description="Mijozlar, foydalanuvchilar yoki daromad ko‘rsatkichi agar matnda bo‘lsa (masalan: '97 000 foydalanuvchi'), aks holda bo‘sh satr.",
     )
 
 
@@ -210,8 +231,11 @@ def _normalize_record(
     elif _is_official_product_url(str(raw_item.get("source_url", ""))):
         website = str(raw_item.get("source_url", "")).strip()
     year = extracted.founded_year if 1995 <= extracted.founded_year <= 2030 else datetime.now().year
+    stage = extracted.stage.strip().lower()
+    if stage not in VALID_STAGES:
+        stage = "launched"
 
-    return {
+    record: dict[str, Any] = {
         "id": startup_id,
         "name": extracted.name.strip(),
         "tagline": extracted.tagline.strip(),
@@ -220,6 +244,7 @@ def _normalize_record(
         "region": region,
         "website": website,
         "founded_year": year,
+        "stage": stage,
         "clusters": clusters,
         "specialty_codes": codes,
         "degrees": degrees,
@@ -235,6 +260,11 @@ def _normalize_record(
         },
         "added_at": datetime.now(timezone.utc).date().isoformat(),
     }
+    for field_name in ("funding_type", "funding_amount", "raising_target", "traction"):
+        val = str(getattr(extracted, field_name, "") or "").strip()
+        if val:
+            record[field_name] = val
+    return record
 
 
 def _load_raw_candidates(input_files: list[Path]) -> list[dict[str, Any]]:

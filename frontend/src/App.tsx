@@ -6,9 +6,10 @@ import { Pagination } from "./components/Pagination";
 import { PrintHandout } from "./components/PrintHandout";
 import { StartupCard } from "./components/StartupCard";
 import { StartupModal } from "./components/StartupModal";
-import type { RegionId, Startup, StartupDatabase } from "./types/startup";
+import type { RegionId, Startup, StartupDatabase, StartupStageId } from "./types/startup";
 import {
   getRegionById,
+  getStageMeta,
   getStartupSpecialties,
   startupMatchesSpecialty,
   taxonomy,
@@ -31,6 +32,7 @@ export function App() {
   const [searchQuery, setSearchQuery] = useState("");
   const [debouncedQuery, setDebouncedQuery] = useState("");
   const [selectedRegion, setSelectedRegion] = useState<RegionId | "all">("all");
+  const [selectedStage, setSelectedStage] = useState<StartupStageId | "all">("all");
   const [selectedCluster, setSelectedCluster] = useState<string | "all">("all");
   const [selectedSpecialty, setSelectedSpecialty] = useState<string | "all">("all");
   const [selectedTag, setSelectedTag] = useState<string | "all">("all");
@@ -102,6 +104,7 @@ export function App() {
   const indexedStartups = useMemo<IndexedStartup[]>(() => {
     return startups.map((s) => {
       const specNames = getStartupSpecialties(s).map((sp) => sp.name);
+      const stageMeta = getStageMeta(s.stage);
       const searchText = [
         s.name,
         s.tagline,
@@ -110,6 +113,11 @@ export function App() {
         s.customer_discovery,
         s.solution,
         s.andijan_adaptation,
+        stageMeta.label,
+        s.funding_type ?? "",
+        s.funding_amount ?? "",
+        s.raising_target ?? "",
+        s.traction ?? "",
         ...specNames,
         ...s.tags,
         ...s.specialty_codes,
@@ -135,6 +143,15 @@ export function App() {
     return counts;
   }, [startups]);
 
+  const stageCounts = useMemo(() => {
+    const counts: Record<string, number> = { all: startups.length };
+    for (const s of startups) {
+      const st = s.stage ?? "launched";
+      counts[st] = (counts[st] ?? 0) + 1;
+    }
+    return counts;
+  }, [startups]);
+
   const popularTags = useMemo(() => {
     const tagMap = new Map<string, number>();
     for (const s of startups) {
@@ -152,6 +169,7 @@ export function App() {
     const isDefaultView =
       !debouncedQuery &&
       selectedRegion === "all" &&
+      selectedStage === "all" &&
       selectedCluster === "all" &&
       selectedSpecialty === "all" &&
       selectedTag === "all";
@@ -164,6 +182,7 @@ export function App() {
     for (const item of indexedStartups) {
       const { startup: s, searchText, clusterSet, tagSet } = item;
       if (selectedRegion !== "all" && s.region !== selectedRegion) continue;
+      if (selectedStage !== "all" && (s.stage ?? "launched") !== selectedStage) continue;
       if (selectedCluster !== "all" && !clusterSet.has(selectedCluster)) continue;
       if (selectedSpecialty !== "all" && !startupMatchesSpecialty(s, selectedSpecialty)) {
         continue;
@@ -178,6 +197,7 @@ export function App() {
     indexedStartups,
     debouncedQuery,
     selectedRegion,
+    selectedStage,
     selectedCluster,
     selectedSpecialty,
     selectedTag,
@@ -186,7 +206,7 @@ export function App() {
   // Reset to page 1 whenever active filters change
   useEffect(() => {
     setCurrentPage(1);
-  }, [debouncedQuery, selectedRegion, selectedCluster, selectedSpecialty, selectedTag]);
+  }, [debouncedQuery, selectedRegion, selectedStage, selectedCluster, selectedSpecialty, selectedTag]);
 
   const totalPages = Math.max(1, Math.ceil(filteredStartups.length / PAGE_SIZE));
   const safePage = Math.min(currentPage, totalPages);
@@ -198,6 +218,7 @@ export function App() {
   const hasActiveFilters =
     searchQuery.trim() !== "" ||
     selectedRegion !== "all" ||
+    selectedStage !== "all" ||
     selectedCluster !== "all" ||
     selectedSpecialty !== "all" ||
     selectedTag !== "all";
@@ -206,6 +227,7 @@ export function App() {
     setSearchQuery("");
     setDebouncedQuery("");
     setSelectedRegion("all");
+    setSelectedStage("all");
     setSelectedCluster("all");
     setSelectedSpecialty("all");
     setSelectedTag("all");
@@ -270,6 +292,8 @@ export function App() {
           onSearchChange={setSearchQuery}
           selectedRegion={selectedRegion}
           onRegionChange={setSelectedRegion}
+          selectedStage={selectedStage}
+          onStageChange={setSelectedStage}
           selectedCluster={selectedCluster}
           onClusterChange={setSelectedCluster}
           selectedSpecialty={selectedSpecialty}
@@ -277,6 +301,7 @@ export function App() {
           selectedTag={selectedTag}
           onTagChange={setSelectedTag}
           regionCounts={regionCounts}
+          stageCounts={stageCounts}
           popularTags={popularTags}
         />
 

@@ -6,6 +6,7 @@ import {
   REGION_BADGE_CLASSES,
   getClusterById,
   getRegionById,
+  getStageMeta,
   getStartupSpecialties,
 } from "../utils/taxonomyHelpers";
 
@@ -23,23 +24,42 @@ export const StartupCard = memo(function StartupCard({
   onTagClick,
 }: StartupCardProps) {
   const region = getRegionById(startup.region);
+  const stage = getStageMeta(startup.stage);
   const specialties = getStartupSpecialties(startup);
+  const compactFunding =
+    startup.funding_amount || startup.funding_type || startup.raising_target;
 
   return (
     <article className="card-perf flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 hover:border-indigo-300 transition-colors duration-150">
       <div>
-        {/* 1. Hudud va yil */}
+        {/* 1. Hudud, bosqich va yil */}
         <div className="mb-2.5 flex items-center justify-between gap-2">
-          <span
-            className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-semibold ${
-              REGION_BADGE_CLASSES[startup.region]
-            }`}
-          >
-            <span>{startup.country_flag}</span>
-            <span>{region?.shortLabel ?? startup.country}</span>
-          </span>
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span
+              className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-semibold ${
+                REGION_BADGE_CLASSES[startup.region]
+              }`}
+            >
+              <span>{startup.country_flag}</span>
+              <span>{region?.shortLabel ?? startup.country}</span>
+            </span>
+            <span
+              className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[11px] font-semibold ${stage.badgeClass}`}
+              title={stage.label}
+            >
+              {stage.shortLabel}
+            </span>
+            {compactFunding && (
+              <span
+                className="inline-flex max-w-[140px] truncate items-center rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-700"
+                title={compactFunding}
+              >
+                {compactFunding}
+              </span>
+            )}
+          </div>
 
-          <span className="text-xs font-medium text-slate-500">
+          <span className="shrink-0 text-xs font-medium text-slate-500">
             {startup.country} • {startup.founded_year}
           </span>
         </div>

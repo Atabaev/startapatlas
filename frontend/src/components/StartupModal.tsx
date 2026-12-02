@@ -17,6 +17,7 @@ import {
   REGION_BADGE_CLASSES,
   getClusterById,
   getRegionById,
+  getStageMeta,
   getStartupSpecialties,
 } from "../utils/taxonomyHelpers";
 
@@ -52,7 +53,15 @@ export function StartupModal({
   if (!startup) return null;
 
   const region = getRegionById(startup.region);
+  const stage = getStageMeta(startup.stage);
   const specialties = getStartupSpecialties(startup);
+  const hasFinancialInfo = Boolean(
+    startup.funding_type ||
+      startup.funding_amount ||
+      startup.raising_target ||
+      startup.personal_investment ||
+      startup.traction
+  );
 
   const handleCopyShareLink = async () => {
     try {
@@ -170,7 +179,12 @@ export function StartupModal({
             </div>
             <p className="mt-2 text-sm sm:text-base text-slate-600 leading-relaxed">{startup.tagline}</p>
 
-            <div className="mt-3.5 flex flex-wrap gap-1.5">
+            <div className="mt-3.5 flex flex-wrap items-center gap-1.5">
+              <span
+                className={`inline-flex items-center rounded-lg border px-2.5 py-1 text-xs font-semibold ${stage.badgeClass}`}
+              >
+                Bosqich: {stage.label}
+              </span>
               {startup.clusters.map((clusterId) => {
                 const cluster = getClusterById(clusterId);
                 if (!cluster) return null;
@@ -185,6 +199,41 @@ export function StartupModal({
                 );
               })}
             </div>
+
+            {hasFinancialInfo && (
+              <div className="mt-3.5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 rounded-2xl border border-slate-200 bg-slate-50/80 p-3 text-xs">
+                {startup.funding_type && (
+                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80">
+                    <div className="text-[11px] font-medium text-slate-500">Mablag‘ manbasi</div>
+                    <div className="mt-0.5 font-bold text-slate-900">{startup.funding_type}</div>
+                  </div>
+                )}
+                {startup.funding_amount && (
+                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80">
+                    <div className="text-[11px] font-medium text-slate-500">Jalb qilingan mablag‘</div>
+                    <div className="mt-0.5 font-bold text-emerald-700">{startup.funding_amount}</div>
+                  </div>
+                )}
+                {startup.raising_target && (
+                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80">
+                    <div className="text-[11px] font-medium text-slate-500">Izlanayotgan maqsad</div>
+                    <div className="mt-0.5 font-bold text-indigo-700">{startup.raising_target}</div>
+                  </div>
+                )}
+                {startup.personal_investment && (
+                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80">
+                    <div className="text-[11px] font-medium text-slate-500">Shaxsiy mablag‘ / Aktivlar</div>
+                    <div className="mt-0.5 font-bold text-slate-900">{startup.personal_investment}</div>
+                  </div>
+                )}
+                {startup.traction && (
+                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80">
+                    <div className="text-[11px] font-medium text-slate-500">Asosiy natija / Ko‘lam</div>
+                    <div className="mt-0.5 font-bold text-slate-900">{startup.traction}</div>
+                  </div>
+                )}
+              </div>
+            )}
           </div>
 
           {/* 4 core sections */}

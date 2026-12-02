@@ -4,7 +4,7 @@
     "institution": "Andijon davlat texnika instituti (ADTI) Startaplar klubi",
     "version": "1.0.0",
     "updated_at": "2026-12-02",
-    "total_count": 330
+    "total_count": 301
   },
   "startups": [
     {
@@ -47,7 +47,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://mytaxi.uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-billz",
@@ -89,7 +90,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://billz.io"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-didox",
@@ -130,7 +132,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://didox.uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-iman",
@@ -172,7 +175,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://iman.uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-workly",
@@ -215,7 +219,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://workly.io"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-ustabor",
@@ -255,7 +260,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://ustabor.uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-mohirdev",
@@ -295,7 +301,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://mohirdev.uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-cerebraai",
@@ -304,7 +311,7 @@
       "country": "Qozog‘iston",
       "country_flag": "🇰🇿",
       "region": "central_asia",
-      "website": "https://cerebra.ai",
+      "website": "https://cerebraai.ai",
       "founded_year": 2018,
       "clusters": [
         "biomed_safety",
@@ -336,7 +343,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://cerebra.ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-sergek",
@@ -379,7 +387,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://sergek.kz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-alif",
@@ -419,7 +428,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://alif.tj"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-kolesa",
@@ -460,7 +470,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://kolesa.kz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "ca-namba-food",
@@ -501,7 +512,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://nambafood.kg"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-citix",
@@ -544,7 +556,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://citix.me"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-1fit",
@@ -585,7 +598,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://1fit.app"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-dehaat",
@@ -627,7 +641,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://agrevolution.in"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-tractian",
@@ -672,7 +687,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://tractian.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "el-efishery",
@@ -714,7 +730,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://efishery.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "el-marti",
@@ -757,7 +774,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.marti.tech"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-kheyti",
@@ -799,7 +817,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.kheyti.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-tractor-junction",
@@ -842,7 +861,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.tractorjunction.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-bosta",
@@ -883,7 +903,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://bosta.co"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-mkopa",
@@ -926,7 +947,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://m-kopa.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-stripe",
@@ -967,7 +989,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://stripe.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-uipath",
@@ -1009,7 +1032,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.uipath.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-enphase",
@@ -1051,7 +1075,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://enphase.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-samsara",
@@ -1096,7 +1121,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.samsara.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-formlabs",
@@ -1139,7 +1165,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://formlabs.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-flexport",
@@ -1180,7 +1207,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.flexport.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-clo3d",
@@ -1223,7 +1251,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.clo3d.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-carbon-clean",
@@ -1266,7 +1295,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.carbonclean.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-tuzuk",
@@ -1307,7 +1337,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/tuzuk"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-textilefinds",
@@ -1349,7 +1380,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/textilefinds"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth"
     },
     {
       "id": "uz-fundingpro",
@@ -1389,7 +1421,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/fundingpro"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-jobster",
@@ -1428,7 +1462,11 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/jobster"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond",
+      "funding_amount": "$560 ming",
+      "traction": "70 dan ortiq kompaniya"
     },
     {
       "id": "uz-gopharm",
@@ -1467,7 +1505,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/gopharm"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth"
     },
     {
       "id": "uz-fieldy",
@@ -1507,7 +1546,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/fieldy-io"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond",
+      "funding_amount": "$40 ming"
     },
     {
       "id": "uz-emplbee",
@@ -1547,7 +1589,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/emplbee"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-unitlab-ai",
@@ -1586,7 +1630,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/unitlab-ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond",
+      "funding_amount": "$610 ming"
     },
     {
       "id": "uz-tilmoch",
@@ -1625,7 +1672,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/tilmoch"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-layf",
@@ -1665,7 +1714,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/layf"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond",
+      "funding_amount": "50 ming dollar"
     },
     {
       "id": "uz-makon-ai",
@@ -1705,7 +1757,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/makon-ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond",
+      "funding_amount": "300 ming dollar"
     },
     {
       "id": "uz-karmon-ai",
@@ -1745,7 +1800,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/karmon-ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-tass-vision",
@@ -1785,7 +1841,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/tass-vision"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond",
+      "traction": "2 000 dan ortiq do‘kon"
     },
     {
       "id": "uz-quvur",
@@ -1825,7 +1884,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/quvur"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "idea_mvp"
     },
     {
       "id": "uz-d-clinics",
@@ -1864,7 +1924,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/d-clinics"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "traction": "50 dan ortiq klinika"
     },
     {
       "id": "uz-lalu",
@@ -1904,7 +1966,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/lalu"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Grant"
     },
     {
       "id": "uz-ishgo",
@@ -1944,7 +2008,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/ishgo"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-arzonapteka",
@@ -1983,7 +2049,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/arzonapteka"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "traction": "2 500 dan ortiq dorixona"
     },
     {
       "id": "uz-faktura-uz",
@@ -2023,7 +2091,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/faktura-uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth"
     },
     {
       "id": "uz-mars-it-school",
@@ -2062,7 +2131,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/mars-it-school"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth"
     },
     {
       "id": "uz-edubaza",
@@ -2101,7 +2171,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/edubaza"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_amount": "1 mln dollar"
     },
     {
       "id": "uz-tez",
@@ -2142,7 +2214,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/tez"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-femmy",
@@ -2181,7 +2254,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/femmy"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Grant"
     },
     {
       "id": "uz-mentalaba",
@@ -2221,7 +2296,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/mentalaba"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Grant"
     },
     {
       "id": "uz-edutizim",
@@ -2260,7 +2337,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/edutizim"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Grant"
     },
     {
       "id": "uz-beautify",
@@ -2299,7 +2378,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/beautify"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-modme",
@@ -2338,7 +2419,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/modme"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "traction": "330 dan ortiq o‘quv markazi"
     },
     {
       "id": "uz-avtomato",
@@ -2378,7 +2461,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/avtomato"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-oygul",
@@ -2417,7 +2502,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/oygul"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Grant"
     },
     {
       "id": "uz-yemak",
@@ -2458,7 +2545,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/yemak"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Grant"
     },
     {
       "id": "uz-auto-uz",
@@ -2498,7 +2587,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/auto-uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-fargo",
@@ -2537,7 +2628,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/fargo"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Korporativ investitsiya"
     },
     {
       "id": "uz-educoin",
@@ -2577,7 +2670,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/educoin"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-darstop",
@@ -2615,7 +2710,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/darstop"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-uysot",
@@ -2655,7 +2752,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/uysot"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-flexsoft",
@@ -2695,7 +2794,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/flexsoft"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-24m-bdm",
@@ -2735,7 +2836,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/24m-bdm"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond",
+      "traction": "2 900 dan ortiq mijoz"
     },
     {
       "id": "uz-depozit-uz",
@@ -2775,7 +2879,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/depozit-uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-lexora",
@@ -2815,7 +2921,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/lexora"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-verifix",
@@ -2856,7 +2964,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/verifix"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond",
+      "traction": "360 dan ortiq kompaniya"
     },
     {
       "id": "uz-deepen",
@@ -2895,7 +3006,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/deepen"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-romchi",
@@ -2936,7 +3049,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/romchi"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond",
+      "traction": "10 000 dan ortiq faol foydalanuvchi"
     },
     {
       "id": "uz-alipos",
@@ -2976,7 +3092,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/alipos"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-joymee",
@@ -3016,7 +3134,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/joymee"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-smartcast",
@@ -3056,7 +3176,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/smartcast"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-jett",
@@ -3095,7 +3217,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/jett"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-bodytester",
@@ -3135,7 +3259,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/bodytester"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-paylov",
@@ -3175,7 +3301,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/paylov"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-secureprompt",
@@ -3213,7 +3340,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/secureprompt"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-flott",
@@ -3253,7 +3382,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/flott"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-bitimchi-ai",
@@ -3293,7 +3423,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/bitimchi-ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-domo",
@@ -3332,7 +3463,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/domo"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-camvi",
@@ -3373,7 +3506,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/camvi"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-adride",
@@ -3414,7 +3549,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/adride"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-onless",
@@ -3455,7 +3592,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/onless"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-dcard",
@@ -3494,7 +3633,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/dcard"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-reveo",
@@ -3534,7 +3675,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/reveo"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond",
+      "traction": "225 dan ortiq kompaniya"
     },
     {
       "id": "uz-tezbor",
@@ -3574,7 +3718,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/tezbor"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond",
+      "traction": "500 dan ortiq mijoz"
     },
     {
       "id": "uz-bigmart",
@@ -3614,7 +3761,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/bigmart"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-delever",
@@ -3654,7 +3803,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/delever"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-safora",
@@ -3694,7 +3845,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/safora"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-q-watt",
@@ -3735,7 +3888,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/qwatt"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond",
+      "traction": "4 900 dan ortiq stansiya"
     },
     {
       "id": "uz-bito-erp",
@@ -3775,7 +3931,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/bito-erp"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond",
+      "traction": "2 500 dan ortiq mijoz"
     },
     {
       "id": "uz-navai",
@@ -3814,7 +3973,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/navai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-urbandrive",
@@ -3855,7 +4016,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/urbandrive"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-blogix",
@@ -3894,7 +4057,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/blogix"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Venchur fond"
     },
     {
       "id": "uz-zooelon",
@@ -3934,7 +4099,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/zooelon"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-shortly",
@@ -3972,7 +4139,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/shortly"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-talktown",
@@ -4011,7 +4179,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/talktown"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-ranglar",
@@ -4050,7 +4219,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/ranglar"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-topnews-uz",
@@ -4088,47 +4258,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/topnews"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "uz-stemx",
-      "name": "StemX",
-      "tagline": "Yosh tadqiqotchilarga o‘zbek tilida ilmiy maqola yozishni o‘rgatuvchi sun’iy intellekt platformasi.",
-      "country": "O‘zbekiston",
-      "country_flag": "🇺🇿",
-      "region": "uzbekistan",
-      "website": "https://stemx.uz",
-      "founded_year": 2024,
-      "clusters": [
-        "it_ai",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "70610103",
-        "60411200"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "Sun’iy_intellekt",
-        "Veb_servis",
-        "B2C",
-        "Onlayn_ta’lim",
-        "EdTech"
-      ],
-      "problem": "O‘zbekistonlik yosh tadqiqotchilar va talabalar xorijiy universitetlarga hujjat topshirish yoki ilmiy faoliyatni boshlashda ilmiy maqola yozishga qiynaladilar. Uni noldan yozish uchun o‘zbek tilidagi manbalar yetishmaydi, qimmatbaho professional mentorlar bilan bog‘lanish imkoniyati esa hamma uchun ham mavjud emas.",
-      "customer_discovery": "Asoschilar o‘zlarining o‘qish va tadqiqot jarayonida duch kelgan qiyinchiliklardan kelib chiqib, yosh tadqiqotchilarga ilmiy maqolalar tayyorlashda tizimli ko‘mak berish zaruratini payqashgan va bu g‘oyani UzCombinator akseleratorida rivojlantirishgan.",
-      "solution": "Sun’iy intellektga asoslangan platforma mavzu tanlashdan tortib tayyor maqolani baholashgacha bo‘lgan jarayonni bosqichma-bosqich o‘rgatadi. AI yordamida mavzu toraytiriladi, tegishli sub-savollar, manbalar tavsiya qilinadi, reja tuziladi va mentorlar bilan bog‘lanish imkoniyati taqdim etiladi.",
-      "andijan_adaptation": "Andijon davlat texnika instituti talabalari va yosh tadqiqotchilari uchun ushbu platformaning texnik bazasini mahalliy ilmiy maktablar va kafedralar talablariga moslashtirgan holda Mahalliy hudud filialini yaratish mumkin. Bu muhandislik va texnika yo‘nalishidagi talabalarga o‘z ilmiy ishlarini Scopus va boshqa xalqaro jurnallarga tayyorlashda arzon va qulay yordamchi bo‘ladi.",
-      "source": {
-        "type": "web",
-        "name": "KunStartapi.uz",
-        "url": "https://kunstartapi.uz/startups/stemx"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "idea_mvp"
     },
     {
       "id": "uz-taneesh",
@@ -4167,7 +4298,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/taneesh"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-yurideks",
@@ -4207,7 +4340,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/yurideks"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-mimoram-ai",
@@ -4247,7 +4382,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/mimoram-ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "idea_mvp",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-lupin",
@@ -4287,7 +4424,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/lupin"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "idea_mvp",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-jilo-ai",
@@ -4326,7 +4465,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/jilo-ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-growmock",
@@ -4364,7 +4505,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/growmock"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-hamroh-io",
@@ -4403,47 +4546,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/hamroh-io"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "uz-business-robots-ai",
-      "name": "Business Robots AI",
-      "tagline": "Savdo va biznes jarayonlarini avtomatlashtiruvchi aqlli sun'iy intellekt agentlari platformasi.",
-      "country": "O‘zbekiston",
-      "country_flag": "🇺🇿",
-      "region": "uzbekistan",
-      "website": "https://businessrobots.uz",
-      "founded_year": 2024,
-      "clusters": [
-        "it_ai",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60610500",
-        "60411200"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "Sun’iy_intellekt",
-        "B2B",
-        "Kichik_biznes_uchun",
-        "CRM_va_savdo",
-        "Avtomatlashtirish"
-      ],
-      "problem": "Kompaniyalarda kelib tushayotgan lidlarga o'z vaqtida javob berish va takrorlanuvchi kundalik vazifalar ko'p xodimlarning vaqtini oladi. Mijozlar oqimi keskin oshganda an'anaviy sotuv bo'limlari so'rovlarni o'z vaqtida qamrab ololmay, potensial mijozlarni yo'qotadi.",
-      "customer_discovery": "Asoschilar kichik va o'rta biznes vakillari duch keladigan kundalik qo'ng'iroqlar, chatlardagi murojaatlar va sotuv jarayonidagi kechikishlarni kuzatish davomida ushbu muammoni aniqlashgan. Mijozlar bilan muloqotni tezlashtirish va xarajatlarni qisqartirish zarurati ularni ushbu platformani yaratishga undagan.",
-      "solution": "Platforma mijozlarning so'rovlarini qabul qilib oluvchi, ularni saralovchi va savdo jarayonini to'liq avtomatlashtiradigan sun'iy intellekt agentlarini taklif etadi. Sun'iy intellekt agentlari inson aralashuvisiz takrorlanuvchi vazifalarni bajarib, kompaniyalarga ko'proq mijozlarga xizmat ko'rsatish imkonini beradi.",
-      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi ko'plab kichik va o'rta tadbirkorlik subyektlari, jumladan mebelchilik, to'qimachilik va savdo do'konlari mijozlar bilan ishlashda yetarlicha tezkorlikka ega emas. ADTI talabalari ushbu model asosida o'zbek tilida muloqot qiluvchi, mahalliy savdo shoxobchalari va internet-do'konlar uchun mo'ljallangan arzon sun'iy intellekt chat-botlari va savdo assistentlarini yaratishlari mumkin.",
-      "source": {
-        "type": "web",
-        "name": "KunStartapi.uz",
-        "url": "https://kunstartapi.uz/startups/business-robots-ai"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-between",
@@ -4482,7 +4587,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/between"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-spaceagro",
@@ -4521,7 +4628,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/spaceagro"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-timepay",
@@ -4561,7 +4670,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/timepay"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Akselerator",
+      "traction": "800 dan ortiq kompaniya"
     },
     {
       "id": "uz-moomkin",
@@ -4600,7 +4712,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/moomkin"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-lumi-lumipass",
@@ -4617,7 +4731,8 @@
       ],
       "specialty_codes": [
         "60610100",
-        "60411200"
+        "60411200",
+        "60410800"
       ],
       "degrees": [
         "bakalavr",
@@ -4628,7 +4743,8 @@
         "B2C",
         "Bolalar_uchun",
         "Sport_va_fitnes",
-        "Ta'lim"
+        "Ta'lim",
+        "EdTech"
       ],
       "problem": "Ota-onalar o‘z farzandiga mos keladigan to‘garak yoki mashg‘ulot turini topish uchun har bir o‘quv markaziga alohida pul to‘lab, qimmat obunalar sotib olishga majbur bo‘lishadi. Natijada bolaning aniq qiziqishi va qobiliyatini topish jarayoni ota-onalar uchun qimmatga tushadi va ortiqcha vaqt talab qiladi.",
       "customer_discovery": "Loyihaning asoschilari ota-onalarning farzandlarini turli to‘garaklarga qatnashtirishdagi moliyaviy va vaqt bo‘yicha yo‘qotishlarini ko‘rib, bolalar uchun yagona universal to‘lov mexanizmi va moslashuvchan jadval yetishmasligini payqashgan.",
@@ -4639,7 +4755,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/lumipass"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-rezvo",
@@ -4679,7 +4797,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/rezvo"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-fonus-kids",
@@ -4718,7 +4838,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/fonus-kids"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-1mahalla",
@@ -4758,7 +4880,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/1mahalla"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-binova",
@@ -4798,7 +4922,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/binova"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-coreai",
@@ -4837,7 +4963,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/coreai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-so-zgir",
@@ -4876,7 +5004,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/sozgir"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-yangiavlod",
@@ -4915,7 +5044,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/yangiavlod"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-diip",
@@ -4955,7 +5085,10 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/diip"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur fond",
+      "funding_amount": "1,5 mln dollar"
     },
     {
       "id": "uz-apollo",
@@ -4995,7 +5128,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/apollo"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "idea_mvp",
+      "funding_type": "Akselerator"
     },
     {
       "id": "uz-cartest",
@@ -5036,7 +5171,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/cartest"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-tokcha",
@@ -5075,7 +5211,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/tokcha"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-medicai",
@@ -5116,7 +5253,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/medicai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "idea_mvp"
     },
     {
       "id": "uz-kings-international-olympiads",
@@ -5155,7 +5293,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/kings-olympiads"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth"
     },
     {
       "id": "uz-onlayn-hamshira",
@@ -5194,7 +5333,9 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/onlayn-hamshira"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "traction": "19 000 dan ortiq foydalanuvchi"
     },
     {
       "id": "uz-speaklish",
@@ -5233,7 +5374,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/speaklish"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-aisha-ai",
@@ -5272,7 +5414,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/aisha-ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth"
     },
     {
       "id": "uz-dental-soft",
@@ -5313,7 +5456,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/dental-soft"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-borbozor",
@@ -5352,7 +5496,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/borbozor"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-markupwand",
@@ -5391,7 +5536,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://markupwand.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-odatim",
@@ -5430,7 +5576,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/odatim"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-sinovai",
@@ -5470,7 +5617,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/sinovai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-taxminator",
@@ -5509,47 +5657,8 @@
         "name": "KunStartapi.uz",
         "url": "https://kunstartapi.uz/startups/taxminator"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "uz-osonnasiya",
-      "name": "OsonNasiya",
-      "tagline": "Nasiyaga savdo qiladigan do‘konlar uchun mijozlar, shartnomalar va to‘lovlarni boshqarishga mo‘ljallangan bulutli CRM tizimi.",
-      "country": "O‘zbekiston",
-      "country_flag": "🇺🇿",
-      "region": "uzbekistan",
-      "website": "https://oson-nasiya.uz",
-      "founded_year": 2024,
-      "clusters": [
-        "it_ai",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60410800",
-        "70410104"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "CRM",
-        "SaaS",
-        "B2B",
-        "Telegram_bot",
-        "Kichik_biznes_uchun"
-      ],
-      "problem": "O‘zbekistondagi kichik va o‘rta do‘konlar nasiya savdosini asosan qog‘oz daftarlar yoki tartibsiz Excel jadvallarida yuritishadi. Bu esa to‘lov muddatlarining unutilishiga, mijozlar qarzdorligi nazoratdan chiqishiga va do‘kon egalarining moliyaviy zarar ko‘rishiga sabab bo‘ladi.",
-      "customer_discovery": "Asoschilar mahalliy bozor va kichik savdo nuqtalari faoliyatini o‘rganish davomida do‘kon egalarining qarz daftarlarini yuritishda qiynalayotganini, mijozlarga eslatma berish vaqti ko‘p ketishini va moliyaviy hisob-kitoblarda xatolar ko‘p kuzatilishini bevosita kuzatishgan.",
-      "solution": "Bulutli CRM tizimi orqali nasiya shartnomalari raqamlanadi, to‘lov jadvallari avtomatik hisoblanadi va to‘lov muddati yaqinlashganda mijozlarga Telegram orqali avtomatik eslatmalar yuboriladi. Shuningdek, tizim ombor hisobi, Click/Payme integratsiyasi va bir nechta filialni bir joydan boshqarish imkonini beradi.",
-      "andijan_adaptation": "Mahalliy shaharning yirik savdo markazlari, jumladan 'Jahon bozori' yoki 'Eski shahar' buyum bozoridagi kichik do‘konlar va maishiy texnika sotuvchilari uchun ushbu CRM tizimining mobil versiyasini yoki soddalashtirilgan Telegram bot talqinini yaratib tatbiq etish mumkin. ADTI talabalari savdo nuqtalariga borib, ularga qarz nazoratini avtomatlashtirishda amaliy yordam ko‘rsatishlari mumkin.",
-      "source": {
-        "type": "web",
-        "name": "KunStartapi.uz",
-        "url": "https://kunstartapi.uz/startups/osonnasiya"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-kalibrr",
@@ -5589,7 +5698,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.kalibrr.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-arcus",
@@ -5628,7 +5738,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://arcusfi.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-aptible",
@@ -5666,7 +5777,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.aptible.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-unbabel",
@@ -5705,44 +5817,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://unbabel.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-glio",
-      "name": "Glio",
-      "tagline": "Lotin Amerikasi uchun Amazon darajasidagi elektron tijorat bozori",
-      "country": "Braziliya",
-      "country_flag": "🇧🇷",
-      "region": "emerging_local",
-      "website": "http://glio.com",
-      "founded_year": 2024,
-      "clusters": [
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60411200",
-        "60410100"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "Marketplace",
-        "Ecommerce",
-        "B2C",
-        "LotinAmerika"
-      ],
-      "problem": "Lotin Amerikasi bozorida xaridorlar uchun yuqori sifatli mijozlarga xizmat ko'rsatish va hamyonbop narxlarni birlashtirgan yagona, ishonchli elektron tijorat platformasi yetishmas edi. Mavjud kichik do'konlar o'z mahsulotlarini keng auditoriyaga yetkazishda va xavfsiz to'lovlarni amalga oshirishda qiyinchiliklarga duch kelgan.",
-      "customer_discovery": "Asoschilar mintaqadagi an'anaviy bozorlar va kichik chakana savdo nuqtalarining mijozlarga xizmat ko'rsatish darajasi pastligini hamda xaridorlar ortiqcha narxlarda tovar sotib olayotganini kuzatish davomida aniqlashgan.",
-      "solution": "Glio xaridorlar va sotuvchilarni yagona raqamli maydonda bog'lovchi marketplace platformasini yaratadi. U eng arzon narxlar, shaffof savdo jarayoni va yuqori darajadagi mijozlarni qo'llab-quvvatlash xizmatini taqdim etadi.",
-      "andijan_adaptation": "Mahalliy 'Boburobod' yoki 'Yangi Bozorf' kabi yirik savdo majmualari va kiyim-kechak rastalari uchun mahalliy onlayn bozor platformasini yaratish mumkin. Andijon davlat texnika instituti iqtisodiyot va IT talabalari viloyatdagi mahalliy brendlar va kiyim-kechak sotuvchilarini bitta ilovaga jamlab, arzon yetkazib berish xizmati bilan birga ishga tushirishlari maqsadga muvofiq bo'ladi.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "http://glio.com"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-clear",
@@ -5782,7 +5858,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://clear.in/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-bright",
@@ -5822,7 +5899,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.thinkbright.mx"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-x-zell",
@@ -5862,7 +5940,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://x-zell.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-razorpay",
@@ -5902,7 +5981,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://razorpay.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-cymmetria",
@@ -5940,7 +6020,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://cymmetria.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-zeplin",
@@ -5979,7 +6060,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://zeplin.io"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-sunfarmer",
@@ -6019,7 +6101,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://sunfarmer.org"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-chaldal",
@@ -6059,7 +6142,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://chaldal.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-xendit",
@@ -6099,7 +6183,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.xendit.co/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "el-drip-capital",
@@ -6139,45 +6224,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://dripcapital.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-redcarpetup",
-      "name": "RedCarpetUp",
-      "tagline": "Anʼanaviy banklar xizmat koʻrsata olmaydigan mijozlar uchun kredit kartalari va moliyaviy yechimlar.",
-      "country": "Hindiston",
-      "country_flag": "🇮🇳",
-      "region": "emerging_local",
-      "website": "http://redcarpetup.com",
-      "founded_year": 2015,
-      "clusters": [
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60410400",
-        "60410100"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "Fintech",
-        "Kredit",
-        "B2C",
-        "MoliyaviyTexnologiya",
-        "RaqamliBank"
-      ],
-      "problem": "Koʻplab rivojlanayotgan mamlakatlarda, jumladan Hindistonda millionlab aholi bank hisob raqamiga ega boʻlishiga qaramay, rasmiy kredit tarixiga ega emasligi sababli anʼanaviy banklardan kredit karta yoki qarz ololmaydi. Bu esa aholining muhim qismini moliyaviy xizmatlardan chetda qoldiradi.",
-      "customer_discovery": "Asoschilar aholining katta qismi bank xizmatlari bilan qamrab olingan boʻlsa-da, ularning aksariyati kredit tarixining yoʻqligi sababli banklar nazaridan chetda qolayotganini va oddiy xaridlar uchun ham moliyaviy koʻmakka muhtojligini oʻrganish jarayonida aniqlashgan.",
-      "solution": "RedCarpetUp toʻliq siklli SDK, muqobil skoring tizimi va kolleksiya operatsiyalarini oʻz ichiga olgan platforma yordamida anʼanaviy banklar koʻra olmaydigan mijozlarga kredit liniyalari va maxsus kredit kartalarini taqdim etadi.",
-      "andijan_adaptation": "Andijon davlat texnika instituti iqtisodiyot va IT yoʻnalishi talabalari ushbu tajribadan kelib chiqqan holda, Mahalliy rasmiy daromadga ega boʻlmagan yoki bank tarixi yoʻq hunarmandlar, kichik doʻkon egalari va talabalar uchun muqobil skoring algoritmiga asoslangan lokal mikro-kreditlash yoki muddatli toʻlov platformasini yaratishlari mumkin.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "http://redcarpetup.com"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-oolu",
@@ -6216,7 +6264,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://oolusolar.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-xfers",
@@ -6255,47 +6304,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://xfers.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-saida",
-      "name": "Saida",
-      "tagline": "Pulni osongina ajratish, sarflash va kuzatish imkonini beruvchi raqamli bank hisobi.",
-      "country": "Keniya",
-      "country_flag": "🇰🇪",
-      "region": "emerging_local",
-      "website": "",
-      "founded_year": 2022,
-      "clusters": [
-        "it_ai",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60410400",
-        "70410104"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "Fintech",
-        "Moliya",
-        "Banking",
-        "Mobil_ilovalar",
-        "B2C"
-      ],
-      "problem": "Rivojlanayotgan davlatlarda aholi kundalik xarajatlari va jamg'armalarini bitta umumiy hisobda saqlagani uchun pulni nazorat qilishda qiyinchiliklarga duch keladi. Natijada rejalashtirilmagan xarajatlar ko'payib, tejash jarayoni izdan chiqadi.",
-      "customer_discovery": "Asoschilar Keniyada mobil moliyaviy xizmatlar o'sib borayotganiga qaramay, foydalanuvchilar o'z daromadlarini maqsadlar bo'yicha taqsimlashda aniq raqamli vositalarga ehtiyoj sezayotganini tahlil qilishgan va ushbu xizmatni yaratishgan.",
-      "solution": "Ilova foydalanuvchilarga asosiy hisob ichida turli maqsadlar uchun maxsus hamyonlar (pockets) ochish imkonini beradi. Pulni alohida bo'limlarga bo'lish orqali xarajatlarni boshqarish va kuzatib borish osonlashadi.",
-      "andijan_adaptation": "Andijon davlat texnika instituti Iqtisodiyot va IT yo'nalishi talabalari hamkorligida talabalar stipendiyasi yoki oilaviy byudjetni taqsimlash uchun mo'ljallangan lokal mobil ilova yaratish mumkin. Bu ilova orqali foydalanuvchilar o'z xarajatlarini 'kommunal to'lovlar', 'o'qish' va 'kundalik xarajatlar' kabi alohida guruhlarga bo'lib boshqarish imkoniga ega bo'lishadi.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://www.ycombinator.com/companies/saida"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-paystack",
@@ -6335,47 +6345,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.paystack.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "gl-mimir",
-      "name": "Mimir",
-      "tagline": "STEM fanlari bo‘yicha kurslar uchun avtomatlashtirilgan baholash va plagiatni tekshirish platformasi.",
-      "country": "AQSh",
-      "country_flag": "🇺🇸",
-      "region": "global",
-      "website": "https://mimirhq.com",
-      "founded_year": 2015,
-      "clusters": [
-        "it_ai",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60610200",
-        "60410800"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "EdTech",
-        "STEM",
-        "Avtomatlashtirish",
-        "Dasturlash",
-        "SaaS"
-      ],
-      "problem": "Universitetlarda kompyuter ilmlari va STEM fanlarini o‘qituvchi o‘qituvchilar talabalar sonining ko‘pligi sababli laboratoriya ishlarini tekshirishga va kodlarni baholashga juda ko‘p vaqt sarflashadi. Shuningdek, talabalar orasida kod ko‘chirish (plagiat) holatlarini qo‘lda aniqlash qiyin va samarasiz hisoblanadi.",
-      "customer_discovery": "Ta'lim sohasidagi jarayonlarni kuzatgan va informatika o‘qituvchilarining kundalik og‘riqli muammolarini o‘rgangan ta'sischilar tomonidan universitet talabalarining dasturlash topshiriqlarini bajarish jarayonini tahlil qilish natijasida aniqlangan.",
-      "solution": "Mimir Classroom platformasi orqali o‘qituvchilar dasturlash kurslarini onlayn boshqaradi, uy vazifalari va kodlarni avtomatik ravishda baholaydi hamda plagiat holatlarini maxsus algoritmlar yordamida tezkor aniqlab beradi.",
-      "andijan_adaptation": "Andijon davlat texnika institutining IT va muhandislik yo‘nalishlari talabalari uchun shu turdagi mahalliy LMS tizimini yaratish mumkin. Bu tizim talabalarning laboratoriya va amaliy ishlarini avtomatik tekshirib, o‘qituvchilarning qog‘ozbozlik va vaqt sarfini kamaytiradi hamda Mahalliy oliygohlararo o‘quv jarayonini raqamlashtiradi.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://mimirhq.com"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-luciq-instabug",
@@ -6414,7 +6385,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://luciq.ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-salt-security",
@@ -6453,7 +6425,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://salt.security/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-lynks",
@@ -6492,7 +6465,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.lynks.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-golorry",
@@ -6531,7 +6505,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.golorry.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-kisan-network",
@@ -6570,7 +6545,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.kisannetwork.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-rappi",
@@ -6610,7 +6586,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.rappi.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-sanitation-and-health-rights-in-india-shri",
@@ -6650,47 +6627,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.sanrights.org"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-drivezy",
-      "name": "Drivezy",
-      "tagline": "Hindistondagi eng yirik avtomobil va mototsikl ijarasi va ulashish platformasi.",
-      "country": "Hindiston",
-      "country_flag": "İndiya",
-      "region": "emerging_local",
-      "website": "http://www.drivezy.com",
-      "founded_year": 2015,
-      "clusters": [
-        "auto_transport",
-        "it_ai"
-      ],
-      "specialty_codes": [
-        "61010400",
-        "60610100",
-        "71010402"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "sharing_economy",
-        "marketplace",
-        "transport",
-        "mobilova",
-        "rental"
-      ],
-      "problem": "Aholining shaxsiy avtomobil sotib olish va uni saqlash uchun mablag‘i yetishmasligi, shuningdek, shaharlarda tirbandlik va transport vositalaridan foydalanish koeffitsiyentining pastligi jiddiy iqtisodiy muammolardan biridir.",
-      "customer_discovery": "Asoschilar Hindistonning yirik shaharlarida transport xarajatlari o‘sib borayotgani va avtomobillar vaqtning asosiy qismida shunchaki to‘xtab turishini kuzatib, ushbu resurslardan samaraliroq foydalanish g‘oyasini o‘ylab topishgan.",
-      "solution": "Drivezy — bu foydalanuvchilarga o‘z transport vositalarini boshqalarga ijaraga berish yoki bo‘sh turgan avtomobillardan qisqa muddatli foydalanish imkoniyatini beruvchi peer-to-peer (P2P) tarmoq platformasidir.",
-      "andijan_adaptation": "Mahalliy bozorda talabalar va aholi uchun shaxsiy avtomobil xarid qilish qimmatligini inobatga olib, mavjud yengil mashinalar yoki skuterlarni turar joylar va institutlar yaqinida qisqa muddatli ijaraga beruvchi mahalliy mobil ilova yaratish mumkin.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "http://www.drivezy.com"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-meesho",
@@ -6729,7 +6667,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.meesho.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "el-unima",
@@ -6769,7 +6708,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.unimadx.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-livement-boletom-vil",
@@ -6809,7 +6749,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://boletomovil.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-flutterwave",
@@ -6848,46 +6789,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://flutterwave.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "gl-neowize",
-      "name": "NeoWize",
-      "tagline": "Kichik ma'lumotlar to'plamlari uchun sun'iy intellekt va neyron tarmoqlar yordamida elektron tijoratni shaxsiylashtirish platformasi.",
-      "country": "Isroil",
-      "country_flag": "🇮🇱",
-      "region": "global",
-      "website": "http://www.neowize.com",
-      "founded_year": 2022,
-      "clusters": [
-        "it_ai"
-      ],
-      "specialty_codes": [
-        "60610500",
-        "60610700",
-        "70610103"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "MachineLearning",
-        "ECommerce",
-        "Personalization",
-        "AI",
-        "B2B"
-      ],
-      "problem": "Elektron tijorat platformalarida foydalanuvchilarning dastlabki xarid niyatini aniqlash va ularga mos mahsulotni tavsiya qilish uchun yetarlicha ma'lumot (Big Data) bo'lmaganda bashorat qilish qiyinligi. Mavjud chuqur o'rganish algoritmlari faqat mavjud katta ma'lumotlar bilan ishlay oladi.",
-      "customer_discovery": "Asoschilar onlayn do'konlarda ilk bor tashrif buyurgan xaridorlarning qiziqishlarini tezda aniqlash qiyinligini va kichik hajmdagi ma'lumotlar bilan ham ishlaydigan intellektual tizimga ehtiyoj borligini tahlil qilishgan.",
-      "solution": "NeoWize neyron tarmoqlar va moslashuvchan kirish ma'lumotlaridan foydalanib, mavjud kichik ma'lumotlar bazasidan qo'shimcha va sifatli ma'lumotlar hosil qiladi. Bu orqali elektron tijorat saytlari har bir xaridorning ehtiyojini tezda tushunib, shaxsiylashtirilgan tajriba taqdim etadi.",
-      "andijan_adaptation": "Mahalliy kichik va o'rta elektron tijorat do'konlari (masalan, mahalliy kiyim-kechak yoki maishiy texnika onlayn do'konlari) uchun xaridorlarning ilk qadamlaridan kelib chiqib ularga kerakli mahsulotni tavsiya qiluvchi arzon tavsiya tizimini ishlab chiqish va joriy etish mumkin.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "http://www.neowize.com"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "el-apolloshield",
@@ -6926,7 +6829,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.apolloshield.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-quero-education",
@@ -6966,7 +6870,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://querobolsa.com.br"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-saleswhale",
@@ -7006,46 +6911,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.saleswhale.com/"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-omg-digital",
-      "name": "OMG Digital",
-      "tagline": "Afrika auditoriyasi uchun navbatdagi avlod raqamli media brendlari va kontent platformasi",
-      "country": "Gana",
-      "country_flag": "🇬🇭",
-      "region": "emerging_local",
-      "website": "http://omgdigitalinc.com/",
-      "founded_year": 2016,
-      "clusters": [
-        "it_ai",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60411200"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "media",
-        "kontent",
-        "raqamli_platforma",
-        "B2C",
-        "mobil_ilovalar"
-      ],
-      "problem": "Rivojlanayotgan mintaqalarda mahalliy yoshlar uchun qiziqarli, ularning madaniyati va qadriyatlariga mos keluvchi zamonaviy raqamli media va kontent yetishmaydi. Mavjud global platformalar esa mahalliy auditoriyaning o'ziga xos ehtiyojlarini to'liq qondira olmaydi.",
-      "customer_discovery": "Asoschilar Afrika davlatlaridagi yoshlar internet iste'moli va mobil trafigining keskin oshishini kuzatib, yirik G'arb media kanallari mahalliy aholi uchun qiziq bo'lgan mavzularni yoritmasligini payqashdi va aynan shu bo'shliqni to'ldirishga qaror qilishdi.",
-      "solution": "OMG Digital Afrika yoshlari uchun maxsus mo'ljallangan qiziqarli, ko'ngilochar va zamonaviy raqamli media brendlarni (masalan, OMGVoice) yaratadi va tarqatadi. Platforma kontentni foydalanuvchilarning qiziqishlari va ijtimoiy tarmoqdagi faolligiga qarab aqlli tarzda tavsiya etadi.",
-      "andijan_adaptation": "Andijon davlat texnika instituti IT va marketing yo'nalishi talabalari Farg'ona vodiysi yoshlari uchun mahalliy qadriyatlar, yoshlar madaniyati va tadbirkorlik yangiliklarini o'z ichiga olgan hududiy raqamli media va kontent platformasini yaratishlari mumkin. Bu loyiha mahalliy bizneslar uchun samarali reklama maydonchasi vazifasini ham bajaradi.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "http://omgdigitalinc.com/"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-innov8",
@@ -7085,7 +6952,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.innov8.work"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-tizeti",
@@ -7125,7 +6993,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.tizeti.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-democracyos",
@@ -7164,7 +7033,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.democracyos.org"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-mdalgorithms",
@@ -7203,47 +7073,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.mdalgorithms.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-scribe",
-      "name": "Scribe",
-      "tagline": "Scribe — bu 10 daqiqadan kamroq vaqt ichida yollash mumkin bo‘lgan sun’iy intellektga asoslangan savdo yordamchisi.",
-      "country": "Hindiston",
-      "country_flag": "🇮🇳",
-      "region": "emerging_local",
-      "website": "http://tryscribe.com/",
-      "founded_year": 2023,
-      "clusters": [
-        "it_ai",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60610700",
-        "60411200"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "SaaS",
-        "AI",
-        "B2B",
-        "Sales",
-        "avtomatlashtirish"
-      ],
-      "problem": "Kompaniyalarning savdo vakillari (SDR) potensial mijozlarni qidirish, ularga individual xatlar yozish va aloqaga chiqish kabi ko‘p vaqt oladigan va takrorlanuvchi vazifalarga haddan tashqari ko‘p vaqt sarflashadi. Bu esa savdo bo‘limi xarajatlarini oshiradi va samaradorlikni pasaytiradi.",
-      "customer_discovery": "Asoschilar savdo va marketing jamoalari har kuni mijoz topish jarayonida ko‘plab qo‘shimcha resurslar va vaqt yo‘qotishini kuzatishgan hamda ushbu jarayonni to‘liq avtomatlashtirish zarurligini tushunishgan.",
-      "solution": "Scribe sun’iy intellektga asoslangan savdo yordamchisi bo‘lib, u eng yaxshi potensial mijozlarni avtomatik ravishda topadi, shaxsiylashtirilgan elektron xatlar yozadi, e’tirozlar bilan ishlaydi va oldindan saralangan mijozlar bilan dars yoki uchrashuvlarni rejalashtiradi.",
-      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi eksportyor korxonalar, to‘qimachilik va mebel sexlari tashqi bozorlarga chiqishda xorijiy mijozlar bilan ingliz yoki rus tillarida tezkor muloqot qilishda qiynalishadi. ADTI talabalari ushbu AI yechimga o‘xshash, mahalliy kichik biznes uchun xorijiy xaridorlarni qidiruvchi va ularga tijorat takliflarini yuboruvchi o‘zbek tilini qo‘llab-quvvatlaydigan mahalliy CRM-bot yaratishlari mumkin.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "http://tryscribe.com/"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-tress",
@@ -7283,7 +7114,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.tressapp.co"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-beek",
@@ -7323,7 +7155,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.beek.io"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-aella",
@@ -7362,46 +7195,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.aellaapp.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-supr-daily",
-      "name": "Supr Daily",
-      "tagline": "Hindistonda har kuni ertalab oziq-ovqat mahsulotlarini yetkazib berish xizmati.",
-      "country": "Hindiston",
-      "country_flag": "🇮🇳",
-      "region": "emerging_local",
-      "website": "",
-      "founded_year": 2017,
-      "clusters": [
-        "auto_transport",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "61010400",
-        "60411200"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "logistika",
-        "delivery",
-        "ecommerce",
-        "subscription",
-        "B2C"
-      ],
-      "problem": "Har kuni oz miqdordagi oziq-ovqat va sut mahsulotlarini uyga yetkazib berish logistika xarajatlarining yuqoriligi sababli an'anaviy e-tijorat kompaniyalari uchun iqtisodiy jihatdan samarasiz va qimmatga tushar edi.",
-      "customer_discovery": "Asoschilar Hindiston megapolislarida har kuni ertalab yangi sut sotib olish odati mavjudligini kuzatib, ushbu doimiy ehtiyojni logistika uchun poydevor sifatida ishlatish g'oyasini o'ylab topishgan.",
-      "solution": "Kundalik sut obunasidan foydalangan holda oxirgi manzilga yetkazib berish xarajatlarini 10 barobargacha kamaytiradi va boshqa oziq-ovqat mahsulotlarini ham har kuni soat ertalab 7:00 gacha eshik oldiga yetkazib beradi.",
-      "andijan_adaptation": "Mahalliy bozorda yoki viloyat markazlarida mahalliy sut va non mahsulotlarini har kuni ertalab xonadonlarga yetkazib berish bo'yicha obunaga asoslangan mini-logistika xizmatini yo'lga qo'yish mumkin.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://www.ycombinator.com/companies/supr-daily"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-bulk-mro-industrial-supply",
@@ -7443,47 +7238,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.bulkmro.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-pulse",
-      "name": "Pulse",
-      "tagline": "Hindistonlik shifokorlar uchun planshetga asoslangan elektron tibbiy kartalar tizimi.",
-      "country": "Hindiston",
-      "country_flag": "🇮🇳",
-      "region": "emerging_local",
-      "website": "",
-      "founded_year": 2023,
-      "clusters": [
-        "it_ai",
-        "biomed_safety"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60711800",
-        "70711801"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "HealthTech",
-        "EMR",
-        "B2B",
-        "iPad",
-        "tibbiyot"
-      ],
-      "problem": "Hindistondagi ko‘plab kichik va o‘rta tibbiyot muassasalarida bemorlarning tibbiy tarixi qog‘oz shaklida yuritiladi. Bu esa ma'lumotlarni yo‘qolishiga, ularni tezkor topishda qiyinchiliklarga va shifokorlarning ortiqcha vaqt yo‘qotishiga sabab bo‘lmoqda.",
-      "customer_discovery": "Asoschilar mahalliy klinikalardagi shifokorlar bilan muloqot qilib, ular bemorlarning qog‘oz daftarlarini varaqlab vaqt yo‘qotayotganini hamda retseptlarni raqamlashtirishda qulay vosita yetishmasligini o‘rganish natijasida aniqlashgan.",
-      "solution": "Pulse iPad planshetlari uchun maxsus dasturiy ta'minot ishlab chiqqan bo'lib, u shifokorlarga bemorlarning tibbiy yozuvlarini tezkor raqamlashtirish, tahlil natijalarini saqlash va retsept yozish imkonini beradi. Dastur oddiy interfeysi va oflayn ishlash imkoniyati bilan klinikalarda qog'ozbozlikni kamaytiradi.",
-      "andijan_adaptation": "Andijon davlat texnika instituti IT va Biotibbiyot muhandisligi talabalari ushbu tajribadan foydalanib, Mahalliy oilaviy poliklinikalar va xususiy shifoxonalar uchun mobil planshetga moslashtirilgan o‘zimizning lokal elektron tibbiy karta tizimini yaratishlari mumkin. Bu viloyatdagi tibbiyot muassasalarida navbatlarni kamaytirib, shifokorlar ishini tezlashtiradi.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://www.ycombinator.com/companies/pulse"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-alemhealth",
@@ -7525,7 +7281,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.alemhealth.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-neema",
@@ -7565,7 +7322,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://getneema.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-hogaru",
@@ -7606,7 +7364,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.hogaru.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-waystocap",
@@ -7645,7 +7404,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://waystocap.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-nomba",
@@ -7684,7 +7444,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://nomba.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-buypower",
@@ -7725,7 +7486,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.buypower.ng"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-delee",
@@ -7765,45 +7527,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.delee.bio"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-bicycle-ai",
-      "name": "Bicycle AI",
-      "tagline": "Sun'iy intellekt va inson nazorati uyg'unligida xizmat ko'rsatuvchi mijozlarni qo'llab-quvvatlash platformasi.",
-      "country": "Hindiston",
-      "country_flag": "🇮🇳",
-      "region": "emerging_local",
-      "website": "",
-      "founded_year": 2023,
-      "clusters": [
-        "it_ai"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60610500"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "AI",
-        "CustomerService",
-        "B2B",
-        "Operations",
-        "Automation"
-      ],
-      "problem": "Kompaniyalar mijozlardan kelib tushadigan ko'plab murojaatlarni tezkor va sifatli qayta ishlashda doimiy ravishda malakali kadrlar yetishmasligi va yuqori xarajatlarga duch kelishadi. An'anaviy koll-markazlar esa kechki payt yoki yuklama yuqori bo'lgan vaqtlarda mijozlar talabini to'liq qondira olmaydi.",
-      "customer_discovery": "Asoschilar Hindistonning yirik shahrida biznes jarayonlarini autsorsing qilish (BPO) sohasidagi ortiqcha byurokratiya va mijozlar xizmatidagi kechikishlarni kuzatib, texnologik yechim zarurligini tushunishgan.",
-      "solution": "Bicycle AI mashina intellekti va inson operatorlarining nazoratini birlashtirgan holda mijozlarga xizmat ko'rsatish jarayonini avtomatlashtiradi. Tizim eng murakkab so'rovlarni ham tezkor tahlil qilib, aniq va tabiiy javoblar qaytaradi.",
-      "andijan_adaptation": "Mahalliy xususiy korxonalar, onlayn-do'konlar va xizmat ko'rsatish markazlari uchun o'zbek tilida ishlaydigan shunday intelligent koll-markaz botini yaratish mumkin. Andijon davlat texnika instituti IT yo'nalishi talabalari mahalliy tadbirkorlar uchun mijozlarga xizmat ko'rsatishni avtomatlashtiruvchi arzon va qulay sun'iy intellekt yechimini ishlab chiqib joriy etishlari maqsadga muvofiq.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://www.ycombinator.com/companies/bicycle-ai"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-wifi-dabba",
@@ -7842,7 +7567,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://dabba.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-playment",
@@ -7882,7 +7608,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://playment.io/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-onefin",
@@ -7921,48 +7648,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.onefin.in"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-passerine-aircraft",
-      "name": "Passerine Aircraft",
-      "tagline": "Elektr quvvatida sakrash mexanizmi orqali parvoz qiluvchi yangi avlod dronlarini yaratuvchi kompaniya.",
-      "country": "Janubiy Afrika",
-      "country_flag": "🇿🇦",
-      "region": "emerging_local",
-      "website": "",
-      "founded_year": 2024,
-      "clusters": [
-        "automation_robotics",
-        "auto_transport",
-        "energy_renewables"
-      ],
-      "specialty_codes": [
-        "60711000",
-        "60711400",
-        "60710700"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "Drones",
-        "Aviation",
-        "Robotics",
-        "Electric",
-        "B2B"
-      ],
-      "problem": "An'anaviy dronlar va uchish apparatlari keng qamrovli uchish-qo‘nish yo‘laklarini talab qiladi yoki batareya quvvati cheklangani sababli og‘ir yuk ko‘tarish va uzoq masofaga harakatlanishda samarasiz ishlaydi. Qiyin hududlarda shoshilinch logistika va monitoringni amalga oshirish qiyinchilik tug‘diradi.",
-      "customer_discovery": "Asoschilar Janubiy Afrikaning qiyin geografik sharoitlarida qishloq xo‘jaligi, logistika va xavfsizlik maqsadlarida uchar qurilmalardan foydalanishdagi cheklovlarni kuzatib, oddiy va tejamkor uchish mexanizmini yaratish g‘oyasiga kelishgan.",
-      "solution": "Passerine Aircraft elektr quvvatida ishlaydigan va parvoz tezligiga erishish uchun maxsus sakrash mexanizmidan foydalanadigan innovatsion dronlarni ishlab chiqadi. Bu yechim an'anaviy dronlarga qaraganda kamroq energiya sarflab, murakkab joylardan osongina havoga ko'tarilish imkonini beradi.",
-      "andijan_adaptation": "Andijon davlat texnika institutining Mexatronika va robototexnika hamda Avtomobilsozlik yo‘nalishi talabalari Mahalliy hududning qishloq xo‘jaligi maydonlari va bog‘dorchilik hududlarini dori qilish hamda monitoringdan o‘tkazish uchun sakrab chiquvchi yoki qisqa masofadan vertikal ko‘tariluvchi arzon dron prototipini yaratishlari mumkin.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://www.ycombinator.com/companies/passerine-aircraft"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-fazz",
@@ -8001,7 +7688,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://fazzfinancial.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-releaf-earth",
@@ -8041,7 +7729,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.releaf.africa"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-tpaga",
@@ -8080,7 +7769,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://tpaga.co/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-reliance-health",
@@ -8119,7 +7809,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.getreliancehealth.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-dost-education",
@@ -8158,7 +7849,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.dosteducation.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-helium-health",
@@ -8198,7 +7890,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://heliumhealth.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-pop-meals",
@@ -8239,7 +7932,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://popmeals.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-d-id",
@@ -8278,87 +7972,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.d-id.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-piggy",
-      "name": "Piggy",
-      "tagline": "Hindistondagi foydalanuvchilar uchun vositachilarsiz o'zaro fondlarga investitsiya qilish va moliyaviy aktivlarni boshqarish mobil ilovasi.",
-      "country": "Hindiston",
-      "country_flag": "🇮🇳",
-      "region": "emerging_local",
-      "website": "https://piggy.co.in",
-      "founded_year": 2018,
-      "clusters": [
-        "economics_design",
-        "it_ai"
-      ],
-      "specialty_codes": [
-        "60410400",
-        "60410100",
-        "60610100"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "fintech",
-        "investitsiya",
-        "moliya",
-        "mobil_ilova",
-        "aktivlarni_boshqarish"
-      ],
-      "problem": "An'anaviy ravishda o'zaro fondlarga investitsiya qilish jarayoni ko'plab vositachilar va brokerlarni o'z ichiga olib, ular yuqori komissiya haqi oladi va oddiy fuqarolar uchun moliyaviy daromadni kamaytiradi. Shuningdek, kichik jamg'armalarni boshqarish va kuzatib borish uchun oddiy, tushunarli raqamli vositalar yetishmas edi.",
-      "customer_discovery": "Asoschilar oddiy aholi va yosh mutaxassislar o'z jamg'armalarini inflyatsiyadan himoya qilish va ko'paytirishda qiyinchiliklarga duch kelayotganini hamda vositachilarga keraksiz komissiyalar to'layotganini o'rganish jarayonida aniqlashgan.",
-      "solution": "Piggy platformasi foydalanuvchilarga hech qanday vositachilarsiz, to'g'ridan-to'g'ri Hindistondagi istalgan o'zaro fondlarga bir necha bosishda sarmoya kiritish va mavjud investitsiyalarni mobil ilova orqali real vaqt rejimida kuzatib borish imkonini beradi.",
-      "andijan_adaptation": "Andijon davlat texnika instituti iqtisodiyot va IT yo'nalishi talabalari uchun ushbu tajriba asosida O'zbekiston sharoitida aholining kichik jamg'armalarini aksiyalar, davlat obligatsiyalari yoki raqamli aktivlarga vositachisiz, oson yo'naltiruvchi mahalliy fintech mobil ilovasini yaratish va uni Mahalliy hudud bozoriga joriy etish maqsadga muvofiq.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://piggy.co.in"
-      },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-bxblue",
-      "name": "bxblue",
-      "tagline": "Braziliyadagi kafolatlangan daromadli shaxslar uchun onlayn kredit markeypleysi.",
-      "country": "Braziliya",
-      "country_flag": "🇧🇷",
-      "region": "emerging_local",
-      "website": "http://www.bxblue.com.br",
-      "founded_year": 2017,
-      "clusters": [
-        "economics_design",
-        "it_ai"
-      ],
-      "specialty_codes": [
-        "60410400",
-        "60610100",
-        "70410104"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "Fintech",
-        "credit",
-        "marketplace",
-        "B2C",
-        "arzon_yechim"
-      ],
-      "problem": "Braziliyadagi byudjet xodimlari va pensionerlar kafolatlangan daromadga ega bo‘lishiga qaramay, banklardan qarz va kredit olishda ortiqcha byurokratiya, shaffof bo‘lmagan foiz stavkalari va vaqt yo‘qotish muammolariga duch kelishadi. An’anaviy bank tizimi bu qatlamga raqamli va tezkor xizmat ko‘rsata olmayotgan edi.",
-      "customer_discovery": "Asoschilar Braziliyadagi moliyaviy xizmatlar bozorini o‘rganish jarayonida davlat xizmatchilari va pensionerlarning kredit olish uchun bank filiallarida uzun navbatlarda turishini va qog‘ozbozlikdan aziyat chekishini payqashdi. Ular ushbu $80 milliardlik ulkan bozorni to‘liq onlayn rejimga o‘tkazish zarurligini tushunishdi.",
-      "solution": "bxblue — bu kafolatlangan daromadga ega bo‘lgan nafaqaxo‘rlar va davlat xizmatchilari uchun mo‘ljallangan onlayn kredit marketpleysi. Platforma turli banklarning takliflarini bir joyga jamlab, foydalanuvchilarga eng qulay kredit shartlarini solishtirish va to‘g‘ridan-to‘g‘ri onlayn tarzda rasmiylashtirish imkonini beradi.",
-      "andijan_adaptation": "Andijon davlat texnika instituti iqtisodiyot va IT yo‘nalishi talabalari O‘zbekistondagi budjet xodimlari (o‘qituvchilar, shifokorlar) va pensionerlar uchun xuddi shunday onlayn kredit va moliyaviy xizmatlar agregatorini (marketpleysini) yaratishlari mumkin. Bu tizim banklar va mijozlarni birlashtirib, moliyaviy xizmatlarning shaffofligi va tezkorligini ta'minlaydi.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "http://www.bxblue.com.br"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-lotuspay",
@@ -8396,7 +8011,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.lotuspay.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-sunu",
@@ -8436,45 +8052,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.sunu.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-guggy",
-      "name": "Guggy",
-      "tagline": "Matnli xabarlarni tahlil qilib, real vaqt rejimida mos GIF va video kontent yaratuvchi platforma.",
-      "country": "Isroil",
-      "country_flag": "🇮🇱",
-      "region": "emerging_local",
-      "website": "https://guggy.com",
-      "founded_year": 2015,
-      "clusters": [
-        "it_ai"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60610500"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "NLP",
-        "Messaging",
-        "API",
-        "AI",
-        "Social"
-      ],
-      "problem": "Odatiy matnli xabarlar almashinuvi ko'pincha quruq va hissiyotsiz bo'lib, foydalanuvchilar o'zlarining real kayfiyatini yetkazish uchun mos va tez GIF yoki emotsional kontent topishda qiynalishadi.",
-      "customer_discovery": "Asoschilar kundalik muloqot va messenjerlardagi yozishmalarni tahlil qilish davomida slang va qisqa jumlalarni avtomatik tarzda vizual va kulgili kontentga aylantirish ehtiyojini sezishgan.",
-      "solution": "Maxsus tabiiy tilni qayta ishlash (NLP) mexanizmi va kontekstni aniqlash tizimi yordamida matnli xabarlarni tahlil qilib, avtomatik ravishda mos keluvchi GIF javoblarni generator qiluvchi API va Bits nomli qisqa video yaratish ilovasini ishlab chiqqan.",
-      "andijan_adaptation": "Andijon davlat texnika instituti IT talabalari o'zbek tilidagi slenglar va mahalliy iboralarni tahlil qilib, milliy motivdagi stiker va GIF'larni avtomatik tavsiya qiluvchi Telegram bot yoki API yaratishlari mumkin.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://guggy.com"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-fastpad",
@@ -8513,48 +8092,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://fastpad.com/"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-nextdrop",
-      "name": "NextDrop",
-      "tagline": "Hindiston shahar aholisi va kommunal xizmatlarni bog'lovchi suv taqsimoti va monitoring bozori platformasi.",
-      "country": "Hindiston",
-      "country_flag": "🇮🇳",
-      "region": "emerging_local",
-      "website": "https://thenextdrop.com/",
-      "founded_year": 2011,
-      "clusters": [
-        "it_ai",
-        "energy_renewables",
-        "automation_robotics"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60710900",
-        "60710400"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "Marketplace",
-        "IoT",
-        "WaterManagement",
-        "SmartCity",
-        "DataAnalytics"
-      ],
-      "problem": "Shaharlarda ichimlik suvi ta'minotining tartibsizligi, aholining suv kelish vaqti haqida oldindan xabardor emasligi hamda kommunal xizmatlarning tarmoqdagi nosozliklardan o'z vaqtida xabar topa olmasligi katta muammo tug'diradi. Natijada suv isrofgarchiligi va aholining haqli e'tirozlari ko'payadi.",
-      "customer_discovery": "Asoschilar Hindistonning Karnataka shtatidagi Hubli-Dharwad tumanida suv ta'minotidagi uzilishlar va aholining qiynalayotganini shaxsan kuzatib, aholi va suv ta'minoti idoralari o'rtasida ishonchli axborot ko'prigi yetishmasligini payqashgan va 2011-yilda sinov loyihasini boshlashgan.",
-      "solution": "NextDrop suv taqsimotini yaxshilash uchun ma'lumotlarni yig'adi va algoritmlar hamda vizualizatsiyadan foydalanadi. Shahar aholisiga suv kelishidan bir soat oldin SMS orqali xabar yuboriladi yoki bosim pasayishi haqida ogohlantiriladi, kommunal xizmat muhandislariga esa tizimdagi nosozliklar bo'yicha jonli ma'lumot uzatiladi.",
-      "andijan_adaptation": "Mahalliy hudud shahar suv ta'minoti va tumandagi ko'p qavatli uylar hamda mahallalar uchun suv taqsimotini avtomatlashtiruvchi SMS yoki mobil ilova tizimini yaratish mumkin. ADTI talabasi sifatida IoT datchiklari va mobil platforma yordamida suv quvurlaridagi bosimni nazorat qiluvchi va aholiga vaqtida xabar beruvchi lokal startap loyihasini ishlab chiqish juda qo'l keladi.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://thenextdrop.com/"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-wheelstreet",
@@ -8593,7 +8132,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.wheelstreet.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-cashfree-payments",
@@ -8632,7 +8172,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.cashfree.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-simetrik",
@@ -8672,7 +8213,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://simetrik.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-groww",
@@ -8712,7 +8254,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://groww.in"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-flinto",
@@ -8751,7 +8294,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://flinto.app"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-algosurg-inc",
@@ -8793,7 +8337,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.algosurg.ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-aspire",
@@ -8833,7 +8378,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://aspireapp.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-tributi",
@@ -8873,7 +8419,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://tributi.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-meson",
@@ -8912,7 +8459,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://meson.fi/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-helloverify",
@@ -8921,7 +8469,7 @@
       "country": "Hindiston",
       "country_flag": "🇮🇳",
       "region": "emerging_local",
-      "website": "https://www.helloverify.ae",
+      "website": "https://helloverify.com",
       "founded_year": 2016,
       "clusters": [
         "it_ai",
@@ -8952,7 +8500,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.helloverify.ae"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-erudifi",
@@ -8992,7 +8541,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.erudifi.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-anima-app",
@@ -9032,7 +8582,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.animaapp.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-ubits",
@@ -9072,7 +8623,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://ubits.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-avo",
@@ -9111,7 +8663,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.avonow.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-tenderd",
@@ -9152,7 +8705,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.tenderd.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-calii",
@@ -9192,7 +8746,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://calii.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-ajaib",
@@ -9231,7 +8786,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.ajaib.co.id/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "el-runa",
@@ -9271,7 +8827,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://runahr.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-ziffyhomes",
@@ -9310,7 +8867,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.ziffyhomes.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-brainhi",
@@ -9351,7 +8909,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.brainhi.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-bot-md",
@@ -9391,7 +8950,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.botmd.io"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-skydropx",
@@ -9430,7 +8990,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://skydropx.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-fintual",
@@ -9469,7 +9030,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://fintual.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-super",
@@ -9509,7 +9071,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://superapp.id/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-khatabook",
@@ -9549,47 +9112,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://khatabook.com/"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-helicarrier",
-      "name": "Helicarrier",
-      "tagline": "Afrika uchun kriptovalyuta va moliyaviy infratuzilma",
-      "country": "Nigeriya",
-      "country_flag": "🇳🇬",
-      "region": "emerging_local",
-      "website": "https://helicarrier.studio",
-      "founded_year": 2017,
-      "clusters": [
-        "it_ai",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60410400",
-        "70410104"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "Fintech",
-        "Crypto",
-        "Web3",
-        "Infratuzilma",
-        "B2C"
-      ],
-      "problem": "Afrikadagi rivojlanayotgan davlatlarda chet eldan pul o'tkazmalarini amalga oshirish juda qimmat, sekin va bank komissiyalari yuqori. Shuningdek, mahalliy aholi uchun kriptovalyuta va raqamli aktivlar bilan ishlash uchun qulay va xavfsiz infratuzilma mavjud emas edi.",
-      "customer_discovery": "Asoschilar diasporadagi shaxslarning o'z vataniga mablag' yuborishda duch keladigan yuqori foizli to'lovlar va bank cheklovlarini ko'rib, xalqaro pul o'tkazmalarini tezlashtiruvchi blokcheyn va kripto yechimlarini yaratishga qaror qilishgan.",
-      "solution": "Helicarrier ilovasi orqali foydalanuvchilar kriptovalyuta portfelini boshqarishi, sotib olishi va sotishi mumkin. Uning asosiy mahsulotlaridan biri bo'lgan Sendcash chet eldagi afrikaliklarga o'z vataniga tez va kam komissiyada pul yuborish imkonini beradi.",
-      "andijan_adaptation": "Andijon davlat texnika instituti iqtisodiyot va IT yo'nalishi talabalari O'zbekistonda mehnat migratsiyasidan pul o'tkazmalarini tezlashtirish, mahalliy to'lov tizimlarini integratsiya qilish va xalqaro frilanserlar uchun mablag'larni qabul qilishni arzonlashtiruvchi shu turdagi mahalliy fintech ilovasini ishlab chiqishlari mumkin.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://helicarrier.studio"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "el-cowrywise",
@@ -9628,47 +9152,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://cowrywise.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-grin",
-      "name": "Grin",
-      "tagline": "Lotin Amerikasi uchun mikromobillik va to‘lovlar platformasi.",
-      "country": "Meksika",
-      "country_flag": "🇲🇽",
-      "region": "emerging_local",
-      "website": "http://www.ongrin.com",
-      "founded_year": 2018,
-      "clusters": [
-        "auto_transport",
-        "it_ai"
-      ],
-      "specialty_codes": [
-        "61010400",
-        "60610100",
-        "70711407"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "mikromobillik",
-        "transport",
-        "tolovlar",
-        "mobil_ilova",
-        "shahar_logistikasi"
-      ],
-      "problem": "Katta shaharlarda tirbandliklar ko‘pligi, qisqa masofalarga harakatlanish noqulayligi va transport uchun qilingan to‘lov jarayonlarining murakkabligi odamlarning vaqtini oladi hamda ekologiyaga salbiy ta'sir ko‘rsatadi.",
-      "customer_discovery": "Asoschilar Meksika va boshqa Lotin Amerikasi megapolislarida kundalik qatnovlar chog‘ida jamoat transporti yetib bormaydigan oraliq masofalarni bosib o‘tish va mayda to‘lovlarni amalga oshirishda qiyinchiliklarga duch kelib, shu yechimni o‘ylab topishgan.",
-      "solution": "Elektr samokatlar va velosipedlarni mobil ilova orqali qisqa muddatga ijaraga berish, shuningdek, shahar ichidagi kundalik mikromobillik xizmatlari uchun tezkor va qulay to‘lovlarni amalga oshirish imkonini beruvchi yagona platforma.",
-      "andijan_adaptation": "Andijon davlat texnika instituti talabalari Mahalliy talabalar shaharchasi, istirohat bog‘lari va gavjum ko‘chalar uchun arzon elektrosamokatlar yoki velosipedlarni QR-kod orqali ijaraga berish va mahalliy 'Uzum Pay' yoki 'Payme' integratsiyalangan tizimini ishlab chiqishlari mumkin.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "http://www.ongrin.com"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-leena-ai",
@@ -9708,7 +9193,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.leena.ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-okcredit",
@@ -9749,7 +9235,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.okcredit.in"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-wave",
@@ -9788,7 +9275,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://wave.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-kunduz",
@@ -9828,7 +9316,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://kunduz.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-allsome-fulfillment",
@@ -9837,7 +9326,7 @@
       "country": "Malayziya",
       "country_flag": "🇲🇾",
       "region": "emerging_local",
-      "website": "https://www.allsome.com",
+      "website": "https://www.allsome.io/",
       "founded_year": 2020,
       "clusters": [
         "auto_transport",
@@ -9869,7 +9358,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.allsome.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-thrive-agric",
@@ -9909,7 +9399,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://www.thriveagric.com/"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-kobo360",
@@ -9950,7 +9441,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.kobo360.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-okteto",
@@ -9989,47 +9481,8 @@
         "name": "Y Combinator Emerging",
         "url": "https://okteto.com"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "gl-evo-do",
-      "name": "Evo.Do",
-      "tagline": "O‘yinlar uchun sun’iy intellektga asoslangan avtomatlashtirilgan sifat nazorati (QA) botlari.",
-      "country": "Isroil",
-      "country_flag": "🇮🇱",
-      "region": "global",
-      "website": "",
-      "founded_year": 2024,
-      "clusters": [
-        "it_ai",
-        "automation_robotics"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60610500",
-        "60711600"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "Gaming",
-        "AI",
-        "QA_Bots",
-        "B2B",
-        "Avtomatlashtirish"
-      ],
-      "problem": "Videoo‘yinlarni ishlab chiqish jarayonida xatoliklar (bugs) ni qo‘lda tekshirish juda ko‘p vaqt, mablag‘ va inson resursini talab qiladi. An'anaviy test qilish jarayonlari sekin ishlaydi va ko'pincha kutilmagan xatolarni o'tkazib yuboradi.",
-      "customer_discovery": "Asoschilar o'yin studiyalarida ishlash jarayonida sinovdan o'tkazish (QA) bosqichi eng ko'p vaqt oluvchi va qimmat qism ekanligini payqashdi. Dasturchilar har bir yangi yangilanishdan so'ng o'yinni qo'lda tekshirib chiqishdan charchashgan edi.",
-      "solution": "Evo.Do sun'iy intellekt botlari yordamida videoo'yinlardagi harakatlar, interfeys va funksionallikni avtomatik ravishda o'ynab ko'radi va test qiladi. Bu botlar o'yin xatolarini tezda aniqlab, dasturchilarga hisobot beradi va sinov vaqtini bir necha barobar qisqartiradi.",
-      "andijan_adaptation": "Andijon davlat texnika instituti IT va sun'iy intellekt yo'nalishi talabalari mahalliy yosh dasturchilar va o'yin yaratuvchilar (indie gamedev) uchun soddalashtirilgan AI test botlarini ishlab chiqishlari mumkin. Bu Mahalliy dasturlash markazlari va startap studiyalariga o'yinlar sifatini oshirishda yordam beradi.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://www.ycombinator.com/companies/evo-do"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-swadesh",
@@ -10068,92 +9521,8 @@
         "name": "Y Combinator Emerging",
         "url": "http://www.swadesh.co"
       },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-traverse-technologies",
-      "name": "Traverse Technologies",
-      "tagline": "Sun'iy intellekt va yuqori unumdor hisoblash texnologiyalari yordamida muhandislik va energetika loyihalarini tezlashtiruvchi platforma.",
-      "country": "Singapur",
-      "country_flag": "🇸🇬",
-      "region": "emerging_local",
-      "website": "https://traverse.ai",
-      "founded_year": 2023,
-      "clusters": [
-        "energy_renewables",
-        "it_ai"
-      ],
-      "specialty_codes": [
-        "60711000",
-        "70710411",
-        "60610500",
-        "70610103"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "AI",
-        "Energy",
-        "RenewableEnergy",
-        "RPA",
-        "B2B",
-        "Engineering"
-      ],
-      "problem": "Quyosh, shamol elektr stansiyalari yoki gidroelektrostansiyalar qurish uchun eng optimal hududlarni tanlash an'anaviy tarzda juda ko'p vaqt talab qiladi va millionlab dollarlik geologik, iqtisodiy tadqiqot xarajatlarini talab etadi. An'anaviy muhandislik guruhlari minglab ehtimoliy variantlar orasidan eng foydalisini qo'lda hisoblashda ko'plab xatolarga yo'l qo'yishadi va bu rivojlanish xavfini oshiradi.",
-      "customer_discovery": "Muassislar yirik energetika va infratuzilma loyihalarini rejalashtirish bosqichida qog'ozbozlik hamda qo'lda bajariladigan uzoq muddatli hisob-kitoblar loyiha qiymatini sun'iy ravishda oshirib yuborayotganini ko'rib, ushbu jarayonni raqamlashtirish zarurligini anglab yetishgan.",
-      "solution": "Traverse sun'iy intellekt, yuqori unumdor hisoblash (HPC) va avtomatlashtirish texnologiyalarini birlashtirgan holda qidiruv, texnik-iqtisodiy asoslash va loyihalash ishlarini 10 barobar tezlashtiradi. Tizim butun mamlakat hududi bo'ylab eng yuqori daromad keltiruvchi loyiha konfiguratsiyalarini avtomatik ravishda aniqlaydi va milliardlab ehtimoliy variantlardan eng maqbulini tanlab beradi.",
-      "andijan_adaptation": "Andijon davlat texnika instituti energetika va muhandislik yo'nalishi talabalari Farg'ona vodiysidagi kichik GESlar va quyosh stansiyalarini joylashtirish uchun soddalashtirilgan GIS va AI asosidagi xaritani yaratish loyihasini boshlashlari mumkin. Vodiyning tog'oldi hududlarida suv oqimi va shamol tezligini raqamli tahlil qiluvchi arzon mahalliy dasturiy ta'minot prototipini ishlab chiqish amaliy yechim bo'ladi.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://traverse.ai"
-      },
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "el-maitian-ai",
-      "name": "Maitian.ai",
-      "tagline": "Kompyuter ko'rish texnologiyasiga asoslangan, arzon va ochiq 'grab-n-go' chakana savdo do'konlari.",
-      "country": "Singapur",
-      "country_flag": "🇸🇬",
-      "region": "emerging_local",
-      "website": "https://maitian.ai",
-      "founded_year": 2023,
-      "clusters": [
-        "it_ai",
-        "automation_robotics",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60610500",
-        "60710900",
-        "60411200"
-      ],
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "tags": [
-        "RetailTech",
-        "ComputerVision",
-        "AI",
-        "B2B",
-        "SmartStore",
-        "Automation"
-      ],
-      "problem": "An'anaviy chakana savdo do'konlari va mini-marketlarni ochish hamda boshqarish uchun xodimlar, kassa jihozlari va xavfsizlik tizimlariga yuqori moliyaviy xarajatlar talab etiladi. Shu sababli kichik tadbirkorlar va restoranlar shoxobchalarini kengaytirishda logistika hamda kadrlar tanqisligiga duch kelishadi.",
-      "customer_discovery": "Muassislar chakana savdo bozoridagi yuqori operatsion xarajatlarni va xaridorlarning tezkor xarid qilish istagini tahlil qilishgan. Ular Amazon Go kabi yirik avtomatlashgan do'konlar texnologiyasi juda qimmat ekanligini ko'rib, uni kichik biznes uchun arzon va ochiq platforma shaklida yaratish g'oyasiga kelishgan.",
-      "solution": "Startap kompyuter ko'rish (computer vision) texnologiyasiga asoslangan, xodimlarsiz ishlaydigan va umumiy qiymati atigi 1,000 dollar bo'lgan 'grab-n-go' do'konlarini taklif qiladi. Hamkor tarmoq restoranlari va tadbirkorlar logistika jarayonlarini boshqaradi, tizim esa xaridlarni avtomatik qayd etib, har bir savdodan foiz oladi.",
-      "andijan_adaptation": "Andijon davlat texnika instituti IT va sun'iy intellekt hamda avtomatlashtirish yo'nalishi talabalari oddiy veb-kameralar va ochiq kodli kompyuter ko'rish (OpenCV) modellaridan foydalangan holda Mahalliy talabalar turar joylari yoki universitet hududida arzon o'zi-xizmat ko'rsatuvchi mini-do'konlar prototipini yaratishlari mumkin.",
-      "source": {
-        "type": "web",
-        "name": "Y Combinator Emerging",
-        "url": "https://maitian.ai"
-      },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-osonservice",
@@ -10194,7 +9563,9 @@
         "name": "Startup Garage | Venture Studio rasmiy kanali",
         "url": "https://t.me/startupgarage_uz/1837"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "idea_mvp",
+      "traction": "1 212 foydalanuvchi"
     },
     {
       "id": "gl-boom-supersonic",
@@ -10235,7 +9606,8 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/456"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "gl-linq",
@@ -10274,7 +9646,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/452"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$90M (baholash $1B)"
     },
     {
       "id": "uz-clinora",
@@ -10314,7 +9689,10 @@
         "name": "Startup Garage | Venture Studio rasmiy kanali",
         "url": "https://t.me/startupgarage_uz/1838"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "idea_mvp",
+      "raising_target": " 000 (Demo Day maqsadi)",
+      "traction": "2 ta klinikada sinov"
     },
     {
       "id": "gl-mirendil",
@@ -10353,7 +9731,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/457"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$1B"
     },
     {
       "id": "gl-langchain",
@@ -10392,7 +9773,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/458"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$300M (baholash $3B)"
     },
     {
       "id": "gl-humyn-labs",
@@ -10432,7 +9816,11 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/455"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$47M",
+      "traction": "$50M ARR"
     },
     {
       "id": "gl-kalshi",
@@ -10472,7 +9860,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/448"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$1B (baholash $40B)"
     },
     {
       "id": "gl-anthropic",
@@ -10512,7 +9903,9 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/444"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "traction": "11,900+ mijoz"
     },
     {
       "id": "gl-nooks",
@@ -10552,7 +9945,9 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/441"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "traction": "2,000+ mijoz"
     },
     {
       "id": "gl-asymptote-labs",
@@ -10591,7 +9986,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/451"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$5.5M"
     },
     {
       "id": "gl-traversal",
@@ -10630,7 +10028,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/437"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$120M (baholash $1B)"
     },
     {
       "id": "gl-bedrock-robotics",
@@ -10670,7 +10071,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/439"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$600M (baholash $4.1B)"
     },
     {
       "id": "gl-photon",
@@ -10709,7 +10113,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/430"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$4.5M"
     },
     {
       "id": "gl-beacon-sh",
@@ -10747,7 +10154,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/436"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$5.5M"
     },
     {
       "id": "gl-collective",
@@ -10788,7 +10198,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/435"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$100M"
     },
     {
       "id": "gl-infisical",
@@ -10827,7 +10240,11 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/431"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$40M (baholash $600M)",
+      "traction": "1,300+ mijoz"
     },
     {
       "id": "gl-modal",
@@ -10866,7 +10283,11 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/429"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$750M (baholash $15.75B)",
+      "traction": "$1B ARR"
     },
     {
       "id": "gl-salience-labs",
@@ -10906,7 +10327,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/426"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$125M"
     },
     {
       "id": "gl-gemini-robotics-boston-dynamics-integration",
@@ -10946,7 +10370,8 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/425"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-causa-prima",
@@ -10986,7 +10411,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/424"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$20M"
     },
     {
       "id": "gl-armadin",
@@ -11024,7 +10452,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/419"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$255.5M (baholash $2.5B)"
     },
     {
       "id": "gl-ghost",
@@ -11064,7 +10495,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/421"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$11M"
     },
     {
       "id": "gl-jev-typesafe-ai",
@@ -11103,7 +10537,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/415"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$40M"
     },
     {
       "id": "gl-firecrawl",
@@ -11142,7 +10579,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/416"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$75M"
     },
     {
       "id": "gl-strata",
@@ -11181,7 +10621,8 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/420"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-wafer",
@@ -11220,7 +10661,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/404"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$40M"
     },
     {
       "id": "gl-wonderful-ai",
@@ -11259,7 +10703,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/403"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$550M"
     },
     {
       "id": "gl-lyte",
@@ -11298,7 +10745,8 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/402"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth"
     },
     {
       "id": "gl-agon",
@@ -11338,7 +10786,8 @@
         "name": "Startup Lens",
         "url": "https://t.me/StartupLens/834"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth"
     },
     {
       "id": "gl-fal",
@@ -11378,7 +10827,10 @@
         "name": "Startup Lens",
         "url": "https://t.me/StartupLens/812"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$1,3 mlrd"
     },
     {
       "id": "gl-microagi",
@@ -11417,7 +10869,11 @@
         "name": "Startup Lens",
         "url": "https://t.me/StartupLens/806"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$55 mln",
+      "traction": "$100 mln ARR"
     },
     {
       "id": "gl-gimlet-labs",
@@ -11458,7 +10914,10 @@
         "name": "Startup Beaker",
         "url": "https://t.me/StartupBeaker/406"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn",
+      "funding_type": "Venchur investitsiya",
+      "funding_amount": "$300M (baholash $3B)"
     },
     {
       "id": "ca-biar",
@@ -11497,7 +10956,8 @@
         "name": "The Tech",
         "url": "https://t.me/thetechkz/12588"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-siml",
@@ -11537,7 +10997,8 @@
         "name": "The Tech",
         "url": "https://t.me/thetechkz/12584"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-recraft",
@@ -11577,7 +11038,8 @@
         "name": "The Tech",
         "url": "https://t.me/thetechkz/12582"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-cryptic-ai",
@@ -11617,7 +11079,9 @@
         "name": "The Tech",
         "url": "https://t.me/thetechkz/12573"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "traction": "ARR $130 000"
     },
     {
       "id": "gl-higgsfield",
@@ -11656,7 +11120,8 @@
         "name": "Stanbase 🦄",
         "url": "https://t.me/stanbasetech/783"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "ca-oson-x",
@@ -11696,7 +11161,8 @@
         "name": "The Tech",
         "url": "https://t.me/thetechkz/12557"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-taps",
@@ -11735,7 +11201,8 @@
         "name": "Stanbase 🦄",
         "url": "https://t.me/stanbasetech/738"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-defex-robotics",
@@ -11775,7 +11242,8 @@
         "name": "Stanbase 🦄",
         "url": "https://t.me/stanbasetech/736"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-sovgatop",
@@ -11814,7 +11282,8 @@
         "name": "Startup Choyxona",
         "url": "https://t.me/startup_choyxona/1089"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-carlink",
@@ -11857,7 +11326,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-thecargo",
@@ -11900,7 +11370,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-amuflow",
@@ -11942,7 +11413,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-corobox",
@@ -11985,7 +11457,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-cropscout",
@@ -12028,7 +11501,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-drone-edutrain",
@@ -12069,7 +11543,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "idea_mvp"
     },
     {
       "id": "uz-gvera-technologies",
@@ -12113,7 +11588,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-mammo-ai",
@@ -12153,7 +11629,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "idea_mvp"
     },
     {
       "id": "uz-milebit",
@@ -12196,49 +11673,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "uz-ttlk",
-      "name": "ttlk",
-      "tagline": "Onlayn kiyim xaridida 3 ta surat asosida aniq o‘lcham va virtual kiyib ko‘rish (Virtual Try-On) tizimi",
-      "country": "O‘zbekiston",
-      "country_flag": "🇺🇿",
-      "region": "uzbekistan",
-      "website": "https://ttlk.co.uk",
-      "founded_year": 2025,
-      "clusters": [
-        "chemistry_oil_textile",
-        "economics_design",
-        "it_ai"
-      ],
-      "specialty_codes": [
-        "60720700",
-        "60721200",
-        "60210400",
-        "60610500"
-      ],
-      "tags": [
-        "tekstil",
-        "AI",
-        "e-tijorat",
-        "dizayn",
-        "B2B"
-      ],
-      "problem": "Onlayn kiyim do‘konlarida qaytarilgan (vozvrat) buyurtmalarning 90% dan ortig‘i xaridor o‘lchamni noto‘g‘ri tanlagani va kiyim qanday turishini oldindan ko‘ra olmagani sababli yuz beradi.",
-      "customer_discovery": "Asoschi Nurislombek Mahkamjonxojizoda e-tijorat sotuvchilarining eng katta yo‘qotishi logistika va qaytarilgan tovarlar ekanini tahlil qilib, aniq o‘lcham beruvchi virtual kiyib ko‘rish texnologiyasini yaratgan.",
-      "solution": "Foydalanuvchi atigi 3 ta surat yuklaydi; AI tana o‘lchamlarini aniqlab kiyimni virtual ravishda kiydirib ko‘rsatadi va eng mos o‘lchamni tavsiya qiladi.",
-      "andijan_adaptation": "Mahalliy tikuvchilik fabrikalari va Uzum Market’dagi milliy brendlar uchun mijoz bo‘yi va vazniga qarab aniq razmer tanlaydigan Telegram Mini App vidjetini joriy qilish mumkin.",
-      "source": {
-        "type": "web",
-        "name": "UzCombinator.uz",
-        "url": "https://uzcombinator.uz/startup-directory/ttlk"
-      },
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-ideal",
@@ -12278,7 +11714,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-occlum",
@@ -12317,7 +11754,9 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched",
+      "traction": "2,000+ faol foydalanuvchiga"
     },
     {
       "id": "uz-tracepo",
@@ -12358,7 +11797,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-jprq",
@@ -12396,7 +11836,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-genix",
@@ -12437,7 +11878,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-dataflow",
@@ -12477,7 +11919,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-horyco",
@@ -12518,7 +11961,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-mebelim",
@@ -12559,46 +12003,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "uz-stemx-ai-research",
-      "name": "StemX AI Research",
-      "tagline": "Talaba va yosh tadqiqotchilarga ilmiy maqola yozish va mentorlar bilan ishlashni o‘rgatuvchi AI platforma",
-      "country": "O‘zbekiston",
-      "country_flag": "🇺🇿",
-      "region": "uzbekistan",
-      "website": "https://stemx.uz",
-      "founded_year": 2025,
-      "clusters": [
-        "it_ai",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610500",
-        "60610100",
-        "70610103"
-      ],
-      "tags": [
-        "EdTech",
-        "AI",
-        "ilmiy_tadqiqot",
-        "talim"
-      ],
-      "problem": "Yosh tadqiqotchilar uchun xalqaro grant va universitetlarga hujjat topshirishda ilmiy maqola muhim, biroq noldan maqola yozish, manba topish va qimmat professor-mentor bilan bog‘lanish qiyin.",
-      "customer_discovery": "Asoschi Gulasal Rizakulova O‘zbekiston va Qoraqalpog‘istonda 100+ kishilik yoshlar hamjamiyatini tuzib, talabalarning eng katta muammosi ilmiy tadqiqot tuzilmasini bilmaslik ekanini aniqlagan.",
-      "solution": "Tadqiqot mavzusini toraytirish, tegishli ilmiy manbalar tavsiya qilish, reja (outline) tuzish, tayyor maqolani baholash va mentorlar bilan bog‘lash platformasi.",
-      "andijan_adaptation": "Texnika instituti talabalari va magistrantlari uchun laboratoriya natijalari, formulalar va adabiyotlarni GOST/IEEE standartida rasmiylashtirishga yordam beruvchi o‘zbekcha ilmiy yordamchi yaratish mumkin.",
-      "source": {
-        "type": "web",
-        "name": "UzCombinator.uz",
-        "url": "https://uzcombinator.uz/startup-directory/stemx-ai-research"
-      },
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-avilingo",
@@ -12637,45 +12043,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "uz-lumi",
-      "name": "Lumi",
-      "tagline": "Bolalar va o‘smirlarning qobiliyati va qiziqishlarini aniqlab, shaxsiy rivojlanish yo‘lini tuzuvchi platforma",
-      "country": "O‘zbekiston",
-      "country_flag": "🇺🇿",
-      "region": "uzbekistan",
-      "website": "https://lumipass.uz",
-      "founded_year": 2025,
-      "clusters": [
-        "it_ai",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60410800"
-      ],
-      "tags": [
-        "EdTech",
-        "talim",
-        "B2C",
-        "AI"
-      ],
-      "problem": "O‘zbekistonda 16 yoshgacha bo‘lgan 12 milliondan ortiq bola bor, lekin ularning kuchli tomonlari, qiziqishlari va rivojlanish progressini kuzatadigan yagona shaxsiy tizim yo‘q.",
-      "customer_discovery": "Asoschi Temur Erkinov ota-onalar va maktab o‘quvchilari bilan suhbatlashib, kasb va to‘garak tanlash ko‘pincha tasodifga qolayotganini aniqlagan.",
-      "solution": "O‘quvchining qobiliyat va qiziqishlarini aniqlovchi diagnostika, progress treker va shaxsiy tavsiyalar beruvchi yagona ta’lim platformasi.",
-      "andijan_adaptation": "Maktab bitiruvchilari uchun ularning matematika, fizika yoki chizmachilik qobiliyatiga qarab ADTI ning 8 ta muhandislik klasteridan mos yo‘nalishni tavsiya qiluvchi kasbga yo‘naltirish testi yaratish mumkin.",
-      "source": {
-        "type": "web",
-        "name": "UzCombinator.uz",
-        "url": "https://uzcombinator.uz/startup-directory/lumi"
-      },
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-zehnly-ai",
@@ -12713,7 +12082,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-habitkid",
@@ -12752,7 +12122,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-bozorly",
@@ -12790,7 +12161,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-oqim",
@@ -12829,7 +12201,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-rankveo",
@@ -12869,46 +12242,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "uz-converza",
-      "name": "Converza",
-      "tagline": "Bizneslar uchun kontent strategiyasi, reklama videolari va sotuvni 24/7 boshqaruvchi AI SMM menejer",
-      "country": "O‘zbekiston",
-      "country_flag": "🇺🇿",
-      "region": "uzbekistan",
-      "website": "https://getconverza.com",
-      "founded_year": 2025,
-      "clusters": [
-        "economics_design",
-        "it_ai"
-      ],
-      "specialty_codes": [
-        "60411200",
-        "60210400",
-        "60610500"
-      ],
-      "tags": [
-        "marketing",
-        "AI",
-        "SMM",
-        "B2B"
-      ],
-      "problem": "Kichik va o‘rta bizneslar uchun sifatli SMM jamoasi yollash qimmat, muntazam video reklama tayyorlash esa ko‘p vaqt oladi.",
-      "customer_discovery": "Asoschi Nuriddin Ergashev kichik do‘kon va brendlar arzon narxda 24/7 ishlaydigan marketing yordamchisiga muhtojligini aniqlagan.",
-      "solution": "AI yordamida marketing strategiyasini rejalashtiradigan, reklama roliklari yaratadigan va ijtimoiy tarmoqlardan sotuv olib keladigan avtomatik SMM platformasi.",
-      "andijan_adaptation": "Mahalliy hunarmandlar, tikuv sexlari va kichik ishlab chiqaruvchilar mahsulotlarini Instagram/Telegram’da sifatli taqdim etish uchun o‘zbek tilidagi AI SMM studiyasini yaratish mumkin.",
-      "source": {
-        "type": "web",
-        "name": "UzCombinator.uz",
-        "url": "https://uzcombinator.uz/startup-directory/converza"
-      },
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-contentcoach",
@@ -12946,7 +12281,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-fba-flow",
@@ -12986,46 +12322,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
-    },
-    {
-      "id": "uz-flow",
-      "name": "Flow",
-      "tagline": "Ish vaqtida chalg‘ituvchi saytlarni bloklovchi va asboblarni birlashtiruvchi AI Chrome ish maydoni",
-      "country": "O‘zbekiston",
-      "country_flag": "🇺🇿",
-      "region": "uzbekistan",
-      "website": "https://flow.otabek.io",
-      "founded_year": 2025,
-      "clusters": [
-        "it_ai",
-        "economics_design"
-      ],
-      "specialty_codes": [
-        "60610100",
-        "60610500",
-        "60210400"
-      ],
-      "tags": [
-        "produktivlik",
-        "AI",
-        "brauzer",
-        "B2C"
-      ],
-      "problem": "Talaba va mutaxassislar kompyuterda ishlayotganda o‘nlab ochiq tablar va ijtimoiy tarmoqlar sababli diqqatini yo‘qotib, unumdorlikni pasaytiradi.",
-      "customer_discovery": "Asoschi Otabek Nurmuhammad o‘z ish jarayonida yangi brauzer oynasini chalg‘ituvchi narsalardan tozalangan yagona boshqaruv paneliga aylantirish ehtiyojini aniqlagan.",
-      "solution": "Yangi tab sahifasida fokus taymeri, chalg‘ituvchi saytlarni bloklash, ilova integratsiyalari va AI yordamchini birlashtiruvchi Chrome kengaytmasi.",
-      "andijan_adaptation": "Talabalarning kompyuter sinflari va mustaqil tayyorgarlik paytida dars rejasi, konspekt va AI-konsultantni bitta fokus oynasida ushlab turuvchi o‘quv rejimi sifatida tatbiq etish mumkin.",
-      "source": {
-        "type": "web",
-        "name": "UzCombinator.uz",
-        "url": "https://uzcombinator.uz/startup-directory/flow"
-      },
-      "degrees": [
-        "bakalavr",
-        "magistratura"
-      ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-saip",
@@ -13064,7 +12362,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "idea_mvp"
     },
     {
       "id": "uz-sovchi",
@@ -13102,7 +12401,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-maqsaddosh",
@@ -13140,7 +12440,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-venaz",
@@ -13179,7 +12480,8 @@
         "bakalavr",
         "magistratura"
       ],
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     }
   ]
 }

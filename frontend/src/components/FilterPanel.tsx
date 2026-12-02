@@ -1,10 +1,12 @@
 import { useState } from "react";
-import { ChevronDown, ChevronUp, Compass, Filter, Hash, Search, SlidersHorizontal, X } from "lucide-react";
-import type { RegionId } from "../types/startup";
+import { ChevronDown, ChevronUp, Compass, Filter, Hash, Search, SlidersHorizontal, TrendingUp, X } from "lucide-react";
+import type { RegionId, StartupStageId } from "../types/startup";
 import {
+  STAGE_OPTIONS,
   getClusterById,
   getSpecialtyById,
   getSpecialtyOptions,
+  getStageMeta,
   taxonomy,
 } from "../utils/taxonomyHelpers";
 
@@ -13,6 +15,8 @@ interface FilterPanelProps {
   onSearchChange: (value: string) => void;
   selectedRegion: RegionId | "all";
   onRegionChange: (region: RegionId | "all") => void;
+  selectedStage: StartupStageId | "all";
+  onStageChange: (stage: StartupStageId | "all") => void;
   selectedCluster: string | "all";
   onClusterChange: (cluster: string | "all") => void;
   selectedSpecialty: string | "all";
@@ -20,6 +24,7 @@ interface FilterPanelProps {
   selectedTag: string | "all";
   onTagChange: (tag: string | "all") => void;
   regionCounts: Record<string, number>;
+  stageCounts: Record<string, number>;
   popularTags: { tag: string; count: number }[];
 }
 
@@ -28,6 +33,8 @@ export function FilterPanel({
   onSearchChange,
   selectedRegion,
   onRegionChange,
+  selectedStage,
+  onStageChange,
   selectedCluster,
   onClusterChange,
   selectedSpecialty,
@@ -35,16 +42,20 @@ export function FilterPanel({
   selectedTag,
   onTagChange,
   regionCounts,
+  stageCounts,
   popularTags,
 }: FilterPanelProps) {
   const [filtersExpanded, setFiltersExpanded] = useState(false);
   const specialtyOptions = getSpecialtyOptions(selectedCluster);
 
   const activeAdvancedCount =
+    (selectedStage !== "all" ? 1 : 0) +
     (selectedCluster !== "all" ? 1 : 0) +
     (selectedSpecialty !== "all" ? 1 : 0) +
     (selectedTag !== "all" ? 1 : 0);
 
+  const selectedStageObj =
+    selectedStage !== "all" ? getStageMeta(selectedStage) : undefined;
   const selectedClusterObj =
     selectedCluster !== "all" ? getClusterById(selectedCluster) : undefined;
   const selectedSpecialtyObj =
@@ -91,7 +102,7 @@ export function FilterPanel({
             }`}
           >
             <SlidersHorizontal className="h-4 w-4" />
-            <span>Yo‘nalish va teglar</span>
+            <span>Bosqich, yo‘nalish va teglar</span>
             {activeAdvancedCount > 0 && (
               <span className="rounded-full bg-indigo-600 px-1.5 py-0.5 text-[11px] font-bold text-white leading-none">
                 {activeAdvancedCount}
@@ -159,6 +170,16 @@ export function FilterPanel({
         {!filtersExpanded && activeAdvancedCount > 0 && (
           <div className="flex flex-wrap items-center gap-1.5 pt-1.5 border-t border-slate-100 text-xs">
             <span className="text-slate-400">Faol filtrlar:</span>
+            {selectedStageObj && (
+              <button
+                type="button"
+                onClick={() => onStageChange("all")}
+                className="inline-flex min-h-[32px] items-center gap-1 rounded-full bg-purple-50 border border-purple-200 px-2.5 py-0.5 font-semibold text-purple-800 hover:bg-purple-100 active:bg-purple-200"
+              >
+                <span>{selectedStageObj.shortLabel}</span>
+                <X className="h-3 w-3" />
+              </button>
+            )}
             {selectedClusterObj && (
               <button
                 type="button"
@@ -199,7 +220,29 @@ export function FilterPanel({
       {/* Yashiriladigan kengaytirilgan filtr paneli */}
       {filtersExpanded && (
         <div className="rounded-2xl border border-indigo-200 bg-white p-3.5 sm:p-4 space-y-3">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <div>
+              <label htmlFor="stage-select" className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
+                <TrendingUp className="h-3.5 w-3.5 text-indigo-600" />
+                Startap bosqichi va holati
+              </label>
+              <select
+                id="stage-select"
+                value={selectedStage}
+                onChange={(e) => onStageChange(e.target.value as StartupStageId | "all")}
+                className="min-h-[44px] sm:min-h-[40px] w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
+              >
+                <option value="all">
+                  Barcha bosqichlar ({stageCounts.all ?? 0} ta)
+                </option>
+                {STAGE_OPTIONS.map((st) => (
+                  <option key={st.id} value={st.id}>
+                    {st.label} ({stageCounts[st.id] ?? 0} ta)
+                  </option>
+                ))}
+              </select>
+            </div>
+
             <div>
               <label htmlFor="cluster-select" className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
                 <Filter className="h-3.5 w-3.5 text-indigo-600" />

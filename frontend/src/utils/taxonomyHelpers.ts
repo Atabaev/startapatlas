@@ -5,6 +5,7 @@ import type {
   RegionTaxonomy,
   SpecialtyEntry,
   Startup,
+  StartupStageId,
   TaxonomyData,
 } from "../types/startup";
 
@@ -33,6 +34,48 @@ export const REGION_BADGE_CLASSES: Record<RegionId, string> = {
   emerging_local: "bg-amber-50 text-amber-900 border-amber-200",
   global: "bg-violet-50 text-violet-800 border-violet-200",
 };
+
+export interface StageMeta {
+  id: StartupStageId;
+  label: string;
+  shortLabel: string;
+  badgeClass: string;
+}
+
+export const STAGE_OPTIONS: StageMeta[] = [
+  {
+    id: "idea_mvp",
+    label: "G‘oya / MVP (Ilk versiya)",
+    shortLabel: "MVP / Ilk bosqich",
+    badgeClass: "bg-amber-50 text-amber-800 border-amber-200",
+  },
+  {
+    id: "launched",
+    label: "Ishga tushgan (Faol)",
+    shortLabel: "Faol",
+    badgeClass: "bg-emerald-50 text-emerald-800 border-emerald-200",
+  },
+  {
+    id: "growth",
+    label: "O‘sish / Investitsiya olgan",
+    shortLabel: "O‘sish",
+    badgeClass: "bg-indigo-50 text-indigo-800 border-indigo-200",
+  },
+  {
+    id: "unicorn",
+    label: "Unicorn / Gigant ($1B+)",
+    shortLabel: "Unicorn $1B+",
+    badgeClass: "bg-purple-50 text-purple-800 border-purple-200",
+  },
+];
+
+const STAGE_MAP = new Map<StartupStageId, StageMeta>(
+  STAGE_OPTIONS.map((item) => [item.id, item])
+);
+
+export function getStageMeta(stage?: StartupStageId): StageMeta {
+  return STAGE_MAP.get(stage ?? "launched") ?? STAGE_OPTIONS[1];
+}
 
 // Pre-indexed O(1) lookup maps to eliminate linear scans during renders & filtering
 const CLUSTER_MAP = new Map<string, ClusterTaxonomy>(

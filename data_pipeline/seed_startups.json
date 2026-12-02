@@ -47,7 +47,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://mytaxi.uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-billz",
@@ -89,7 +90,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://billz.io"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-didox",
@@ -130,7 +132,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://didox.uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-iman",
@@ -172,7 +175,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://iman.uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-workly",
@@ -215,7 +219,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://workly.io"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-ustabor",
@@ -255,7 +260,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://ustabor.uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "uz-mohirdev",
@@ -295,7 +301,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://mohirdev.uz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-cerebraai",
@@ -336,7 +343,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://cerebra.ai"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-sergek",
@@ -379,7 +387,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://sergek.kz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-alif",
@@ -419,7 +428,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://alif.tj"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-kolesa",
@@ -460,7 +470,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://kolesa.kz"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "ca-namba-food",
@@ -501,7 +512,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://nambafood.kg"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-citix",
@@ -544,7 +556,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://citix.me"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "ca-1fit",
@@ -585,7 +598,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://1fit.app"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-dehaat",
@@ -627,7 +641,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://agrevolution.in"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-tractian",
@@ -672,7 +687,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://tractian.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "el-efishery",
@@ -714,7 +730,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://efishery.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "unicorn"
     },
     {
       "id": "el-marti",
@@ -757,7 +774,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.marti.tech"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-kheyti",
@@ -799,7 +817,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.kheyti.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-tractor-junction",
@@ -842,7 +861,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.tractorjunction.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-bosta",
@@ -883,7 +903,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://bosta.co"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-mkopa",
@@ -926,7 +947,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://m-kopa.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-stripe",
@@ -967,7 +989,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://stripe.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-uipath",
@@ -1009,7 +1032,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.uipath.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-enphase",
@@ -1051,7 +1075,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://enphase.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-samsara",
@@ -1096,7 +1121,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.samsara.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "growth"
     },
     {
       "id": "gl-formlabs",
@@ -1139,7 +1165,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://formlabs.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-flexport",
@@ -1180,7 +1207,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.flexport.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "gl-clo3d",
@@ -1223,7 +1251,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.clo3d.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     },
     {
       "id": "el-carbon-clean",
@@ -1266,7 +1295,8 @@
         "name": "ADTI Curated Seed",
         "url": "https://www.carbonclean.com"
       },
-      "added_at": "2026-12-02"
+      "added_at": "2026-12-02",
+      "stage": "launched"
     }
   ]
 }

@@ -1,4 +1,5 @@
 export type RegionId = "uzbekistan" | "central_asia" | "emerging_local" | "global";
+export type StartupStageId = "idea_mvp" | "launched" | "growth" | "unicorn";
 
 export interface SpecialtyEntry {
   id: string;
@@ -52,6 +53,12 @@ export interface Startup {
   customer_discovery: string;
   solution: string;
   andijan_adaptation: string;
+  stage?: StartupStageId;
+  funding_type?: string;
+  funding_amount?: string;
+  raising_target?: string;
+  personal_investment?: string;
+  traction?: string;
   source?: StartupSource;
   added_at?: string;
 }
