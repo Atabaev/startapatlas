@@ -1,0 +1,270 @@
+import { useEffect, useMemo, useState } from "react";
+import { AlertTriangle, Loader2, Sparkles } from "lucide-react";
+import { FilterPanel } from "./components/FilterPanel";
+import { Header } from "./components/Header";
+import { PrintHandout } from "./components/PrintHandout";
+import { StartupCard } from "./components/StartupCard";
+import { StartupModal } from "./components/StartupModal";
+import type { DegreeLevel, RegionId, Startup, StartupDatabase } from "./types/startup";
+import { getRegionById, taxonomy } from "./utils/taxonomyHelpers";
+
+export function App() {
+  const [database, setDatabase] = useState<StartupDatabase | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  const [searchQuery, setSearchQuery] = useState("");
+  const [selectedRegion, setSelectedRegion] = useState<RegionId | "all">("all");
+  const [selectedCluster, setSelectedCluster] = useState<string | "all">("all");
+  const [selectedCode, setSelectedCode] = useState<string | "all">("all");
+  const [selectedDegree, setSelectedDegree] = useState<DegreeLevel | "all">("all");
+  const [selectedTag, setSelectedTag] = useState<string | "all">("all");
+
+  const [activeStartup, setActiveStartup] = useState<Startup | null>(null);
+  const [printTarget, setPrintTarget] = useState<Startup | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    async function loadStartups() {
+      try {
+        setLoading(true);
+        const dataUrl = `${import.meta.env.BASE_URL}data/startups.json`;
+        const response = await fetch(dataUrl);
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}: startups.json yuklanmadi`);
+        }
+        const json = (await response.json()) as StartupDatabase;
+        if (cancelled) return;
+        setDatabase(json);
+
+        const params = new URLSearchParams(window.location.search);
+        const startupId = params.get("startup");
+        if (startupId) {
+          const found = json.startups.find((s) => s.id === startupId);
+          if (found) setActiveStartup(found);
+        }
+      } catch (err) {
+        if (!cancelled) {
+          setError(err instanceof Error ? err.message : "Ma’lumotlarni yuklashda xatolik");
+        }
+      } finally {
+        if (!cancelled) setLoading(false);
+      }
+    }
+    loadStartups();
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const startups = database?.startups ?? [];
+
+  const regionCounts = useMemo(() => {
+    const counts: Record<string, number> = { all: startups.length };
+    for (const r of taxonomy.regions) counts[r.id] = 0;
+    for (const s of startups) {
+      counts[s.region] = (counts[s.region] ?? 0) + 1;
+    }
+    return counts;
+  }, [startups]);
+
+  const popularTags = useMemo(() => {
+    const tagMap = new Map<string, number>();
+    for (const s of startups) {
+      for (const tag of s.tags) {
+        tagMap.set(tag, (tagMap.get(tag) ?? 0) + 1);
+      }
+    }
+    return Array.from(tagMap.entries())
+      .map(([tag, count]) => ({ tag, count }))
+      .sort((a, b) => b.count - a.count || a.tag.localeCompare(b.tag))
+      .slice(0, 14);
+  }, [startups]);
+
+  const filteredStartups = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase().replace(/^#/, "");
+    return startups.filter((s) => {
+      if (selectedRegion !== "all" && s.region !== selectedRegion) return false;
+      if (selectedCluster !== "all" && !s.clusters.includes(selectedCluster)) return false;
+      if (selectedCode !== "all" && !s.specialty_codes.includes(selectedCode)) return false;
+      if (selectedDegree !== "all" && !s.degrees.includes(selectedDegree)) return false;
+      if (selectedTag !== "all" && !s.tags.includes(selectedTag)) return false;
+
+      if (!q) return true;
+      const haystack = [
+        s.name,
+        s.tagline,
+        s.country,
+        s.problem,
+        s.customer_discovery,
+        s.solution,
+        s.andijan_adaptation,
+        ...s.tags,
+        ...s.specialty_codes,
+      ]
+        .join(" ")
+        .toLowerCase();
+      return haystack.includes(q);
+    });
+  }, [
+    startups,
+    searchQuery,
+    selectedRegion,
+    selectedCluster,
+    selectedCode,
+    selectedDegree,
+    selectedTag,
+  ]);
+
+  const hasActiveFilters =
+    searchQuery.trim() !== "" ||
+    selectedRegion !== "all" ||
+    selectedCluster !== "all" ||
+    selectedCode !== "all" ||
+    selectedDegree !== "all" ||
+    selectedTag !== "all";
+
+  const handleResetFilters = () => {
+    setSearchQuery("");
+    setSelectedRegion("all");
+    setSelectedCluster("all");
+    setSelectedCode("all");
+    setSelectedDegree("all");
+    setSelectedTag("all");
+  };
+
+  const handleOpenStartup = (startup: Startup) => {
+    setActiveStartup(startup);
+    setPrintTarget(startup);
+    const url = new URL(window.location.href);
+    url.searchParams.set("startup", startup.id);
+    window.history.replaceState({}, "", url.toString());
+  };
+
+  const handleCloseModal = () => {
+    setActiveStartup(null);
+    const url = new URL(window.location.href);
+    url.searchParams.delete("startup");
+    window.history.replaceState({}, "", url.toString());
+  };
+
+  const handlePrintStartup = (startup: Startup) => {
+    setPrintTarget(startup);
+    window.setTimeout(() => {
+      window.print();
+    }, 60);
+  };
+
+  const activeRegionMeta =
+    selectedRegion !== "all" ? getRegionById(selectedRegion) : undefined;
+
+  return (
+    <div className="min-h-screen flex flex-col bg-slate-50">
+      <Header
+        totalCount={startups.length}
+        filteredCount={filteredStartups.length}
+        updatedAt={database?.meta?.updated_at}
+        hasActiveFilters={hasActiveFilters}
+        onResetFilters={handleResetFilters}
+      />
+
+      <main className="no-print mx-auto w-full max-w-7xl flex-1 px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+        <FilterPanel
+          searchQuery={searchQuery}
+          onSearchChange={setSearchQuery}
+          selectedRegion={selectedRegion}
+          onRegionChange={setSelectedRegion}
+          selectedCluster={selectedCluster}
+          onClusterChange={setSelectedCluster}
+          selectedCode={selectedCode}
+          onCodeChange={setSelectedCode}
+          selectedDegree={selectedDegree}
+          onDegreeChange={setSelectedDegree}
+          selectedTag={selectedTag}
+          onTagChange={setSelectedTag}
+          regionCounts={regionCounts}
+          popularTags={popularTags}
+        />
+
+        {activeRegionMeta && (
+          <div className="flex items-center gap-2.5 rounded-xl border border-indigo-200 bg-indigo-50/70 px-4 py-2.5 text-xs sm:text-sm text-indigo-950">
+            <Sparkles className="h-4 w-4 text-indigo-600 shrink-0" />
+            <span>
+              <strong>
+                {activeRegionMeta.flag} {activeRegionMeta.label}:
+              </strong>{" "}
+              {activeRegionMeta.description}
+            </span>
+          </div>
+        )}
+
+        {loading && (
+          <div className="flex flex-col items-center justify-center py-20 text-slate-500">
+            <Loader2 className="h-8 w-8 animate-spin text-indigo-600 mb-3" />
+            <p className="text-sm font-medium">Startaplar bazasi yuklanmoqda...</p>
+          </div>
+        )}
+
+        {error && (
+          <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-center text-rose-800">
+            <AlertTriangle className="mx-auto h-7 w-7 text-rose-600 mb-2" />
+            <p className="font-semibold">Ma’lumotlarni yuklashda xatolik yuz berdi</p>
+            <p className="text-sm mt-1 text-rose-700">{error}</p>
+          </div>
+        )}
+
+        {!loading && !error && filteredStartups.length === 0 && (
+          <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center shadow-sm">
+            <p className="text-base font-semibold text-slate-800">
+              Tanlangan filtrlar bo‘yicha startap topilmadi
+            </p>
+            <p className="mt-1 text-sm text-slate-500">
+              Qidiruv so‘zini o‘zgartiring yoki filtrlarni tozalab qayta urinib ko‘ring.
+            </p>
+            <button
+              type="button"
+              onClick={handleResetFilters}
+              className="mt-4 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 transition"
+            >
+              Barcha startaplarni ko‘rsatish
+            </button>
+          </div>
+        )}
+
+        {!loading && !error && filteredStartups.length > 0 && (
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+            {filteredStartups.map((startup) => (
+              <StartupCard
+                key={startup.id}
+                startup={startup}
+                onOpen={handleOpenStartup}
+                onQuickPrint={handlePrintStartup}
+                onTagClick={(tag) => setSelectedTag(tag)}
+              />
+            ))}
+          </div>
+        )}
+      </main>
+
+      <footer className="no-print border-t border-slate-200 bg-white py-5 mt-8">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+          <span>
+            ASTIEDU Startap Ensiklopediyasi • Andijon davlat texnika instituti Startap klubi
+          </span>
+          <span>100% statik GitHub Pages • Server talab qilmaydi</span>
+        </div>
+      </footer>
+
+      <StartupModal
+        startup={activeStartup}
+        onClose={handleCloseModal}
+        onPrint={handlePrintStartup}
+        onTagClick={(tag) => setSelectedTag(tag)}
+      />
+
+      <PrintHandout startup={printTarget ?? activeStartup} />
+    </div>
+  );
+}
+
+export default App;

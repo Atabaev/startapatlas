@@ -1,0 +1,14 @@
+# Python / Pipeline
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data_pipeline/.env
+data_pipeline/*.session*
+data_pipeline/raw/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,395 @@
+{
+  "regions": [
+    {
+      "id": "uzbekistan",
+      "label": "O‘zbekiston",
+      "shortLabel": "O‘zbekiston",
+      "flag": "🇺🇿",
+      "description": "O‘zimizning bozor, qonunchilik va mentalitetda ishlayotgan mahalliy loyihalar."
+    },
+    {
+      "id": "central_asia",
+      "label": "Markaziy Osiyo",
+      "shortLabel": "Markaziy Osiyo",
+      "flag": "🇰🇿🇰🇬",
+      "description": "Qozog‘iston, Qirg‘iziston va Tojikiston startaplari — «qo‘shnimiz uddalabdi-ku!» ilhomi."
+    },
+    {
+      "id": "emerging_local",
+      "label": "Lokal-G‘oyalar (Rivojlanayotgan davlatlar)",
+      "shortLabel": "Lokal-G‘oyalar",
+      "flag": "🌍",
+      "description": "Hindiston, Turkiya, Indoneziya, Misr, Braziliya va boshqa davlatlarda oddiy muammoni arzon texnologiya bilan yechgan andozalar."
+    },
+    {
+      "id": "global",
+      "label": "Global",
+      "shortLabel": "Global",
+      "flag": "🚀",
+      "description": "Katta masshtab va ilg‘or texnologik yondashuvga ega dunyoviy startaplar."
+    }
+  ],
+  "degrees": [
+    {
+      "id": "bakalavr",
+      "label": "Bakalavr"
+    },
+    {
+      "id": "magistratura",
+      "label": "Magistratura"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "it_ai",
+      "number": 1,
+      "name": "IT, Sun’iy intellekt va Raqamli texnologiyalar",
+      "shortName": "IT va Sun’iy intellekt",
+      "icon": "Cpu",
+      "color": "blue",
+      "majors": {
+        "bakalavr": [
+          {
+            "name": "Axborot tizimlari va texnologiyalari",
+            "codes": ["60610100", "60610200"]
+          },
+          {
+            "name": "Sun’iy intellekt",
+            "codes": ["60610500", "60610700"]
+          }
+        ],
+        "magistratura": [
+          {
+            "name": "Axborot tizimlari",
+            "codes": ["70610103"]
+          },
+          {
+            "name": "Iqtisodiyotda axborot tizimlari va texnologiyalari",
+            "codes": ["70410104", "70310106"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "automation_robotics",
+      "number": 2,
+      "name": "Avtomatlashtirish, Robototexnika va Elektronika",
+      "shortName": "Avtomatlashtirish va Robototexnika",
+      "icon": "Bot",
+      "color": "indigo",
+      "majors": {
+        "bakalavr": [
+          {
+            "name": "Mexatronika va robototexnika",
+            "codes": ["60711000", "60711500"]
+          },
+          {
+            "name": "Texnologik jarayonlar va ishlab chiqarishni avtomatlashtirish",
+            "codes": ["60710900", "60711400"]
+          },
+          {
+            "name": "Intellektual muhandislik tizimlari",
+            "codes": ["60711600"]
+          },
+          {
+            "name": "Elektronika va asbobsozlik",
+            "codes": ["60710700"]
+          },
+          {
+            "name": "Metrologiya va standartlashtirish",
+            "codes": ["60710800", "60711300"]
+          }
+        ],
+        "magistratura": [
+          {
+            "name": "Robototexnika va mexatronika",
+            "codes": ["70711002", "70701501"]
+          },
+          {
+            "name": "Intellektual muhandislik tizimlari",
+            "codes": ["70710903", "70711601"]
+          },
+          {
+            "name": "Texnologik jarayonlarni avtomatlashtirish",
+            "codes": ["70710901", "70711401"]
+          },
+          {
+            "name": "Metrologiya va sifatni boshqarish",
+            "codes": ["70710802", "70711302"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "auto_transport",
+      "number": 3,
+      "name": "Avtomobilsozlik, Transport va Logistika",
+      "shortName": "Avtomobilsozlik va Logistika",
+      "icon": "Truck",
+      "color": "emerald",
+      "majors": {
+        "bakalavr": [
+          {
+            "name": "Avtomobilsozlik va traktorsozlik",
+            "codes": ["60712400", "60712401"]
+          },
+          {
+            "name": "Transport vositalari muhandisligi",
+            "codes": ["60711400", "60712500"]
+          },
+          {
+            "name": "Avtomobil servisi",
+            "codes": ["61040400"]
+          },
+          {
+            "name": "Logistika va transport logistikasi",
+            "codes": ["61010400", "61040100"]
+          },
+          {
+            "name": "Yo‘l muhandisligi va yo‘l harakatini tashkil etish",
+            "codes": ["60730500", "60730800", "61040200", "61040300"]
+          }
+        ],
+        "magistratura": [
+          {
+            "name": "Avtomobillar va avtomobil xo‘jaligi",
+            "codes": ["70711402"]
+          },
+          {
+            "name": "Avtotransport vositalarini sinash",
+            "codes": ["70711405"]
+          },
+          {
+            "name": "Intellektual transport tizimlari",
+            "codes": ["70711407", "70712509"]
+          },
+          {
+            "name": "Transport vositalari muhandisligi",
+            "codes": ["70711401"]
+          },
+          {
+            "name": "Transport logistikasi",
+            "codes": ["71010402"]
+          },
+          {
+            "name": "Harakat xavfsizligi",
+            "codes": ["71040201"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "energy_renewables",
+      "number": 4,
+      "name": "Energetika va Muqobil energiya manbalari",
+      "shortName": "Energetika va Muqobil energiya",
+      "icon": "Zap",
+      "color": "amber",
+      "majors": {
+        "bakalavr": [
+          {
+            "name": "Energetika muhandisligi va elektr energetikasi",
+            "codes": ["60710400", "60710600"]
+          },
+          {
+            "name": "Gidroenergetika",
+            "codes": ["60710600"]
+          },
+          {
+            "name": "Elektr texnikasi va elektr mexanikasi",
+            "codes": ["60710700"]
+          },
+          {
+            "name": "Energiya tejamkorligi va energoaudit",
+            "codes": ["60710900"]
+          },
+          {
+            "name": "Muqobil energiya manbalari (quyosh, shamol, vodorod)",
+            "codes": ["60711000"]
+          },
+          {
+            "name": "Energiya mashinasozligi",
+            "codes": ["60711100"]
+          }
+        ],
+        "magistratura": [
+          {
+            "name": "Elektr ta’minoti",
+            "codes": ["70710407", "70710601"]
+          },
+          {
+            "name": "Elektr mexanikasi va elektrotexnik majmualar",
+            "codes": ["70710501", "70710503", "70710701"]
+          },
+          {
+            "name": "Energiya tejamkorligi va energoaudit",
+            "codes": ["70710401", "70710901"]
+          },
+          {
+            "name": "Muqobil energiya manbalari",
+            "codes": ["70710411", "70711001"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "machinery_metallurgy",
+      "number": 5,
+      "name": "Mashinasozlik, Metallurgiya va Materialshunoslik",
+      "shortName": "Mashinasozlik va Metallurgiya",
+      "icon": "Cog",
+      "color": "slate",
+      "majors": {
+        "bakalavr": [
+          {
+            "name": "Mexanika muhandisligi",
+            "codes": ["60712300"]
+          },
+          {
+            "name": "Mashinasozlik texnologiyasi",
+            "codes": ["60720800"]
+          },
+          {
+            "name": "Texnologik mashinalar va jihozlar",
+            "codes": ["60720400", "60720700"]
+          },
+          {
+            "name": "Metallurgiya muhandisligi va metallar texnologiyasi",
+            "codes": ["60711200", "60711300", "60712300"]
+          },
+          {
+            "name": "Materialshunoslik va yangi materiallar",
+            "codes": ["60720300", "60720600"]
+          }
+        ],
+        "magistratura": [
+          {
+            "name": "Mashinasozlik texnologiyasi",
+            "codes": ["70712301", "70720801"]
+          },
+          {
+            "name": "Metallurgiya mashinalari",
+            "codes": ["70711202"]
+          },
+          {
+            "name": "Payvandlash ishlab chiqarish texnologiyasi",
+            "codes": ["70720407", "70720707"]
+          },
+          {
+            "name": "Materialshunoslik",
+            "codes": ["70720301", "70720601"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chemistry_oil_textile",
+      "number": 6,
+      "name": "Kimyo, Neft-gaz va Yengil sanoat",
+      "shortName": "Kimyo, Neft-gaz va Yengil sanoat",
+      "icon": "FlaskConical",
+      "color": "purple",
+      "majors": {
+        "bakalavr": [
+          {
+            "name": "Kimyo muhandisligi",
+            "codes": ["60710100"]
+          },
+          {
+            "name": "Neft va gazni qayta ishlash texnologiyasi",
+            "codes": ["60720600", "60721100"]
+          },
+          {
+            "name": "Yengil sanoat muhandisligi va konstruksiyasi",
+            "codes": ["60720700", "60721200"]
+          },
+          {
+            "name": "Tabiiy tolalarni (paxta) dastlabki ishlash texnologiyasi",
+            "codes": ["60721300"]
+          }
+        ],
+        "magistratura": []
+      }
+    },
+    {
+      "id": "biomed_safety",
+      "number": 7,
+      "name": "Biotibbiyot muhandisligi va Mehnat muhofazasi",
+      "shortName": "Biotibbiyot va Mehnat muhofazasi",
+      "icon": "HeartPulse",
+      "color": "rose",
+      "majors": {
+        "bakalavr": [
+          {
+            "name": "Biotibbiyot muhandisligi",
+            "codes": ["60711100", "60711800"]
+          },
+          {
+            "name": "Mehnat muhofazasi va texnika xavfsizligi",
+            "codes": ["61020200"]
+          }
+        ],
+        "magistratura": [
+          {
+            "name": "Tibbiy-biologik apparatlar, tizimlar va majmualar",
+            "codes": ["70711101", "70711801"]
+          },
+          {
+            "name": "Mehnat muhofazasi va texnologik jarayonlar xavfsizligi",
+            "codes": ["71020201"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "economics_design",
+      "number": 8,
+      "name": "Iqtisodiyot, Menejment, Moliya va Dizayn",
+      "shortName": "Iqtisodiyot, Moliya va Dizayn",
+      "icon": "TrendingUp",
+      "color": "teal",
+      "majors": {
+        "bakalavr": [
+          {
+            "name": "Iqtisodiyot",
+            "codes": ["60410100", "60310100"]
+          },
+          {
+            "name": "Menejment va innovatsion loyihalar boshqaruvi",
+            "codes": ["60410800", "60411200"]
+          },
+          {
+            "name": "Buxgalteriya hisobi va audit",
+            "codes": ["60410200", "60410100"]
+          },
+          {
+            "name": "Moliya va moliyaviy texnologiyalar / Bank ishi",
+            "codes": ["60410400", "5230700"]
+          },
+          {
+            "name": "Marketing",
+            "codes": ["60411200"]
+          },
+          {
+            "name": "Dizayn",
+            "codes": ["60210400"]
+          }
+        ],
+        "magistratura": [
+          {
+            "name": "Iqtisodiyot",
+            "codes": ["70410102", "70310102"]
+          },
+          {
+            "name": "Menejment",
+            "codes": ["70410801"]
+          },
+          {
+            "name": "Buxgalteriya hisobi",
+            "codes": ["70410201"]
+          }
+        ]
+      }
+    }
+  ]
+}
