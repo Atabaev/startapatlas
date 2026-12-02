@@ -1,13 +1,23 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { AlertTriangle, Loader2, Sparkles } from "lucide-react";
+import {
+  AlertTriangle,
+  ArrowUpDown,
+  Layers,
+  LayoutGrid,
+  Loader2,
+  MessageSquare,
+  Sparkles,
+} from "lucide-react";
 import { FilterPanel } from "./components/FilterPanel";
 import { GuideModal } from "./components/GuideModal";
 import { Header } from "./components/Header";
 import { InstallAppButton } from "./components/InstallAppButton";
 import { Pagination } from "./components/Pagination";
 import { PrintHandout } from "./components/PrintHandout";
+import { SimpleStartupCard } from "./components/SimpleStartupCard";
 import { StartupCard } from "./components/StartupCard";
 import { StartupModal } from "./components/StartupModal";
+import { TelegramPostCard } from "./components/TelegramPostCard";
 import type { RegionId, Startup, StartupDatabase, StartupStageId } from "./types/startup";
 import {
   getRegionById,
@@ -18,6 +28,9 @@ import {
 } from "./utils/taxonomyHelpers";
 
 const PAGE_SIZE = 12;
+
+type ViewMode = "simple" | "telegram" | "classic";
+type SortMode = "random" | "newest" | "funded" | "name";
 
 interface IndexedStartup {
   startup: Startup;
@@ -43,9 +56,30 @@ export function App() {
   const [activeStartup, setActiveStartup] = useState<Startup | null>(null);
   const [printTarget, setPrintTarget] = useState<Startup | null>(null);
   const [guideOpen, setGuideOpen] = useState(false);
+  const [viewMode, setViewMode] = useState<ViewMode>(() => {
+    try {
+      const saved = localStorage.getItem("adti-view-mode");
+      if (saved === "simple" || saved === "telegram" || saved === "classic") {
+        return saved;
+      }
+    } catch {
+      // Ignore storage errors
+    }
+    return "simple";
+  });
+  const [sortMode, setSortMode] = useState<SortMode>("random");
   const [isDark, setIsDark] = useState<boolean>(() =>
     typeof document !== "undefined" && document.documentElement.classList.contains("dark")
   );
+
+  const handleViewModeChange = useCallback((mode: ViewMode) => {
+    setViewMode(mode);
+    try {
+      localStorage.setItem("adti-view-mode", mode);
+    } catch {
+      // Ignore storage errors
+    }
+  }, []);
 
   const handleToggleTheme = useCallback(() => {
     setIsDark((prev) => {
@@ -226,17 +260,33 @@ export function App() {
     selectedTag,
   ]);
 
-  // Reset to page 1 whenever active filters change
+  const sortedStartups = useMemo(() => {
+    if (sortMode === "random") return filteredStartups;
+    const copy = [...filteredStartups];
+    if (sortMode === "newest") {
+      copy.sort((a, b) => (b.founded_year || 0) - (a.founded_year || 0) || a.name.localeCompare(b.name));
+    } else if (sortMode === "funded") {
+      const score = (s: Startup) =>
+        (s.funding_amount ? 3 : s.funding_type ? 2 : s.raising_target ? 1 : 0) +
+        (s.stage === "unicorn" ? 2 : s.stage === "growth" ? 1 : 0);
+      copy.sort((a, b) => score(b) - score(a) || (b.founded_year || 0) - (a.founded_year || 0));
+    } else if (sortMode === "name") {
+      copy.sort((a, b) => a.name.localeCompare(b.name));
+    }
+    return copy;
+  }, [filteredStartups, sortMode]);
+
+  // Reset to page 1 whenever active filters or sort change
   useEffect(() => {
     setCurrentPage(1);
-  }, [debouncedQuery, selectedRegion, selectedStage, selectedCluster, selectedSpecialty, selectedTag]);
+  }, [debouncedQuery, selectedRegion, selectedStage, selectedCluster, selectedSpecialty, selectedTag, sortMode]);
 
-  const totalPages = Math.max(1, Math.ceil(filteredStartups.length / PAGE_SIZE));
+  const totalPages = Math.max(1, Math.ceil(sortedStartups.length / PAGE_SIZE));
   const safePage = Math.min(currentPage, totalPages);
   const paginatedStartups = useMemo(() => {
     const start = (safePage - 1) * PAGE_SIZE;
-    return filteredStartups.slice(start, start + PAGE_SIZE);
-  }, [filteredStartups, safePage]);
+    return sortedStartups.slice(start, start + PAGE_SIZE);
+  }, [sortedStartups, safePage]);
 
   const hasActiveFilters =
     searchQuery.trim() !== "" ||
@@ -244,7 +294,8 @@ export function App() {
     selectedStage !== "all" ||
     selectedCluster !== "all" ||
     selectedSpecialty !== "all" ||
-    selectedTag !== "all";
+    selectedTag !== "all" ||
+    sortMode !== "random";
 
   const handleResetFilters = useCallback(() => {
     setSearchQuery("");
@@ -254,6 +305,7 @@ export function App() {
     setSelectedCluster("all");
     setSelectedSpecialty("all");
     setSelectedTag("all");
+    setSortMode("random");
     setCurrentPage(1);
   }, []);
 
@@ -358,7 +410,7 @@ export function App() {
           </div>
         )}
 
-        {!loading && !error && filteredStartups.length === 0 && (
+        {!loading && !error && sortedStartups.length === 0 && (
           <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center dark:border-slate-800 dark:bg-slate-900">
             <p className="text-base font-semibold text-slate-800 dark:text-slate-100">
               Tanlangan filtrlar bo‘yicha startap topilmadi
@@ -376,24 +428,117 @@ export function App() {
           </div>
         )}
 
-        {!loading && !error && paginatedStartups.length > 0 && (
+        {!loading && !error && sortedStartups.length > 0 && (
           <>
-            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-5">
-              {paginatedStartups.map((startup) => (
-                <StartupCard
-                  key={startup.id}
-                  startup={startup}
-                  onOpen={handleOpenStartup}
-                  onQuickPrint={handlePrintStartup}
-                  onTagClick={handleTagClick}
-                />
-              ))}
+            {/* 3 xil ko'rinish + Saralash paneli */}
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 rounded-2xl border border-slate-200 bg-white px-3.5 py-2.5 dark:border-slate-800 dark:bg-slate-900">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+                  Ko‘rinish:
+                </span>
+                <div className="inline-flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
+                  <button
+                    type="button"
+                    onClick={() => handleViewModeChange("simple")}
+                    className={`inline-flex min-h-[34px] items-center gap-1.5 rounded-lg px-3 py-1 text-xs font-semibold transition-colors duration-100 ${
+                      viewMode === "simple"
+                        ? "bg-white text-indigo-700 shadow-sm dark:bg-slate-900 dark:text-indigo-400"
+                        : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
+                    }`}
+                  >
+                    <LayoutGrid className="h-3.5 w-3.5" />
+                    <span>Sodda</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleViewModeChange("telegram")}
+                    className={`inline-flex min-h-[34px] items-center gap-1.5 rounded-lg px-3 py-1 text-xs font-semibold transition-colors duration-100 ${
+                      viewMode === "telegram"
+                        ? "bg-white text-indigo-700 shadow-sm dark:bg-slate-900 dark:text-indigo-400"
+                        : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
+                    }`}
+                  >
+                    <MessageSquare className="h-3.5 w-3.5" />
+                    <span>Telegram lenta</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleViewModeChange("classic")}
+                    className={`inline-flex min-h-[34px] items-center gap-1.5 rounded-lg px-3 py-1 text-xs font-semibold transition-colors duration-100 ${
+                      viewMode === "classic"
+                        ? "bg-white text-indigo-700 shadow-sm dark:bg-slate-900 dark:text-indigo-400"
+                        : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
+                    }`}
+                  >
+                    <Layers className="h-3.5 w-3.5" />
+                    <span>Klassik</span>
+                  </button>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <label
+                  htmlFor="sort-select"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 dark:text-slate-400 shrink-0"
+                >
+                  <ArrowUpDown className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400" />
+                  <span>Saralash:</span>
+                </label>
+                <select
+                  id="sort-select"
+                  value={sortMode}
+                  onChange={(e) => setSortMode(e.target.value as SortMode)}
+                  className="min-h-[36px] rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-semibold text-slate-800 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+                >
+                  <option value="random">Tavsiya (Aralash)</option>
+                  <option value="newest">Eng yangilari (Yil ↓)</option>
+                  <option value="funded">Investitsiyasi borlar</option>
+                  <option value="name">Nomi bo‘yicha (A–Z)</option>
+                </select>
+              </div>
             </div>
+
+            {viewMode === "telegram" ? (
+              <div className="mx-auto max-w-3xl space-y-3.5">
+                {paginatedStartups.map((startup) => (
+                  <TelegramPostCard
+                    key={startup.id}
+                    startup={startup}
+                    onOpen={handleOpenStartup}
+                    onQuickPrint={handlePrintStartup}
+                    onTagClick={handleTagClick}
+                  />
+                ))}
+              </div>
+            ) : viewMode === "simple" ? (
+              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-5">
+                {paginatedStartups.map((startup) => (
+                  <SimpleStartupCard
+                    key={startup.id}
+                    startup={startup}
+                    onOpen={handleOpenStartup}
+                    onQuickPrint={handlePrintStartup}
+                  />
+                ))}
+              </div>
+            ) : (
+              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-5">
+                {paginatedStartups.map((startup) => (
+                  <StartupCard
+                    key={startup.id}
+                    startup={startup}
+                    onOpen={handleOpenStartup}
+                    onQuickPrint={handlePrintStartup}
+                    onTagClick={handleTagClick}
+                  />
+                ))}
+              </div>
+            )}
 
             <Pagination
               currentPage={safePage}
               totalPages={totalPages}
-              totalItems={filteredStartups.length}
+              totalItems={sortedStartups.length}
               pageSize={PAGE_SIZE}
               onPageChange={handlePageChange}
             />
