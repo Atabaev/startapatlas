@@ -171,6 +171,24 @@ def _load_raw_candidates(input_files: list[Path]) -> list[dict[str, Any]]:
     return candidates
 
 
+def _persist_progress(
+    db: dict[str, Any],
+    startups: list[dict[str, Any]],
+    processed_urls: set[str],
+) -> None:
+    """Save current startups database and processed URL index to disk."""
+    db["meta"] = {
+        "title": "ASTIEDU Startap Ensiklopediyasi",
+        "institution": "Andijon davlat texnika instituti (ASTIEDU) Startap klubi",
+        "version": db.get("meta", {}).get("version", "1.0.0"),
+        "updated_at": datetime.now(timezone.utc).date().isoformat(),
+        "total_count": len(startups),
+    }
+    db["startups"] = startups
+    save_json(OUTPUT_JSON, db)
+    save_json(PROCESSED_INDEX, sorted(processed_urls))
+
+
 def analyze_and_merge(
     input_files: list[Path],
     limit: int = 20,
@@ -257,20 +275,14 @@ def analyze_and_merge(
         except Exception as exc:
             print(f"  -> Gemini tahlil xatosi: {exc}")
 
+        if not dry_run and idx % 5 == 0:
+            _persist_progress(db, startups, processed_urls)
+
         if idx < len(pending):
             time.sleep(delay_seconds)
 
     if not dry_run:
-        db["meta"] = {
-            "title": "ASTIEDU Startap Ensiklopediyasi",
-            "institution": "Andijon davlat texnika instituti (ASTIEDU) Startap klubi",
-            "version": db.get("meta", {}).get("version", "1.0.0"),
-            "updated_at": datetime.now(timezone.utc).date().isoformat(),
-            "total_count": len(startups),
-        }
-        db["startups"] = startups
-        save_json(OUTPUT_JSON, db)
-        save_json(PROCESSED_INDEX, sorted(processed_urls))
+        _persist_progress(db, startups, processed_urls)
         print(f"[AI] Saqlandi: +{added_count} ta yangi startap (jami {len(startups)} ta) -> {OUTPUT_JSON}")
     else:
         print(f"[AI] Dry-run yakunlandi: {added_count} ta yangi startap topildi (faylga yozilmadi).")

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { AlertTriangle, Loader2, Sparkles } from "lucide-react";
 import { FilterPanel } from "./components/FilterPanel";
 import { Header } from "./components/Header";
+import { Pagination } from "./components/Pagination";
 import { PrintHandout } from "./components/PrintHandout";
 import { StartupCard } from "./components/StartupCard";
 import { StartupModal } from "./components/StartupModal";
@@ -13,6 +14,8 @@ import {
   taxonomy,
 } from "./utils/taxonomyHelpers";
 
+const PAGE_SIZE = 12;
+
 export function App() {
   const [database, setDatabase] = useState<StartupDatabase | null>(null);
   const [loading, setLoading] = useState(true);
@@ -23,6 +26,7 @@ export function App() {
   const [selectedCluster, setSelectedCluster] = useState<string | "all">("all");
   const [selectedSpecialty, setSelectedSpecialty] = useState<string | "all">("all");
   const [selectedTag, setSelectedTag] = useState<string | "all">("all");
+  const [currentPage, setCurrentPage] = useState(1);
 
   const [activeStartup, setActiveStartup] = useState<Startup | null>(null);
   const [printTarget, setPrintTarget] = useState<Startup | null>(null);
@@ -122,6 +126,18 @@ export function App() {
     selectedTag,
   ]);
 
+  // Reset to page 1 whenever filters change
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [searchQuery, selectedRegion, selectedCluster, selectedSpecialty, selectedTag]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredStartups.length / PAGE_SIZE));
+  const safePage = Math.min(currentPage, totalPages);
+  const paginatedStartups = useMemo(() => {
+    const start = (safePage - 1) * PAGE_SIZE;
+    return filteredStartups.slice(start, start + PAGE_SIZE);
+  }, [filteredStartups, safePage]);
+
   const hasActiveFilters =
     searchQuery.trim() !== "" ||
     selectedRegion !== "all" ||
@@ -135,6 +151,13 @@ export function App() {
     setSelectedCluster("all");
     setSelectedSpecialty("all");
     setSelectedTag("all");
+    setCurrentPage(1);
+  };
+
+  const handlePageChange = (page: number) => {
+    const next = Math.max(1, Math.min(page, totalPages));
+    setCurrentPage(next);
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   const handleOpenStartup = (startup: Startup) => {
@@ -172,7 +195,7 @@ export function App() {
         onResetFilters={handleResetFilters}
       />
 
-      <main className="no-print mx-auto w-full max-w-7xl flex-1 px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+      <main className="no-print mx-auto w-full max-w-7xl flex-1 px-4 sm:px-6 lg:px-8 py-4 space-y-4">
         <FilterPanel
           searchQuery={searchQuery}
           onSearchChange={setSearchQuery}
@@ -189,8 +212,8 @@ export function App() {
         />
 
         {activeRegionMeta && (
-          <div className="flex items-center gap-2.5 rounded-xl border border-indigo-200 bg-indigo-50/70 px-4 py-2.5 text-xs sm:text-sm text-indigo-950">
-            <Sparkles className="h-4 w-4 text-indigo-600 shrink-0" />
+          <div className="flex items-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50/70 px-3.5 py-2 text-xs text-indigo-950">
+            <Sparkles className="h-3.5 w-3.5 text-indigo-600 shrink-0" />
             <span>
               <strong>
                 {activeRegionMeta.flag} {activeRegionMeta.label}:
@@ -233,18 +256,28 @@ export function App() {
           </div>
         )}
 
-        {!loading && !error && filteredStartups.length > 0 && (
-          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
-            {filteredStartups.map((startup) => (
-              <StartupCard
-                key={startup.id}
-                startup={startup}
-                onOpen={handleOpenStartup}
-                onQuickPrint={handlePrintStartup}
-                onTagClick={(tag) => setSelectedTag(tag)}
-              />
-            ))}
-          </div>
+        {!loading && !error && paginatedStartups.length > 0 && (
+          <>
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-5">
+              {paginatedStartups.map((startup) => (
+                <StartupCard
+                  key={startup.id}
+                  startup={startup}
+                  onOpen={handleOpenStartup}
+                  onQuickPrint={handlePrintStartup}
+                  onTagClick={(tag) => setSelectedTag(tag)}
+                />
+              ))}
+            </div>
+
+            <Pagination
+              currentPage={safePage}
+              totalPages={totalPages}
+              totalItems={filteredStartups.length}
+              pageSize={PAGE_SIZE}
+              onPageChange={handlePageChange}
+            />
+          </>
         )}
       </main>
 
