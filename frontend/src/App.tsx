@@ -88,6 +88,16 @@ export function App() {
 
   const startups = database?.startups ?? [];
 
+  // Dynamic random order for default landing view (stable across pagination until reload)
+  const shuffledStartups = useMemo<Startup[]>(() => {
+    const copy = [...startups];
+    for (let i = copy.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }, [startups]);
+
   // Pre-build lowercase search strings & Sets once per dataset load
   const indexedStartups = useMemo<IndexedStartup[]>(() => {
     return startups.map((s) => {
@@ -139,6 +149,17 @@ export function App() {
   }, [startups]);
 
   const filteredStartups = useMemo(() => {
+    const isDefaultView =
+      !debouncedQuery &&
+      selectedRegion === "all" &&
+      selectedCluster === "all" &&
+      selectedSpecialty === "all" &&
+      selectedTag === "all";
+
+    if (isDefaultView) {
+      return shuffledStartups;
+    }
+
     const result: Startup[] = [];
     for (const item of indexedStartups) {
       const { startup: s, searchText, clusterSet, tagSet } = item;
@@ -153,6 +174,7 @@ export function App() {
     }
     return result;
   }, [
+    shuffledStartups,
     indexedStartups,
     debouncedQuery,
     selectedRegion,
