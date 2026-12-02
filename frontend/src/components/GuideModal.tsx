@@ -35,7 +35,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
       aria-labelledby="guide-modal-title"
     >
       <div
-        className="w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-5 shadow-lg space-y-4 dark:border-slate-800 dark:bg-slate-900"
+        className="w-full max-w-lg max-h-[90dvh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-5 shadow-lg space-y-4 dark:border-slate-800 dark:bg-slate-900"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-3">

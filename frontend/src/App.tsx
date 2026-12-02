@@ -66,7 +66,7 @@ export function App() {
       }
       const themeMeta = document.querySelector('meta[name="theme-color"]');
       if (themeMeta) {
-        themeMeta.setAttribute("content", next ? "#0f172a" : "#4f46e5");
+        themeMeta.setAttribute("content", next ? "#161B22" : "#1D4F91");
       }
       return next;
     });
@@ -326,7 +326,7 @@ export function App() {
     selectedRegion !== "all" ? getRegionById(selectedRegion) : undefined;
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 transition-colors duration-150">
+    <div className="min-h-[100dvh] overflow-x-hidden flex flex-col bg-slate-50 dark:bg-slate-950 transition-colors duration-150">
       <Header
         hasActiveFilters={hasActiveFilters}
         onResetFilters={handleResetFilters}

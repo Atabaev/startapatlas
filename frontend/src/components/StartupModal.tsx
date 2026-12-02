@@ -85,7 +85,7 @@ export function StartupModal({
       aria-labelledby="modal-startup-title"
     >
       <div
-        className="relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-2xl bg-white shadow-lg border border-slate-200 dark:bg-slate-900 dark:border-slate-800"
+        className="relative max-h-[90dvh] w-full max-w-4xl overflow-y-auto rounded-2xl bg-white shadow-lg border border-slate-200 dark:bg-slate-900 dark:border-slate-800"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Solid sticky modal header for fast scrolling */}
