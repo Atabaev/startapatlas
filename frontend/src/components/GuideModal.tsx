@@ -67,12 +67,12 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
           </button>
         </div>
 
-        <ol className="space-y-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+        <ol className="space-y-2.5 text-[13px] sm:text-sm text-slate-700 dark:text-slate-300">
           <li className="rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-2.5 dark:border-slate-800 dark:bg-slate-800/70">
             <Search className="h-4 w-4 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5" />
             <div>
               <div className="font-bold text-slate-900 dark:text-white">1. O‘z yo‘nalishingizdagi startapni toping</div>
-              <p className="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+              <p className="mt-0.5 text-[13px] leading-relaxed text-slate-600 dark:text-slate-300">
                 Qidiruvga sohaning nomini yozing (<em>paxta, avto, quyosh, tibbiyot</em>) yoki{" "}
                 <strong>“Bosqich, yo‘nalish va teglar”</strong> tugmasi orqali o‘z mutaxassisligingiz va startap bosqichiga qarab saralang.
               </p>
@@ -83,7 +83,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
             <FileText className="h-4 w-4 text-sky-600 dark:text-sky-400 shrink-0 mt-0.5" />
             <div>
               <div className="font-bold text-slate-900 dark:text-white">2. Tahlilni o‘qing va A4 PDF yuklab oling</div>
-              <p className="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+              <p className="mt-0.5 text-[13px] leading-relaxed text-slate-600 dark:text-slate-300">
                 Har bir loyihada <strong>“To‘liq tahlil”</strong> ni bosib <em>Muammo</em>, <em>Yechim</em>,{" "}
                 <em>G‘oya</em> va rasmiy saytini ko‘ring. <strong>“A4 PDF”</strong> tugmasi dars uchun 1 varoq chop etishga tayyor shakl beradi.
               </p>
@@ -94,7 +94,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
             <Download className="h-4 w-4 text-violet-600 dark:text-violet-400 shrink-0 mt-0.5" />
             <div>
               <div className="font-bold text-slate-900 dark:text-white">3. Telefonga ilova sifatida o‘rnating</div>
-              <p className="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+              <p className="mt-0.5 text-[13px] leading-relaxed text-slate-600 dark:text-slate-300">
                 Sahifa pastidagi <strong>“Telefonga o‘rnatish”</strong> tugmasini bosing — Android’da darhol ilova bo‘lib o‘rnatiladi, iPhone Safari’da{" "}
                 <em>Ulashish → Bosh ekranga qo‘shish</em> tanlanadi.
               </p>
@@ -105,7 +105,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
             <Send className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
             <div>
               <div className="font-bold text-slate-900 dark:text-white">4. O‘z loyihangizga ariza bering</div>
-              <p className="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+              <p className="mt-0.5 text-[13px] leading-relaxed text-slate-600 dark:text-slate-300">
                 Yashil <strong>“Ariza topshirish”</strong> tugmasi orqali o‘z startap g‘oyangizni ADTI Startaplar klubiga yuboring.
               </p>
             </div>
@@ -113,9 +113,9 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
         </ol>
 
         <div className="flex items-center justify-between gap-2 pt-1">
-          <span className="inline-flex items-center gap-1 text-[11px] text-slate-500 dark:text-slate-400">
+          <span className="inline-flex items-center gap-1 text-xs text-slate-500 dark:text-slate-400">
             <HelpCircle className="h-3.5 w-3.5 text-indigo-500 dark:text-indigo-400" />
-            <span>Istalgan vaqt yuqoridagi “?” orqali ochishingiz mumkin</span>
+            <span>Istalgan vaqt yuqoridagi “Yo‘riqnoma” orqali ochishingiz mumkin</span>
           </span>
           <button
             type="button"

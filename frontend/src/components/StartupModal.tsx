@@ -201,34 +201,34 @@ export function StartupModal({
             </div>
 
             {hasFinancialInfo && (
-              <div className="mt-3.5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 rounded-2xl border border-slate-200 bg-slate-50/80 p-3 text-xs dark:border-slate-800 dark:bg-slate-800/50">
+              <div className="mt-3.5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 rounded-2xl border border-slate-200 bg-slate-50/80 p-3 text-[13px] dark:border-slate-800 dark:bg-slate-800/50">
                 {startup.funding_type && (
                   <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80 dark:bg-slate-900 dark:border-slate-700/80">
-                    <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">Mablag‘ manbasi</div>
+                    <div className="text-xs font-medium text-slate-500 dark:text-slate-400">Mablag‘ manbasi</div>
                     <div className="mt-0.5 font-bold text-slate-900 dark:text-slate-100">{startup.funding_type}</div>
                   </div>
                 )}
                 {startup.funding_amount && (
                   <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80 dark:bg-slate-900 dark:border-slate-700/80">
-                    <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">Jalb qilingan mablag‘</div>
+                    <div className="text-xs font-medium text-slate-500 dark:text-slate-400">Jalb qilingan mablag‘</div>
                     <div className="mt-0.5 font-bold text-emerald-700 dark:text-emerald-400">{startup.funding_amount}</div>
                   </div>
                 )}
                 {startup.raising_target && (
                   <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80 dark:bg-slate-900 dark:border-slate-700/80">
-                    <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">Izlanayotgan maqsad</div>
+                    <div className="text-xs font-medium text-slate-500 dark:text-slate-400">Izlanayotgan maqsad</div>
                     <div className="mt-0.5 font-bold text-indigo-700 dark:text-indigo-400">{startup.raising_target}</div>
                   </div>
                 )}
                 {startup.personal_investment && (
                   <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80 dark:bg-slate-900 dark:border-slate-700/80">
-                    <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">Shaxsiy mablag‘ / Aktivlar</div>
+                    <div className="text-xs font-medium text-slate-500 dark:text-slate-400">Shaxsiy mablag‘ / Aktivlar</div>
                     <div className="mt-0.5 font-bold text-slate-900 dark:text-slate-100">{startup.personal_investment}</div>
                   </div>
                 )}
                 {startup.traction && (
                   <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80 dark:bg-slate-900 dark:border-slate-700/80">
-                    <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">Asosiy natija / Ko‘lam</div>
+                    <div className="text-xs font-medium text-slate-500 dark:text-slate-400">Asosiy natija / Ko‘lam</div>
                     <div className="mt-0.5 font-bold text-slate-900 dark:text-slate-100">{startup.traction}</div>
                   </div>
                 )}
