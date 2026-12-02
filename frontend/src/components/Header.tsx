@@ -1,4 +1,4 @@
-import { BookOpen, RotateCcw, Send } from "lucide-react";
+import { BookOpen, HelpCircle, RotateCcw, Send } from "lucide-react";
 
 interface HeaderProps {
   totalCount: number;
@@ -6,6 +6,7 @@ interface HeaderProps {
   updatedAt?: string;
   hasActiveFilters: boolean;
   onResetFilters: () => void;
+  onOpenGuide: () => void;
 }
 
 const APPLICATION_FORM_URL = "https://forms.gle/HtF9YuU2Gc1jtBzt7";
@@ -16,6 +17,7 @@ export function Header({
   updatedAt,
   hasActiveFilters,
   onResetFilters,
+  onOpenGuide,
 }: HeaderProps) {
   return (
     <header className="no-print border-b border-slate-200 bg-white">
@@ -60,6 +62,16 @@ export function Header({
                 <span>Tozalash</span>
               </button>
             )}
+
+            <button
+              type="button"
+              onClick={onOpenGuide}
+              title="Foydalanish yo‘riqnomasi"
+              className="inline-flex min-h-[38px] sm:min-h-[34px] items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-2.5 sm:px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 active:bg-slate-100 transition-colors duration-100"
+            >
+              <HelpCircle className="h-3.5 w-3.5 text-indigo-600 shrink-0" />
+              <span>Yo‘riqnoma</span>
+            </button>
 
             <a
               href={APPLICATION_FORM_URL}

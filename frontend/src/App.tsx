@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { AlertTriangle, Loader2, Sparkles } from "lucide-react";
 import { FilterPanel } from "./components/FilterPanel";
+import { GuideModal } from "./components/GuideModal";
 import { Header } from "./components/Header";
 import { InstallAppButton } from "./components/InstallAppButton";
 import { Pagination } from "./components/Pagination";
@@ -41,6 +42,7 @@ export function App() {
 
   const [activeStartup, setActiveStartup] = useState<Startup | null>(null);
   const [printTarget, setPrintTarget] = useState<Startup | null>(null);
+  const [guideOpen, setGuideOpen] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -285,6 +287,7 @@ export function App() {
         updatedAt={database?.meta?.updated_at}
         hasActiveFilters={hasActiveFilters}
         onResetFilters={handleResetFilters}
+        onOpenGuide={() => setGuideOpen(true)}
       />
 
       <main className="no-print mx-auto w-full max-w-7xl flex-1 px-3 sm:px-6 lg:px-8 py-4 space-y-4">
@@ -402,6 +405,8 @@ export function App() {
       />
 
       <PrintHandout startup={printTarget ?? activeStartup} />
+
+      <GuideModal open={guideOpen} onClose={() => setGuideOpen(false)} />
     </div>
   );
 }
