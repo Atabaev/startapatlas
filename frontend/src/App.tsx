@@ -44,8 +44,8 @@ export function App() {
     async function loadStartups() {
       try {
         setLoading(true);
-        const dataUrl = `${import.meta.env.BASE_URL}data/startups.json`;
-        const response = await fetch(dataUrl);
+        const dataUrl = `${import.meta.env.BASE_URL}data/startups.json?v=${__BUILD_TIME__}`;
+        const response = await fetch(dataUrl, { cache: "no-cache" });
         if (!response.ok) {
           throw new Error(`HTTP ${response.status}: startups.json yuklanmadi`);
         }
