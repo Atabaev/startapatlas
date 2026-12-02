@@ -84,7 +84,7 @@ export function InstallAppButton() {
       <button
         type="button"
         onClick={handleInstallClick}
-        className="inline-flex min-h-[40px] sm:min-h-[34px] items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-3.5 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-100 active:bg-indigo-200 active:scale-[0.99] transition-colors duration-100 dark:border-indigo-800/70 dark:bg-indigo-950/50 dark:text-indigo-300 dark:hover:bg-indigo-900/60"
+        className="inline-flex min-h-[40px] sm:min-h-[34px] items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-3.5 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-100 active:bg-indigo-200 active:scale-[0.99] transition-colors duration-100 dark:border-slate-700 dark:bg-slate-800 dark:text-indigo-300 dark:hover:bg-[#4a4a4a]"
       >
         <Download className="h-3.5 w-3.5 shrink-0" />
         <span>Telefonga o‘rnatish</span>

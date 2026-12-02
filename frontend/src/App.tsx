@@ -66,7 +66,7 @@ export function App() {
       }
       const themeMeta = document.querySelector('meta[name="theme-color"]');
       if (themeMeta) {
-        themeMeta.setAttribute("content", next ? "#161B22" : "#1D4F91");
+        themeMeta.setAttribute("content", next ? "#2d2d2d" : "#0068e0");
       }
       return next;
     });
@@ -465,8 +465,8 @@ export function App() {
         </div>
       </main>
 
-      <footer className="no-print border-t border-slate-200 bg-white py-4 mt-8 dark:border-slate-800 dark:bg-slate-900">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
+      <footer className="no-print border-t border-slate-300/80 bg-[#e5e5e5] py-4 mt-8 dark:border-slate-800 dark:bg-[#353535]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#454545] dark:text-[#d7d7d7]">
           <div className="flex items-center gap-2 text-center sm:text-left">
             <img
               src={`${import.meta.env.BASE_URL}logo-mark.png`}

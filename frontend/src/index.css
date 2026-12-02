@@ -30,7 +30,16 @@
   display: none;
 }
 
-/* Gentle 60 FPS GPU-only breathing halo for primary CTA (transform + opacity only) */
+/* my.gov.uz primary Kirish CTA gradient & GPU-only breathing halo */
+.mygov-cta {
+  background: linear-gradient(100deg, #1a7bf0, #0068e0);
+}
+
+.mygov-cta:hover {
+  background: linear-gradient(100deg, #0068e0, #0153b2);
+  box-shadow: 0 8px 22px rgba(0, 104, 224, 0.35);
+}
+
 @keyframes cta-breathe-ring {
   0% {
     transform: scale(1);
@@ -55,7 +64,7 @@
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  border: 2px solid #0e7c5d;
+  border: 2px solid #0068e0;
   pointer-events: none;
   animation: cta-breathe-ring 3.5s ease-out infinite;
 }

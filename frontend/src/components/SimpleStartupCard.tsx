@@ -41,7 +41,7 @@ export const SimpleStartupCard = memo(function SimpleStartupCard({
       }}
       tabIndex={0}
       role="button"
-      className="card-perf group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 cursor-pointer hover:border-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/30 transition-colors duration-150 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-indigo-500/70"
+      className="card-perf group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 cursor-pointer shadow-[0_3px_18px_rgba(0,0,0,0.04)] hover:border-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500/30 transition-colors duration-150 dark:border-slate-800 dark:bg-slate-900 dark:shadow-none dark:hover:border-indigo-400"
     >
       <div>
         <div className="mb-3 flex items-center justify-between gap-2">
@@ -71,7 +71,7 @@ export const SimpleStartupCard = memo(function SimpleStartupCard({
           )}
         </div>
 
-        <h2 className="text-lg font-bold text-slate-900 group-hover:text-indigo-700 transition-colors duration-100 dark:text-white dark:group-hover:text-indigo-400">
+        <h2 className="text-lg font-bold text-slate-900 group-hover:text-indigo-600 transition-colors duration-100 dark:text-white dark:group-hover:text-indigo-300">
           {startup.name}
         </h2>
         <p className="mt-1.5 text-sm leading-relaxed text-slate-600 line-clamp-2 dark:text-slate-300">
