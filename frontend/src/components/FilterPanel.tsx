@@ -203,7 +203,7 @@ export function FilterPanel({
             <div>
               <label htmlFor="cluster-select" className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
                 <Filter className="h-3.5 w-3.5 text-indigo-600" />
-                ASTIEDU Yo‘nalish klasteri (8 ta)
+                ASTI Yo‘nalish klasteri (8 ta)
               </label>
               <select
                 id="cluster-select"

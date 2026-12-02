@@ -25,7 +25,7 @@ export function Header({
             </div>
             <div className="min-w-0">
               <h1 className="truncate text-base sm:text-lg font-bold tracking-tight text-slate-900 leading-tight">
-                ASTIEDU Startap Ensiklopediyasi
+                ASTI Startap Ensiklopediyasi
               </h1>
               <p className="hidden sm:block text-xs text-slate-500">
                 Andijon davlat texnika instituti Startap klubi • Amaliy g‘oyalar bazasi

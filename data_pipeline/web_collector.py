@@ -1,9 +1,10 @@
-"""Collect startup descriptions from StartupBase.uz, Astana Hub, IT Park, Product Hunt, YC, and custom URLs."""
+"""Collect startup descriptions from KunStartapi.uz, StartupBase.uz, Astana Hub, IT Park, YC, Product Hunt, and Show HN."""
 
 from __future__ import annotations
 
 import argparse
 import asyncio
+import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
@@ -18,7 +19,7 @@ from config import RAW_DIR, merge_raw_items
 WEB_RAW_FILE = RAW_DIR / "web_raw.json"
 
 DEFAULT_HEADERS = {
-    "User-Agent": "ASTIEDU-StartupAtlas-Collector/1.0 (+https://github.com/astiedu-startup-club)"
+    "User-Agent": "ASTI-StartupAtlas-Collector/1.0 (+https://github.com/Atabaev/startapatlas)"
 }
 
 
@@ -101,7 +102,6 @@ def _parse_rss_or_atom(
         print(f"[Web] XML/RSS tahlil xatosi ({source_name}): {exc}")
         return items
 
-    # Atom (<entry>) va RSS (<item>) teglarini bir xil qayta ishlash
     entries = root.findall(".//{http://www.w3.org/2005/Atom}entry") or root.findall(".//item")
     for entry in entries[:max_items]:
         title_el = entry.find("{http://www.w3.org/2005/Atom}title")
@@ -143,22 +143,66 @@ def _parse_rss_or_atom(
     return items
 
 
+async def collect_kunstartapi(
+    client: httpx.AsyncClient,
+    max_items: int,
+    delay_seconds: float,
+) -> list[dict[str, Any]]:
+    """Collect Uzbek startup detail pages listed in kunstartapi.uz sitemap."""
+    sitemap_xml = await _fetch_text(client, "https://kunstartapi.uz/sitemap.xml")
+    if not sitemap_xml:
+        return []
+
+    urls = re.findall(r"<loc>(https://kunstartapi\.uz/startups/[^<]+)</loc>", sitemap_xml)
+    unique_urls = list(dict.fromkeys(urls))[:max_items]
+    items: list[dict[str, Any]] = []
+
+    for idx, url in enumerate(unique_urls, start=1):
+        html = await _fetch_text(client, url)
+        if html:
+            soup = BeautifulSoup(html, "html.parser")
+            for tag in soup(["script", "style", "nav", "footer"]):
+                tag.decompose()
+            text = _clean_text(soup.get_text(" ", strip=True))
+            if len(text) >= 80:
+                items.append(
+                    {
+                        "source_type": "web",
+                        "source_name": "KunStartapi.uz",
+                        "region_hint": "uzbekistan",
+                        "source_url": url,
+                        "raw_text": text[:3000],
+                        "collected_at": datetime.now(timezone.utc).isoformat(),
+                    }
+                )
+        if idx < len(unique_urls):
+            await asyncio.sleep(min(delay_seconds, 0.6))
+
+    return items
+
+
 async def collect_yc_companies(
     client: httpx.AsyncClient,
     max_items: int,
 ) -> list[dict[str, Any]]:
-    """Collect public Y Combinator directory entries via public OSS JSON mirror or HTML fallback."""
-    yc_oss_url = "https://yc-oss.github.io/api/companies/top.json"
+    """Collect global Y Combinator startups from public all.json (with top.json fallback)."""
     items: list[dict[str, Any]] = []
-    try:
-        resp = await client.get(yc_oss_url, timeout=20.0)
-        if resp.status_code == 200:
+    for endpoint in (
+        "https://yc-oss.github.io/api/companies/all.json",
+        "https://yc-oss.github.io/api/companies/top.json",
+    ):
+        try:
+            resp = await client.get(endpoint, timeout=30.0)
+            if resp.status_code != 200:
+                continue
             data = resp.json()
-            for company in data[:max_items]:
-                name = company.get("name", "")
-                one_liner = company.get("one_liner", "")
-                long_desc = company.get("long_description", "")
-                website = company.get("website") or company.get("url") or ""
+            for company in data:
+                if len(items) >= max_items:
+                    break
+                name = (company.get("name") or "").strip()
+                one_liner = (company.get("one_liner") or "").strip()
+                long_desc = (company.get("long_description") or "").strip()
+                website = (company.get("website") or company.get("url") or "").strip()
                 if not name or not (one_liner or long_desc):
                     continue
                 items.append(
@@ -169,6 +213,9 @@ async def collect_yc_companies(
                         "source_url": website or f"https://www.ycombinator.com/companies/{company.get('slug', '')}",
                         "raw_text": (
                             f"Name: {name}\n"
+                            f"Country/Regions: {', '.join(company.get('regions', []))}\n"
+                            f"Batch: {company.get('batch', '')}\n"
+                            f"Industry: {company.get('industry', '')} / {company.get('subindustry', '')}\n"
                             f"Website: {website}\n"
                             f"Tags: {', '.join(company.get('tags', []))}\n"
                             f"One-liner: {one_liner}\n"
@@ -177,23 +224,56 @@ async def collect_yc_companies(
                         "collected_at": datetime.now(timezone.utc).isoformat(),
                     }
                 )
-            return items
-    except Exception as exc:
-        print(f"[Web] YC JSON yuklashda xatolik: {exc}")
+            if items:
+                return items
+        except Exception as exc:
+            print(f"[Web] YC JSON yuklashda xatolik ({endpoint}): {exc}")
 
-    html = await _fetch_text(client, "https://www.ycombinator.com/companies")
-    if html:
-        return _parse_html_cards(html, "https://www.ycombinator.com", "Y Combinator", "global", max_items)
+    return items
+
+
+async def collect_hackernews_show_hn(
+    client: httpx.AsyncClient,
+    max_items: int,
+) -> list[dict[str, Any]]:
+    """Collect global maker startups from Hacker News Show HN public Algolia API."""
+    hits_limit = min(max(max_items, 1), 100)
+    url = f"https://hn.algolia.com/api/v1/search?tags=show_hn&hitsPerPage={hits_limit}"
+    items: list[dict[str, Any]] = []
+    try:
+        resp = await client.get(url, timeout=20.0)
+        resp.raise_for_status()
+        hits = resp.json().get("hits", [])
+        for hit in hits[:max_items]:
+            title = (hit.get("title") or "").strip()
+            story_text = _clean_text(
+                BeautifulSoup(hit.get("story_text") or "", "html.parser").get_text(" ", strip=True)
+            )
+            item_url = (hit.get("url") or f"https://news.ycombinator.com/item?id={hit.get('objectID', '')}").strip()
+            if not title or len(title) < 12:
+                continue
+            items.append(
+                {
+                    "source_type": "web",
+                    "source_name": "Hacker News Show HN",
+                    "region_hint": "global",
+                    "source_url": item_url,
+                    "raw_text": f"Title: {title}\nURL: {item_url}\nDetails: {story_text}"[:2500],
+                    "collected_at": datetime.now(timezone.utc).isoformat(),
+                }
+            )
+    except Exception as exc:
+        print(f"[Web] Show HN API xatoligi: {exc}")
     return items
 
 
 async def collect_web_sources(
-    max_per_source: int = 15,
+    max_per_source: int = 30,
     extra_urls: list[str] | None = None,
-    delay_seconds: float = 1.5,
+    delay_seconds: float = 1.0,
     output_path: Path = WEB_RAW_FILE,
 ) -> int:
-    """Gather startup postings from StartupBase.uz, Astana Hub, IT Park, Product Hunt, and YC."""
+    """Gather startup postings from KunStartapi.uz, StartupBase.uz, Astana Hub, IT Park, Product Hunt, YC, and Show HN."""
     sources = [
         ("StartupBase.uz", "https://startupbase.uz/oz/startups", "uzbekistan", "html"),
         ("IT Park Uzbekistan", "https://it-park.uz/uz/itpark/news", "uzbekistan", "html"),
@@ -206,6 +286,11 @@ async def collect_web_sources(
 
     collected: list[dict[str, Any]] = []
     async with httpx.AsyncClient(headers=DEFAULT_HEADERS) as client:
+        print("[Web] Manba tekshirilmoqda: KunStartapi.uz (sitemap + batafsil sahifalar)")
+        kun_items = await collect_kunstartapi(client, max_per_source, delay_seconds)
+        print(f"[Web] KunStartapi.uz: {len(kun_items)} ta startap sahifasi olindi")
+        collected.extend(kun_items)
+
         for name, url, region_hint, mode in sources:
             print(f"[Web] Manba tekshirilmoqda: {name} ({url})")
             body = await _fetch_text(client, url)
@@ -218,10 +303,15 @@ async def collect_web_sources(
                 collected.extend(parsed)
             await asyncio.sleep(delay_seconds)
 
-        print("[Web] Manba tekshirilmoqda: Y Combinator")
+        print("[Web] Manba tekshirilmoqda: Y Combinator (Global all.json)")
         yc_items = await collect_yc_companies(client, max_per_source)
         print(f"[Web] Y Combinator: {len(yc_items)} ta nomzod topildi")
         collected.extend(yc_items)
+
+        print("[Web] Manba tekshirilmoqda: Hacker News Show HN")
+        hn_items = await collect_hackernews_show_hn(client, max_per_source)
+        print(f"[Web] Hacker News Show HN: {len(hn_items)} ta nomzod topildi")
+        collected.extend(hn_items)
 
     _, added = merge_raw_items(output_path, collected)
     print(f"[Web] Yakunlandi: jami {len(collected)} nomzod, {added} ta yangi yozuv saqlandi -> {output_path}")
@@ -230,9 +320,9 @@ async def collect_web_sources(
 
 def main() -> None:
     """CLI entry point for Web collector."""
-    parser = argparse.ArgumentParser(description="ASTIEDU Web startup collector")
-    parser.add_argument("--limit", type=int, default=15, help="Har bir manbadan maksimal yozuvlar soni")
-    parser.add_argument("--delay", type=float, default=1.5, help="So‘rovlar orasidagi kutish (soniya)")
+    parser = argparse.ArgumentParser(description="ASTI Web startup collector")
+    parser.add_argument("--limit", type=int, default=30, help="Har bir manbadan maksimal yozuvlar soni")
+    parser.add_argument("--delay", type=float, default=1.0, help="So‘rovlar orasidagi kutish (soniya)")
     parser.add_argument("--urls", nargs="*", default=[], help="Qo‘shimcha katalog URL manzillari")
     args = parser.parse_args()
 

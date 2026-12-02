@@ -52,10 +52,10 @@ class StartupExtraction(BaseModel):
     website: str = Field(description="Rasmiy sayti yoki manba havolasi.")
     founded_year: int = Field(description="Tashkil topgan yili (masalan 2022). Noma'lum bo‘lsa 2024.")
     clusters: list[str] = Field(
-        description="ASTIEDU 8 ta klasteridan mos keladigan 1-3 ta cluster_id ro‘yxati."
+        description="ASTI 8 ta klasteridan mos keladigan 1-3 ta cluster_id ro‘yxati."
     )
     specialty_codes: list[str] = Field(
-        description="Tanlangan klasterlarga mos aniq ASTIEDU bakalavr/magistratura shifrlari (masalan ['60610100', '70610103'])."
+        description="Tanlangan klasterlarga mos aniq ASTI bakalavr/magistratura shifrlari (masalan ['60610100', '70610103'])."
     )
     degrees: list[str] = Field(
         description="['bakalavr'], ['magistratura'] yoki ['bakalavr', 'magistratura']."
@@ -73,15 +73,15 @@ class StartupExtraction(BaseModel):
         description="3. Yechim va Qanday ishlaydi: Oddiy va tushunarli tilda texnik/biznes mexanizmi. O‘zbek tilida 2-4 jumla."
     )
     andijan_adaptation: str = Field(
-        description="4. ASTIEDU talabasi uchun Andijoncha moslashtirish g‘oyasi: Shu modelni Andijon yoki O‘zbekiston sharoitida qanday qo‘llash mumkin? O‘zbek tilida aniq amaliy g‘oya."
+        description="4. ASTI talabasi uchun Andijoncha moslashtirish g‘oyasi: Shu modelni Andijon yoki O‘zbekiston sharoitida qanday qo‘llash mumkin? O‘zbek tilida aniq amaliy g‘oya."
     )
 
 
 def _build_system_instruction() -> str:
-    """Create system instruction embedding the 8 ASTIEDU clusters and specialty codes."""
+    """Create system instruction embedding the 8 ASTI clusters and specialty codes."""
     taxonomy_block = format_taxonomy_for_prompt()
     return (
-        "Sen Andijon davlat texnika instituti (ASTIEDU) Startap klubi uchun startaplarni "
+        "Sen Andijon davlat texnika instituti (ASTI) Startap klubi uchun startaplarni "
         "tahlil qiluvchi Senior Startap Arxitektori va AI tahlilchisan.\n\n"
         "Vazifang:\n"
         "1. Berilgan xom matn haqiqiy startap/innovatsion loyiha haqida ekanini tekshir. "
@@ -92,9 +92,9 @@ def _build_system_instruction() -> str:
         "   - `central_asia`: Qozog‘iston, Qirg‘iziston, Tojikiston, Turkmaniston startaplari\n"
         "   - `emerging_local`: Hindiston, Turkiya, Indoneziya, Misr, Braziliya, Keniya kabi rivojlanayotgan davlatlardagi mahalliy muammoni arzon yechgan startaplar\n"
         "   - `global`: AQSh, Yevropa, Janubiy Koreya, Yaponiya va global miqyosdagi startaplar\n"
-        "4. Quyidagi 8 ta ASTIEDU klasteri va aniq mutaxassislik shifrlari asosida `clusters` va `specialty_codes` ni aniq tanla:\n\n"
+        "4. Quyidagi 8 ta ASTI klasteri va aniq mutaxassislik shifrlari asosida `clusters` va `specialty_codes` ni aniq tanla:\n\n"
         f"{taxonomy_block}\n\n"
-        "5. Har bir startap uchun `andijan_adaptation` bo‘limida ASTIEDU muhandislik, energetika, avtomobilsozlik, "
+        "5. Har bir startap uchun `andijan_adaptation` bo‘limida ASTI muhandislik, energetika, avtomobilsozlik, "
         "tekstil, kimyo, biotibbiyot yoki iqtisodiyot talabalari Andijon/Farg‘ona vodiysi sharoitida amalga oshira oladigan "
         "real, arzon va amaliy g‘oyani yoz."
     )
@@ -179,8 +179,8 @@ def _persist_progress(
 ) -> None:
     """Save current startups database and processed URL index to disk."""
     db["meta"] = {
-        "title": "ASTIEDU Startap Ensiklopediyasi",
-        "institution": "Andijon davlat texnika instituti (ASTIEDU) Startap klubi",
+        "title": "ASTI Startap Ensiklopediyasi",
+        "institution": "Andijon davlat texnika instituti (ASTI) Startap klubi",
         "version": db.get("meta", {}).get("version", "1.0.0"),
         "updated_at": datetime.now(timezone.utc).date().isoformat(),
         "total_count": len(startups),
@@ -311,7 +311,7 @@ def reset_from_seed() -> None:
 
 def main() -> None:
     """CLI entry point for AI analyzer."""
-    parser = argparse.ArgumentParser(description="ASTIEDU Gemini Startup Analyzer")
+    parser = argparse.ArgumentParser(description="ASTI Gemini Startup Analyzer")
     parser.add_argument("--seed-reset", action="store_true", help="Boshlang‘ich seed_startups.json dan bazani tiklash")
     parser.add_argument("--input", nargs="*", help="Maxsus xom JSON fayllar yo‘li")
     parser.add_argument("--limit", type=int, default=20, help="Bir martada tahlil qilinadigan maksimal xom yozuvlar")

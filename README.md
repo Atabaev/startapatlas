@@ -1,6 +1,6 @@
-# ASTIEDU Startap Atlas Ensiklopediyasi
+# ASTI Startap Atlas Ensiklopediyasi
 
-**Andijon davlat texnika instituti (ASTIEDU)** Startap klubi talabalari va magistrantlari uchun interaktiv Startap Ensiklopediyasi va AI ma’lumot yig‘ish tizimi.
+**Andijon davlat texnika instituti (ASTI)** Startap klubi talabalari va magistrantlari uchun interaktiv Startap Ensiklopediyasi va AI ma’lumot yig‘ish tizimi.
 
 ---
 
@@ -11,13 +11,13 @@
   - 🇰🇿🇰🇬 **Markaziy Osiyo** — Qozog‘iston, Qirg‘iziston va Tojikiston startaplari
   - 🌍 **Lokal-G‘oyalar** — Hindiston, Turkiya, Indoneziya, Misr, Braziliya va boshqa rivojlanayotgan davlatlardagi Andijon sharoitiga mos andozalar
   - 🚀 **Global** — katta masshtabli ilg‘or texnologik startaplar
-- **ASTIEDU’ning 8 ta yo‘nalish klasteri va barcha bakalavr/magistratura shifrlari** bo‘yicha aniq filtrlar
+- **ASTI’ning 8 ta yo‘nalish klasteri va barcha bakalavr/magistratura shifrlari** bo‘yicha aniq filtrlar
 - **Jonli qidiruv va teglar** (`#IoT`, `#paxta`, `#avto`, `#quyosh_energiyasi`, `#B2B`, `#arzon_yechim`)
 - **Har bir startap kartasida 4 bosqichli tahlil:**
   1. Muammo (*Problem*)
   2. Muammoni qanday topishgan? (*Customer Discovery*)
   3. Yechim va qanday ishlaydi
-  4. ASTIEDU talabasi uchun **«Andijoncha moslashtirish»** g‘oyasi
+  4. ASTI talabasi uchun **«Andijoncha moslashtirish»** g‘oyasi
 - **1-bosishda A4 Handout (PDF / Print):** `window.print()` va `@media print` orqali dars uchun 1 varoqli tayyor tarqatma material
 
 ---
@@ -38,26 +38,26 @@ startapatlas/
 │   └── .env.example
 └── frontend/                         # Vite + React + TypeScript + TailwindCSS statik sayt
     ├── public/data/startups.json     # Sayt o‘qiydigan yagona JSON baza (30 ta tayyor startap)
-    └── src/data/taxonomy.json        # 8 ta ASTIEDU klasteri va shifrlari bazasi
+    └── src/data/taxonomy.json        # 8 ta ASTI klasteri va shifrlari bazasi
 ```
 
 ---
 
 ## GitHub Pages’ga 5 daqiqada joylash (100% tekin)
 
-1. **GitHub’da yangi repository oching** (masalan, `astiedu-startap-ensiklopediyasi`).
+1. **GitHub’da yangi repository oching** (masalan, `asti-startap-ensiklopediyasi`).
 2. Loyiha papkasida terminal ochib, kodni GitHub’ga yuklang:
    ```bash
    git init
    git add .
-   git commit -m "ASTIEDU Startap Ensiklopediyasi v1.0"
+   git commit -m "ASTI Startap Ensiklopediyasi v1.0"
    git branch -M main
    git remote add origin https://github.com/<SIZNING_USERNAME>/<REPO_NOMI>.git
    git push -u origin main
    ```
 3. GitHub repository sahifasida **Settings → Pages** bo‘limiga kiring.
 4. **Source** qismidan **GitHub Actions** ni tanlang.
-5. **Actions** yorlig‘ida *Deploy ASTIEDU Startap Ensiklopediyasi to GitHub Pages* jarayoni tugashini kuting (1–2 daqiqa). Tayyor! Saytingiz `https://<SIZNING_USERNAME>.github.io/<REPO_NOMI>/` manzilida ochiladi — shu havoladan QR-kod yasab talabalarga tarqatishingiz mumkin.
+5. **Actions** yorlig‘ida *Deploy ASTI Startap Ensiklopediyasi to GitHub Pages* jarayoni tugashini kuting (1–2 daqiqa). Tayyor! Saytingiz `https://<SIZNING_USERNAME>.github.io/<REPO_NOMI>/` manzilida ochiladi — shu havoladan QR-kod yasab talabalarga tarqatishingiz mumkin.
 
 ---
 

@@ -23,7 +23,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
       <div className="border-b-2 border-slate-900 pb-3 mb-4 flex items-start justify-between gap-4">
         <div>
           <p className="text-[10px] font-bold uppercase tracking-widest text-indigo-700">
-            Andijon davlat texnika instituti (ASTIEDU) • Startap klubi tarqatma materiali
+            Andijon davlat texnika instituti (ASTI) • Startap klubi tarqatma materiali
           </p>
           <h1 className="text-2xl font-extrabold mt-1">
             {startup.country_flag} {startup.name}
@@ -45,7 +45,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
       {/* Clusters & directions */}
       <div className="mb-4 rounded-lg border border-slate-300 bg-slate-50 p-2.5 text-[10px]">
         <div className="font-bold text-slate-800 mb-1">
-          ASTIEDU Yo‘nalish klasterlari:{" "}
+          ASTI Yo‘nalish klasterlari:{" "}
           <span className="font-normal">
             {startup.clusters
               .map((id) => {
@@ -88,7 +88,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
 
         <div className="rounded-lg border-2 border-amber-500 bg-amber-50/40 p-3">
           <h2 className="text-xs font-bold uppercase tracking-wide text-amber-900 mb-1">
-            4. ASTIEDU talabasi uchun «Andijoncha moslashtirish» g‘oyasi
+            4. ASTI talabasi uchun «Andijoncha moslashtirish» g‘oyasi
           </h2>
           <p className="text-xs leading-relaxed font-medium text-slate-900">
             {startup.andijan_adaptation}
@@ -109,14 +109,14 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
             Ushbu yechimning eng arzon birinchi prototipini (MVP) 2 hafta ichida qanday yasash mumkin?
           </li>
           <li>
-            Sizning yo‘nalishingiz ({specialties[0]?.name ?? "ASTIEDU"}) bu jamoada qaysi texnik qismni bajaradi?
+            Sizning yo‘nalishingiz ({specialties[0]?.name ?? "ASTI"}) bu jamoada qaysi texnik qismni bajaradi?
           </li>
         </ol>
       </div>
 
       <div className="mt-3 pt-2 border-t border-slate-200 flex items-center justify-between text-[9px] text-slate-500">
         <span>Teglar: {startup.tags.map((t) => `#${t}`).join(" ")}</span>
-        <span>ASTIEDU Startap Ensiklopediyasi • GitHub Pages Static Handout</span>
+        <span>ASTI Startap Ensiklopediyasi • GitHub Pages Static Handout</span>
       </div>
     </div>
   );

@@ -1,4 +1,4 @@
-"""Shared configuration and taxonomy helpers for the ASTIEDU data pipeline."""
+"""Shared configuration and taxonomy helpers for the ASTI data pipeline."""
 
 from __future__ import annotations
 
@@ -46,7 +46,7 @@ def slugify(text: str) -> str:
 
 
 def load_taxonomy() -> dict[str, Any]:
-    """Load the single-source-of-truth ASTIEDU taxonomy."""
+    """Load the single-source-of-truth ASTI taxonomy."""
     data = load_json(TAXONOMY_JSON)
     if not data:
         raise FileNotFoundError(f"Taxonomy file not found: {TAXONOMY_JSON}")
@@ -54,13 +54,13 @@ def load_taxonomy() -> dict[str, Any]:
 
 
 def valid_cluster_ids() -> set[str]:
-    """Return valid ASTIEDU cluster identifiers."""
+    """Return valid ASTI cluster identifiers."""
     taxonomy = load_taxonomy()
     return {c["id"] for c in taxonomy["clusters"]}
 
 
 def valid_specialty_codes() -> set[str]:
-    """Return all valid specialty codes mapped across ASTIEDU unified directions."""
+    """Return all valid specialty codes mapped across ASTI unified directions."""
     taxonomy = load_taxonomy()
     codes: set[str] = set()
     for cluster in taxonomy["clusters"]:
@@ -70,7 +70,7 @@ def valid_specialty_codes() -> set[str]:
 
 
 def format_taxonomy_for_prompt() -> str:
-    """Format the 8 ASTIEDU clusters and unified directions for Gemini system instructions."""
+    """Format the 8 ASTI clusters and unified directions for Gemini system instructions."""
     taxonomy = load_taxonomy()
     lines: list[str] = []
     for cluster in taxonomy["clusters"]:
