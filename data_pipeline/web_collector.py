@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import httpx
 from bs4 import BeautifulSoup
@@ -143,6 +143,71 @@ def _parse_rss_or_atom(
     return items
 
 
+def _extract_official_links(
+    soup: BeautifulSoup,
+    source_domain: str,
+) -> tuple[str, list[str]]:
+    """Extract the startup's real official URL and secondary links before stripping HTML."""
+    social_hosts = (
+        "instagram.com",
+        "facebook.com",
+        "fb.com",
+        "linkedin.com",
+        "x.com",
+        "twitter.com",
+        "youtube.com",
+        "youtu.be",
+        "tiktok.com",
+    )
+    directory_social_markers = ("uzcombinator", "kunstartapi", "startupbase")
+
+    candidates: list[tuple[str, str]] = []
+    seen_urls: set[str] = set()
+    for anchor in soup.find_all("a", href=True):
+        href = str(anchor.get("href", "")).strip()
+        if not href.startswith(("http://", "https://")):
+            continue
+        parsed = urlparse(href)
+        host = parsed.netloc.lower()
+        if not host or source_domain in host:
+            continue
+        if any(marker in href.lower() for marker in directory_social_markers):
+            continue
+        if href in seen_urls:
+            continue
+        seen_urls.add(href)
+        label = _clean_text(anchor.get_text(" ", strip=True)).lower()
+        candidates.append((label, href))
+
+    official = ""
+    for label, href in candidates:
+        host = urlparse(href).netloc.lower()
+        is_social = any(s in host for s in social_hosts) or "t.me" in host
+        if any(k in label for k in ("saytga", "sayt", "website", "official")) and not is_social:
+            official = href
+            break
+
+    if not official:
+        for _label, href in candidates:
+            host = urlparse(href).netloc.lower()
+            is_social_or_store = any(s in host for s in social_hosts) or any(
+                k in host for k in ("t.me", "play.google.com", "apps.apple.com")
+            )
+            if not is_social_or_store:
+                official = href
+                break
+
+    if not official:
+        for _label, href in candidates:
+            if "play.google.com" in href or "apps.apple.com" in href or (
+                "t.me/" in href and href.lower().endswith("bot")
+            ):
+                official = href
+                break
+
+    return official, [href for _label, href in candidates]
+
+
 async def collect_uzcombinator(
     client: httpx.AsyncClient,
     max_items: int,
@@ -161,17 +226,21 @@ async def collect_uzcombinator(
         html = await _fetch_text(client, url)
         if html:
             soup = BeautifulSoup(html, "html.parser")
+            official_url, all_links = _extract_official_links(soup, "uzcombinator.uz")
             for tag in soup(["script", "style", "nav", "footer"]):
                 tag.decompose()
             text = _clean_text(soup.get_text(" ", strip=True))
             if len(text) >= 80:
+                prefix = f"Official Website: {official_url}\n" if official_url else ""
+                links_line = f"\nExternal Links: {', '.join(all_links[:5])}" if all_links else ""
                 items.append(
                     {
                         "source_type": "web",
                         "source_name": "UzCombinator.uz",
                         "region_hint": "uzbekistan",
                         "source_url": url,
-                        "raw_text": text[:3500],
+                        "official_website": official_url,
+                        "raw_text": f"{prefix}{text[:3300]}{links_line}"[:3500],
                         "collected_at": datetime.now(timezone.utc).isoformat(),
                     }
                 )
@@ -199,17 +268,21 @@ async def collect_kunstartapi(
         html = await _fetch_text(client, url)
         if html:
             soup = BeautifulSoup(html, "html.parser")
+            official_url, all_links = _extract_official_links(soup, "kunstartapi.uz")
             for tag in soup(["script", "style", "nav", "footer"]):
                 tag.decompose()
             text = _clean_text(soup.get_text(" ", strip=True))
             if len(text) >= 80:
+                prefix = f"Official Website: {official_url}\n" if official_url else ""
+                links_line = f"\nExternal Links: {', '.join(all_links[:5])}" if all_links else ""
                 items.append(
                     {
                         "source_type": "web",
                         "source_name": "KunStartapi.uz",
                         "region_hint": "uzbekistan",
                         "source_url": url,
-                        "raw_text": text[:3000],
+                        "official_website": official_url,
+                        "raw_text": f"{prefix}{text[:2800]}{links_line}"[:3000],
                         "collected_at": datetime.now(timezone.utc).isoformat(),
                     }
                 )

@@ -142,17 +142,31 @@ export function StartupModal({
               <h2 id="modal-startup-title" className="text-2xl sm:text-3xl font-extrabold text-slate-900">
                 {startup.name}
               </h2>
-              {startup.website && (
-                <a
-                  href={startup.website}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 transition-colors duration-100"
-                >
-                  <span>Rasmiy sayt</span>
-                  <ExternalLink className="h-3.5 w-3.5" />
-                </a>
-              )}
+              <div className="flex flex-wrap items-center gap-2">
+                {startup.website && (
+                  <a
+                    href={startup.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 transition-colors duration-100"
+                  >
+                    <span>Rasmiy sayt</span>
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                )}
+                {startup.source?.url && startup.source.url !== startup.website && (
+                  <a
+                    href={startup.source.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={startup.source.name ? `Manba: ${startup.source.name}` : "Manba havolasi"}
+                    className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors duration-100"
+                  >
+                    <span>{startup.source.name ? `Manba: ${startup.source.name}` : "Manba"}</span>
+                    <ExternalLink className="h-3 w-3 opacity-75" />
+                  </a>
+                )}
+              </div>
             </div>
             <p className="mt-2 text-sm sm:text-base text-slate-600 leading-relaxed">{startup.tagline}</p>
 

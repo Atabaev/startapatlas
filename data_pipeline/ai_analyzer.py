@@ -10,6 +10,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 
 from dotenv import load_dotenv
 from google import genai
@@ -52,7 +53,9 @@ class StartupExtraction(BaseModel):
     region: str = Field(
         description="Faqat bittasi: 'uzbekistan', 'central_asia', 'emerging_local' yoki 'global'."
     )
-    website: str = Field(description="Rasmiy sayti yoki manba havolasi.")
+    website: str = Field(
+        description="Startapning o‘z rasmiy sayti (yoki rasmiy ilova/Telegram-bot havolasi). Agar ma’lum bo‘lmasa bo‘sh satr — yangilik yoki katalog havolasini yozma."
+    )
     founded_year: int = Field(description="Tashkil topgan yili (masalan 2022). Noma'lum bo‘lsa 2024.")
     clusters: list[str] = Field(
         description="ASTI 8 ta klasteridan mos keladigan 1-3 ta cluster_id ro‘yxati."
@@ -113,8 +116,55 @@ def _build_system_instruction() -> str:
         f"{taxonomy_block}\n\n"
         "5. Har bir startap uchun `andijan_adaptation` bo‘limida ASTI muhandislik, energetika, avtomobilsozlik, "
         "tekstil, kimyo, biotibbiyot yoki iqtisodiyot talabalari O‘zbekiston va mahalliy bozor sharoitida amalga oshira oladigan "
-        "real, arzon va amaliy g‘oyani yoz."
+        "real, arzon va amaliy g‘oyani yoz.\n"
+        "6. `website` maydoniga faqat startapning haqiqiy rasmiy sayti (yoki ilova/bot havolasi)ni yoz. "
+        "Katalog (kunstartapi.uz, uzcombinator.uz, ycombinator.com/companies), yangilik maqolasi (the-tech.kz, techcrunch.com, wsj.com) "
+        "yoki Telegram kanal postini `website` ga yozma; agar rasmiy sayt aniq bo‘lmasa bo‘sh satr (`\"\"`) qoldir."
     )
+
+
+_NON_OFFICIAL_HOSTS = (
+    "kunstartapi.uz",
+    "uzcombinator.uz",
+    "startupbase.uz",
+    "startupgarage.uz",
+    "the-tech.kz",
+    "the-tech.media",
+    "stanbase.tech",
+    "techcrunch.com",
+    "wsj.com",
+    "fortune.com",
+    "globenewswire.com",
+    "techfundingnews.com",
+    "news.crunchbase.com",
+    "a16z.com",
+    "youtube.com",
+    "youtu.be",
+    "spot.uz",
+    "kun.uz",
+    "kursiv.media",
+)
+
+
+def _is_official_product_url(url: str) -> bool:
+    """Return True only when url looks like a startup's own website, repo, or bot."""
+    cleaned = url.strip()
+    if not cleaned.startswith(("http://", "https://")):
+        return False
+    parsed = urlparse(cleaned)
+    host = parsed.netloc.lower()
+    if not host or any(bad in host for bad in _NON_OFFICIAL_HOSTS):
+        return False
+    if "ycombinator.com" in host and "/companies/" in parsed.path.lower():
+        return False
+    if "producthunt.com" in host and "/posts/" in parsed.path.lower():
+        return False
+    # Reject Telegram channel/post links such as t.me/channel/123, allow dedicated product bots/apps
+    if host == "t.me":
+        parts = [p for p in parsed.path.split("/") if p]
+        if len(parts) != 1 or not parts[0].lower().endswith("bot"):
+            return False
+    return True
 
 
 def _normalize_record(
@@ -150,7 +200,15 @@ def _normalize_record(
     startup_id = f"{region_prefix}-{slugify(extracted.name)}"
 
     tags = [tag.lstrip("#").strip().replace(" ", "_") for tag in extracted.tags if tag.strip()][:6]
-    website = extracted.website.strip() or raw_item.get("source_url", "")
+    raw_official = str(raw_item.get("official_website", "")).strip()
+    extracted_web = extracted.website.strip()
+    website = ""
+    if _is_official_product_url(extracted_web):
+        website = extracted_web
+    elif _is_official_product_url(raw_official):
+        website = raw_official
+    elif _is_official_product_url(str(raw_item.get("source_url", ""))):
+        website = str(raw_item.get("source_url", "")).strip()
     year = extracted.founded_year if 1995 <= extracted.founded_year <= 2030 else datetime.now().year
 
     return {
