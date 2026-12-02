@@ -30,54 +30,49 @@
   display: none;
 }
 
-/* my.gov.uz primary Kirish CTA gradient & GPU-only breathing halo */
+/* Exact my.gov.uz Kirish CTA button styling & breathing glow (rounded-xl preserved) */
+@keyframes mygov-kirish-glow {
+  0%,
+  100% {
+    box-shadow: 0 4px 14px rgba(0, 104, 224, 0.35), 0 0 0 0 rgba(0, 104, 224, 0.55);
+  }
+  50% {
+    box-shadow: 0 6px 20px rgba(0, 104, 224, 0.5), 0 0 0 8px rgba(0, 104, 224, 0);
+  }
+}
+
+@keyframes mygov-kirish-icon {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(3px);
+  }
+}
+
 .mygov-cta {
   background: linear-gradient(100deg, #1a7bf0, #0068e0);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+  animation: mygov-kirish-glow 2.6s ease-in-out infinite;
 }
 
 .mygov-cta:hover {
   background: linear-gradient(100deg, #0068e0, #0153b2);
-  box-shadow: 0 8px 22px rgba(0, 104, 224, 0.35);
-}
-
-@keyframes cta-breathe-ring {
-  0% {
-    transform: scale(1);
-    opacity: 0.42;
-  }
-  70% {
-    transform: scale(1.09, 1.24);
-    opacity: 0;
-  }
-  100% {
-    transform: scale(1.09, 1.24);
-    opacity: 0;
-  }
-}
-
-.cta-breathe {
-  position: relative;
-}
-
-.cta-breathe::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  border: 2px solid #0068e0;
-  pointer-events: none;
-  animation: cta-breathe-ring 3.5s ease-out infinite;
-}
-
-.cta-breathe:hover::after {
+  box-shadow: 0 8px 22px rgba(0, 104, 224, 0.5);
+  transform: translateY(-1px);
   animation: none;
-  opacity: 0;
+}
+
+.mygov-cta-icon {
+  display: inline-flex;
+  animation: mygov-kirish-icon 1.4s ease-in-out infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cta-breathe::after {
+  .mygov-cta,
+  .mygov-cta-icon {
     animation: none;
-    display: none;
   }
 }
 

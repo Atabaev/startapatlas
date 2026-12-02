@@ -75,9 +75,11 @@ export function Header({
               href={APPLICATION_FORM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="cta-breathe mygov-cta inline-flex min-h-[38px] sm:min-h-[34px] shrink-0 items-center gap-1.5 rounded-xl px-3 py-1.5 text-[13px] font-semibold text-white active:scale-[0.99] transition-all duration-150"
+              className="mygov-cta inline-flex min-h-[38px] sm:min-h-[34px] shrink-0 items-center gap-1.5 rounded-xl px-3 py-1.5 text-[13px] font-semibold text-white active:scale-[0.99]"
             >
-              <Send className="h-3.5 w-3.5 shrink-0" />
+              <span className="mygov-cta-icon shrink-0">
+                <Send className="h-3.5 w-3.5" />
+              </span>
               <span>Ariza topshirish</span>
             </a>
           </div>
