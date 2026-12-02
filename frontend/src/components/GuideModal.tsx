@@ -28,14 +28,14 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
 
   return (
     <div
-      className="no-print fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 p-3 sm:p-4"
+      className="no-print fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 dark:bg-black/75 p-3 sm:p-4"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-labelledby="guide-modal-title"
     >
       <div
-        className="w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-5 shadow-lg space-y-4"
+        className="w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-5 shadow-lg space-y-4 dark:border-slate-800 dark:bg-slate-900"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-3">
@@ -48,10 +48,10 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
               className="h-9 w-9 shrink-0 object-contain"
             />
             <div>
-              <h2 id="guide-modal-title" className="text-base sm:text-lg font-bold text-slate-900">
+              <h2 id="guide-modal-title" className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
                 Foydalanish yo‘riqnomasi
               </h2>
-              <p className="text-xs text-slate-500">
+              <p className="text-xs text-slate-500 dark:text-slate-400">
                 ADTI Startap Atlas — 4 ta oddiy qadamda
               </p>
             </div>
@@ -61,51 +61,51 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
             type="button"
             onClick={onClose}
             aria-label="Yopish"
-            className="inline-flex min-h-[36px] min-w-[36px] items-center justify-center rounded-xl text-slate-500 hover:bg-slate-100 hover:text-slate-700"
+            className="inline-flex min-h-[36px] min-w-[36px] items-center justify-center rounded-xl text-slate-500 hover:bg-slate-100 hover:text-slate-700 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200"
           >
             <X className="h-5 w-5" />
           </button>
         </div>
 
-        <ol className="space-y-2.5 text-xs sm:text-sm text-slate-700">
-          <li className="rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-2.5">
-            <Search className="h-4 w-4 text-indigo-600 shrink-0 mt-0.5" />
+        <ol className="space-y-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+          <li className="rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-2.5 dark:border-slate-800 dark:bg-slate-800/70">
+            <Search className="h-4 w-4 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5" />
             <div>
-              <div className="font-bold text-slate-900">1. O‘z yo‘nalishingizdagi startapni toping</div>
-              <p className="mt-0.5 text-xs leading-relaxed text-slate-600">
+              <div className="font-bold text-slate-900 dark:text-white">1. O‘z yo‘nalishingizdagi startapni toping</div>
+              <p className="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                 Qidiruvga sohaning nomini yozing (<em>paxta, avto, quyosh, tibbiyot</em>) yoki{" "}
                 <strong>“Bosqich, yo‘nalish va teglar”</strong> tugmasi orqali o‘z mutaxassisligingiz va startap bosqichiga qarab saralang.
               </p>
             </div>
           </li>
 
-          <li className="rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-2.5">
-            <FileText className="h-4 w-4 text-sky-600 shrink-0 mt-0.5" />
+          <li className="rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-2.5 dark:border-slate-800 dark:bg-slate-800/70">
+            <FileText className="h-4 w-4 text-sky-600 dark:text-sky-400 shrink-0 mt-0.5" />
             <div>
-              <div className="font-bold text-slate-900">2. Tahlilni o‘qing va A4 PDF yuklab oling</div>
-              <p className="mt-0.5 text-xs leading-relaxed text-slate-600">
+              <div className="font-bold text-slate-900 dark:text-white">2. Tahlilni o‘qing va A4 PDF yuklab oling</div>
+              <p className="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                 Har bir loyihada <strong>“To‘liq tahlil”</strong> ni bosib <em>Muammo</em>, <em>Yechim</em>,{" "}
                 <em>G‘oya</em> va rasmiy saytini ko‘ring. <strong>“A4 PDF”</strong> tugmasi dars uchun 1 varoq chop etishga tayyor shakl beradi.
               </p>
             </div>
           </li>
 
-          <li className="rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-2.5">
-            <Download className="h-4 w-4 text-violet-600 shrink-0 mt-0.5" />
+          <li className="rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-2.5 dark:border-slate-800 dark:bg-slate-800/70">
+            <Download className="h-4 w-4 text-violet-600 dark:text-violet-400 shrink-0 mt-0.5" />
             <div>
-              <div className="font-bold text-slate-900">3. Telefonga ilova sifatida o‘rnating</div>
-              <p className="mt-0.5 text-xs leading-relaxed text-slate-600">
+              <div className="font-bold text-slate-900 dark:text-white">3. Telefonga ilova sifatida o‘rnating</div>
+              <p className="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                 Sahifa pastidagi <strong>“Telefonga o‘rnatish”</strong> tugmasini bosing — Android’da darhol ilova bo‘lib o‘rnatiladi, iPhone Safari’da{" "}
                 <em>Ulashish → Bosh ekranga qo‘shish</em> tanlanadi.
               </p>
             </div>
           </li>
 
-          <li className="rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-2.5">
-            <Send className="h-4 w-4 text-emerald-600 shrink-0 mt-0.5" />
+          <li className="rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-2.5 dark:border-slate-800 dark:bg-slate-800/70">
+            <Send className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
             <div>
-              <div className="font-bold text-slate-900">4. O‘z loyihangizga ariza bering</div>
-              <p className="mt-0.5 text-xs leading-relaxed text-slate-600">
+              <div className="font-bold text-slate-900 dark:text-white">4. O‘z loyihangizga ariza bering</div>
+              <p className="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
                 Yashil <strong>“Ariza topshirish”</strong> tugmasi orqali o‘z startap g‘oyangizni ADTI Startaplar klubiga yuboring.
               </p>
             </div>
@@ -113,8 +113,8 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
         </ol>
 
         <div className="flex items-center justify-between gap-2 pt-1">
-          <span className="inline-flex items-center gap-1 text-[11px] text-slate-500">
-            <HelpCircle className="h-3.5 w-3.5 text-indigo-500" />
+          <span className="inline-flex items-center gap-1 text-[11px] text-slate-500 dark:text-slate-400">
+            <HelpCircle className="h-3.5 w-3.5 text-indigo-500 dark:text-indigo-400" />
             <span>Istalgan vaqt yuqoridagi “?” orqali ochishingiz mumkin</span>
           </span>
           <button

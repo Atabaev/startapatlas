@@ -24,8 +24,15 @@
       content="Talabalar va tadqiqotchilar uchun real startap tahlillari va loyiha g‘oyalari katalogi"
     />
     <meta property="og:image" content="./og-image.png" />
+    <script>
+      try {
+        var t = localStorage.getItem("adti-theme");
+        var isDark = t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        if (isDark) document.documentElement.classList.add("dark");
+      } catch (e) {}
+    </script>
   </head>
-  <body class="bg-slate-50 text-slate-900 antialiased">
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

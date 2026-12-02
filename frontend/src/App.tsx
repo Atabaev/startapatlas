@@ -43,6 +43,26 @@ export function App() {
   const [activeStartup, setActiveStartup] = useState<Startup | null>(null);
   const [printTarget, setPrintTarget] = useState<Startup | null>(null);
   const [guideOpen, setGuideOpen] = useState(false);
+  const [isDark, setIsDark] = useState<boolean>(() =>
+    typeof document !== "undefined" && document.documentElement.classList.contains("dark")
+  );
+
+  const handleToggleTheme = useCallback(() => {
+    setIsDark((prev) => {
+      const next = !prev;
+      document.documentElement.classList.toggle("dark", next);
+      try {
+        localStorage.setItem("adti-theme", next ? "dark" : "light");
+      } catch {
+        // Ignore storage restrictions
+      }
+      const themeMeta = document.querySelector('meta[name="theme-color"]');
+      if (themeMeta) {
+        themeMeta.setAttribute("content", next ? "#0f172a" : "#4f46e5");
+      }
+      return next;
+    });
+  }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -280,7 +300,7 @@ export function App() {
     selectedRegion !== "all" ? getRegionById(selectedRegion) : undefined;
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50">
+    <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 transition-colors duration-150">
       <Header
         totalCount={startups.length}
         filteredCount={filteredStartups.length}
@@ -288,6 +308,8 @@ export function App() {
         hasActiveFilters={hasActiveFilters}
         onResetFilters={handleResetFilters}
         onOpenGuide={() => setGuideOpen(true)}
+        isDark={isDark}
+        onToggleTheme={handleToggleTheme}
       />
 
       <main className="no-print mx-auto w-full max-w-7xl flex-1 px-3 sm:px-6 lg:px-8 py-4 space-y-4">
@@ -310,8 +332,8 @@ export function App() {
         />
 
         {activeRegionMeta && (
-          <div className="flex items-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50/70 px-3.5 py-2 text-xs text-indigo-950">
-            <Sparkles className="h-3.5 w-3.5 text-indigo-600 shrink-0" />
+          <div className="flex items-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50/70 px-3.5 py-2 text-xs text-indigo-950 dark:border-indigo-800/70 dark:bg-indigo-950/50 dark:text-indigo-200">
+            <Sparkles className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400 shrink-0" />
             <span>
               <strong>
                 {activeRegionMeta.flag} {activeRegionMeta.label}:
@@ -322,26 +344,26 @@ export function App() {
         )}
 
         {loading && (
-          <div className="flex flex-col items-center justify-center py-20 text-slate-500">
-            <Loader2 className="h-8 w-8 animate-spin text-indigo-600 mb-3" />
+          <div className="flex flex-col items-center justify-center py-20 text-slate-500 dark:text-slate-400">
+            <Loader2 className="h-8 w-8 animate-spin text-indigo-600 dark:text-indigo-400 mb-3" />
             <p className="text-sm font-medium">Startaplar bazasi yuklanmoqda...</p>
           </div>
         )}
 
         {error && (
-          <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-center text-rose-800">
-            <AlertTriangle className="mx-auto h-7 w-7 text-rose-600 mb-2" />
+          <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-center text-rose-800 dark:border-rose-800/70 dark:bg-rose-950/40 dark:text-rose-200">
+            <AlertTriangle className="mx-auto h-7 w-7 text-rose-600 dark:text-rose-400 mb-2" />
             <p className="font-semibold">Ma’lumotlarni yuklashda xatolik yuz berdi</p>
-            <p className="text-sm mt-1 text-rose-700">{error}</p>
+            <p className="text-sm mt-1 text-rose-700 dark:text-rose-300">{error}</p>
           </div>
         )}
 
         {!loading && !error && filteredStartups.length === 0 && (
-          <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center">
-            <p className="text-base font-semibold text-slate-800">
+          <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center dark:border-slate-800 dark:bg-slate-900">
+            <p className="text-base font-semibold text-slate-800 dark:text-slate-100">
               Tanlangan filtrlar bo‘yicha startap topilmadi
             </p>
-            <p className="mt-1 text-sm text-slate-500">
+            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
               Qidiruv so‘zini o‘zgartiring yoki filtrlarni tozalab qayta urinib ko‘ring.
             </p>
             <button
@@ -379,8 +401,8 @@ export function App() {
         )}
       </main>
 
-      <footer className="no-print border-t border-slate-200 bg-white py-4 mt-8">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <footer className="no-print border-t border-slate-200 bg-white py-4 mt-8 dark:border-slate-800 dark:bg-slate-900">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
           <div className="flex items-center gap-2 text-center sm:text-left">
             <img
               src={`${import.meta.env.BASE_URL}logo-mark.png`}

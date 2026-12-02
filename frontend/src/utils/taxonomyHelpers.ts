@@ -18,21 +18,21 @@ export interface SpecialtyOption extends SpecialtyEntry {
 }
 
 export const CLUSTER_BADGE_CLASSES: Record<string, string> = {
-  blue: "bg-blue-50 text-blue-700 border-blue-200",
-  indigo: "bg-indigo-50 text-indigo-700 border-indigo-200",
-  emerald: "bg-emerald-50 text-emerald-700 border-emerald-200",
-  amber: "bg-amber-50 text-amber-800 border-amber-200",
-  slate: "bg-slate-100 text-slate-700 border-slate-300",
-  purple: "bg-purple-50 text-purple-700 border-purple-200",
-  rose: "bg-rose-50 text-rose-700 border-rose-200",
-  teal: "bg-teal-50 text-teal-700 border-teal-200",
+  blue: "bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/60 dark:text-blue-300 dark:border-blue-800/70",
+  indigo: "bg-indigo-50 text-indigo-700 border-indigo-200 dark:bg-indigo-950/60 dark:text-indigo-300 dark:border-indigo-800/70",
+  emerald: "bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800/70",
+  amber: "bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800/70",
+  slate: "bg-slate-100 text-slate-700 border-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700",
+  purple: "bg-purple-50 text-purple-700 border-purple-200 dark:bg-purple-950/60 dark:text-purple-300 dark:border-purple-800/70",
+  rose: "bg-rose-50 text-rose-700 border-rose-200 dark:bg-rose-950/60 dark:text-rose-300 dark:border-rose-800/70",
+  teal: "bg-teal-50 text-teal-700 border-teal-200 dark:bg-teal-950/60 dark:text-teal-300 dark:border-teal-800/70",
 };
 
 export const REGION_BADGE_CLASSES: Record<RegionId, string> = {
-  uzbekistan: "bg-sky-50 text-sky-800 border-sky-200",
-  central_asia: "bg-emerald-50 text-emerald-800 border-emerald-200",
-  emerging_local: "bg-amber-50 text-amber-900 border-amber-200",
-  global: "bg-violet-50 text-violet-800 border-violet-200",
+  uzbekistan: "bg-sky-50 text-sky-800 border-sky-200 dark:bg-sky-950/60 dark:text-sky-300 dark:border-sky-800/70",
+  central_asia: "bg-emerald-50 text-emerald-800 border-emerald-200 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800/70",
+  emerging_local: "bg-amber-50 text-amber-900 border-amber-200 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800/70",
+  global: "bg-violet-50 text-violet-800 border-violet-200 dark:bg-violet-950/60 dark:text-violet-300 dark:border-violet-800/70",
 };
 
 export interface StageMeta {
@@ -47,25 +47,25 @@ export const STAGE_OPTIONS: StageMeta[] = [
     id: "idea_mvp",
     label: "G‘oya / MVP (Ilk versiya)",
     shortLabel: "MVP / Ilk bosqich",
-    badgeClass: "bg-amber-50 text-amber-800 border-amber-200",
+    badgeClass: "bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800/70",
   },
   {
     id: "launched",
     label: "Ishga tushgan (Faol)",
     shortLabel: "Faol",
-    badgeClass: "bg-emerald-50 text-emerald-800 border-emerald-200",
+    badgeClass: "bg-emerald-50 text-emerald-800 border-emerald-200 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800/70",
   },
   {
     id: "growth",
     label: "O‘sish / Investitsiya olgan",
     shortLabel: "O‘sish",
-    badgeClass: "bg-indigo-50 text-indigo-800 border-indigo-200",
+    badgeClass: "bg-indigo-50 text-indigo-800 border-indigo-200 dark:bg-indigo-950/60 dark:text-indigo-300 dark:border-indigo-800/70",
   },
   {
     id: "unicorn",
     label: "Unicorn / Gigant ($1B+)",
     shortLabel: "Unicorn $1B+",
-    badgeClass: "bg-purple-50 text-purple-800 border-purple-200",
+    badgeClass: "bg-purple-50 text-purple-800 border-purple-200 dark:bg-purple-950/60 dark:text-purple-300 dark:border-purple-800/70",
   },
 ];
 

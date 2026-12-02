@@ -78,18 +78,18 @@ export function StartupModal({
 
   return (
     <div
-      className="no-print fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 p-2 sm:p-4"
+      className="no-print fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 dark:bg-black/75 p-2 sm:p-4"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-startup-title"
     >
       <div
-        className="relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-2xl bg-white shadow-lg border border-slate-200"
+        className="relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-2xl bg-white shadow-lg border border-slate-200 dark:bg-slate-900 dark:border-slate-800"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Solid sticky modal header for fast scrolling */}
-        <div className="sticky top-0 z-10 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-4 sm:px-5 py-3">
+        <div className="sticky top-0 z-10 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-4 sm:px-5 py-3 dark:border-slate-800 dark:bg-slate-900">
           <div className="flex flex-wrap items-center gap-2">
             <span
               className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-semibold ${
@@ -99,7 +99,7 @@ export function StartupModal({
               <span>{startup.country_flag}</span>
               <span>{region?.label ?? startup.country}</span>
             </span>
-            <span className="text-xs font-medium text-slate-500">
+            <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
               {startup.country} • {startup.founded_year}-yil
             </span>
           </div>
@@ -108,11 +108,11 @@ export function StartupModal({
             <button
               type="button"
               onClick={handleCopyShareLink}
-              className="inline-flex min-h-[40px] sm:min-h-[34px] items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 active:bg-slate-100 transition-colors duration-100"
+              className="inline-flex min-h-[40px] sm:min-h-[34px] items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 active:bg-slate-100 transition-colors duration-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
             >
               {copied ? (
                 <>
-                  <Check className="h-3.5 w-3.5 text-emerald-600" />
+                  <Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
                   <span>Nusxalandi</span>
                 </>
               ) : (
@@ -136,7 +136,7 @@ export function StartupModal({
               type="button"
               onClick={onClose}
               aria-label="Yopish"
-              className="inline-flex min-h-[40px] min-w-[40px] sm:min-h-[34px] sm:min-w-[34px] items-center justify-center rounded-xl text-slate-500 hover:bg-slate-100 hover:text-slate-700 active:bg-slate-200 transition-colors duration-100"
+              className="inline-flex min-h-[40px] min-w-[40px] sm:min-h-[34px] sm:min-w-[34px] items-center justify-center rounded-xl text-slate-500 hover:bg-slate-100 hover:text-slate-700 active:bg-slate-200 transition-colors duration-100 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-200"
             >
               <X className="h-5 w-5" />
             </button>
@@ -148,7 +148,7 @@ export function StartupModal({
           {/* Title & official website */}
           <div>
             <div className="flex flex-wrap items-baseline justify-between gap-3">
-              <h2 id="modal-startup-title" className="text-2xl sm:text-3xl font-extrabold text-slate-900">
+              <h2 id="modal-startup-title" className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
                 {startup.name}
               </h2>
               <div className="flex flex-wrap items-center gap-2">
@@ -157,7 +157,7 @@ export function StartupModal({
                     href={startup.website}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 transition-colors duration-100"
+                    className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 transition-colors duration-100 dark:bg-slate-800 dark:text-indigo-300 dark:hover:bg-slate-700"
                   >
                     <span>Rasmiy sayt</span>
                     <ExternalLink className="h-3.5 w-3.5" />
@@ -169,7 +169,7 @@ export function StartupModal({
                     target="_blank"
                     rel="noopener noreferrer"
                     title={startup.source.name ? `Manba: ${startup.source.name}` : "Manba havolasi"}
-                    className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors duration-100"
+                    className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors duration-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 dark:hover:text-white"
                   >
                     <span>{startup.source.name ? `Manba: ${startup.source.name}` : "Manba"}</span>
                     <ExternalLink className="h-3 w-3 opacity-75" />
@@ -177,7 +177,7 @@ export function StartupModal({
                 )}
               </div>
             </div>
-            <p className="mt-2 text-sm sm:text-base text-slate-600 leading-relaxed">{startup.tagline}</p>
+            <p className="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">{startup.tagline}</p>
 
             <div className="mt-3.5 flex flex-wrap items-center gap-1.5">
               <span
@@ -201,35 +201,35 @@ export function StartupModal({
             </div>
 
             {hasFinancialInfo && (
-              <div className="mt-3.5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 rounded-2xl border border-slate-200 bg-slate-50/80 p-3 text-xs">
+              <div className="mt-3.5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 rounded-2xl border border-slate-200 bg-slate-50/80 p-3 text-xs dark:border-slate-800 dark:bg-slate-800/50">
                 {startup.funding_type && (
-                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80">
-                    <div className="text-[11px] font-medium text-slate-500">Mablag‘ manbasi</div>
-                    <div className="mt-0.5 font-bold text-slate-900">{startup.funding_type}</div>
+                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80 dark:bg-slate-900 dark:border-slate-700/80">
+                    <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">Mablag‘ manbasi</div>
+                    <div className="mt-0.5 font-bold text-slate-900 dark:text-slate-100">{startup.funding_type}</div>
                   </div>
                 )}
                 {startup.funding_amount && (
-                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80">
-                    <div className="text-[11px] font-medium text-slate-500">Jalb qilingan mablag‘</div>
-                    <div className="mt-0.5 font-bold text-emerald-700">{startup.funding_amount}</div>
+                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80 dark:bg-slate-900 dark:border-slate-700/80">
+                    <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">Jalb qilingan mablag‘</div>
+                    <div className="mt-0.5 font-bold text-emerald-700 dark:text-emerald-400">{startup.funding_amount}</div>
                   </div>
                 )}
                 {startup.raising_target && (
-                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80">
-                    <div className="text-[11px] font-medium text-slate-500">Izlanayotgan maqsad</div>
-                    <div className="mt-0.5 font-bold text-indigo-700">{startup.raising_target}</div>
+                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80 dark:bg-slate-900 dark:border-slate-700/80">
+                    <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">Izlanayotgan maqsad</div>
+                    <div className="mt-0.5 font-bold text-indigo-700 dark:text-indigo-400">{startup.raising_target}</div>
                   </div>
                 )}
                 {startup.personal_investment && (
-                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80">
-                    <div className="text-[11px] font-medium text-slate-500">Shaxsiy mablag‘ / Aktivlar</div>
-                    <div className="mt-0.5 font-bold text-slate-900">{startup.personal_investment}</div>
+                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80 dark:bg-slate-900 dark:border-slate-700/80">
+                    <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">Shaxsiy mablag‘ / Aktivlar</div>
+                    <div className="mt-0.5 font-bold text-slate-900 dark:text-slate-100">{startup.personal_investment}</div>
                   </div>
                 )}
                 {startup.traction && (
-                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80">
-                    <div className="text-[11px] font-medium text-slate-500">Asosiy natija / Ko‘lam</div>
-                    <div className="mt-0.5 font-bold text-slate-900">{startup.traction}</div>
+                  <div className="rounded-xl bg-white px-3 py-2 border border-slate-200/80 dark:bg-slate-900 dark:border-slate-700/80">
+                    <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400">Asosiy natija / Ko‘lam</div>
+                    <div className="mt-0.5 font-bold text-slate-900 dark:text-slate-100">{startup.traction}</div>
                   </div>
                 )}
               </div>
@@ -238,45 +238,45 @@ export function StartupModal({
 
           {/* 4 core sections */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
-            <div className="rounded-2xl border border-rose-200 bg-rose-50/50 p-4">
-              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-rose-900">
-                <AlertCircle className="h-4 w-4 text-rose-600 shrink-0" />
+            <div className="rounded-2xl border border-rose-200 bg-rose-50/50 p-4 dark:border-rose-900/70 dark:bg-rose-950/30">
+              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-rose-900 dark:text-rose-300">
+                <AlertCircle className="h-4 w-4 text-rose-600 dark:text-rose-400 shrink-0" />
                 <span>1. Muammo (Problem)</span>
               </div>
-              <p className="text-sm leading-relaxed text-slate-700">{startup.problem}</p>
+              <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">{startup.problem}</p>
             </div>
 
-            <div className="rounded-2xl border border-sky-200 bg-sky-50/50 p-4">
-              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-sky-900">
-                <Compass className="h-4 w-4 text-sky-600 shrink-0" />
+            <div className="rounded-2xl border border-sky-200 bg-sky-50/50 p-4 dark:border-sky-900/70 dark:bg-sky-950/30">
+              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-sky-900 dark:text-sky-300">
+                <Compass className="h-4 w-4 text-sky-600 dark:text-sky-400 shrink-0" />
                 <span>2. Muammoni qanday topishgan? (Customer Discovery)</span>
               </div>
-              <p className="text-sm leading-relaxed text-slate-700">{startup.customer_discovery}</p>
+              <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">{startup.customer_discovery}</p>
             </div>
 
-            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4">
-              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-emerald-900">
-                <Wrench className="h-4 w-4 text-emerald-600 shrink-0" />
+            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4 dark:border-emerald-900/70 dark:bg-emerald-950/30">
+              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-emerald-900 dark:text-emerald-300">
+                <Wrench className="h-4 w-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
                 <span>3. Yechim va Qanday ishlaydi</span>
               </div>
-              <p className="text-sm leading-relaxed text-slate-700">{startup.solution}</p>
+              <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-300">{startup.solution}</p>
             </div>
 
-            <div className="rounded-2xl border border-amber-300 bg-amber-50/70 p-4">
-              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-amber-950">
-                <Lightbulb className="h-4 w-4 text-amber-600 shrink-0" />
+            <div className="rounded-2xl border border-amber-300 bg-amber-50/70 p-4 dark:border-amber-800/70 dark:bg-amber-950/35">
+              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-amber-950 dark:text-amber-300">
+                <Lightbulb className="h-4 w-4 text-amber-600 dark:text-amber-400 shrink-0" />
                 <span>4. G‘oya</span>
               </div>
-              <p className="text-sm leading-relaxed text-slate-800 font-medium">
+              <p className="text-sm leading-relaxed text-slate-800 dark:text-slate-200 font-medium">
                 {startup.andijan_adaptation}
               </p>
             </div>
           </div>
 
           {/* ADTI unified directions */}
-          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-3">
-            <div className="flex items-center gap-2 text-sm font-bold text-slate-900">
-              <GraduationCap className="h-4 w-4 text-indigo-600" />
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-3 dark:border-slate-800 dark:bg-slate-800/50">
+            <div className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-white">
+              <GraduationCap className="h-4 w-4 text-indigo-600 dark:text-indigo-400" />
               <span>Mos keladigan ADTI yo‘nalishlari</span>
             </div>
 
@@ -285,7 +285,7 @@ export function StartupModal({
                 {specialties.map((item) => (
                   <span
                     key={item.id}
-                    className="inline-flex items-center rounded-xl border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-800"
+                    className="inline-flex items-center rounded-xl border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-800 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
                   >
                     {item.name}
                   </span>
@@ -294,8 +294,8 @@ export function StartupModal({
             )}
 
             {/* Tags */}
-            <div className="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-200/70">
-              <span className="text-xs font-semibold text-slate-500">Teglar:</span>
+            <div className="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-200/70 dark:border-slate-700/70">
+              <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">Teglar:</span>
               {startup.tags.map((tag) => (
                 <button
                   key={tag}
@@ -304,7 +304,7 @@ export function StartupModal({
                     onTagClick(tag);
                     onClose();
                   }}
-                  className="min-h-[32px] sm:min-h-[26px] rounded-full border border-indigo-200 bg-white px-2.5 py-0.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 active:bg-indigo-100 transition-colors duration-100"
+                  className="min-h-[32px] sm:min-h-[26px] rounded-full border border-indigo-200 bg-white px-2.5 py-0.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 active:bg-indigo-100 transition-colors duration-100 dark:border-indigo-800 dark:bg-slate-900 dark:text-indigo-300 dark:hover:bg-indigo-950/60"
                 >
                   #{tag}
                 </button>

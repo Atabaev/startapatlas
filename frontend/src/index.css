@@ -3,6 +3,10 @@
 @tailwind utilities;
 
 @layer base {
+  html.dark {
+    color-scheme: dark;
+  }
+
   button,
   a,
   select,
