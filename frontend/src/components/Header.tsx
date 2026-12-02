@@ -27,10 +27,10 @@ export function Header({
             </div>
             <div className="min-w-0">
               <h1 className="truncate text-base sm:text-lg font-bold tracking-tight text-slate-900 leading-tight">
-                ASTI Startap Ensiklopediyasi
+                ADTI Startap Atlas
               </h1>
               <p className="hidden sm:block text-xs text-slate-500">
-                Andijon davlat texnika instituti Startap klubi • Amaliy g‘oyalar bazasi
+                Andijon davlat texnika instituti Startaplar klubi • Startap Atlas
               </p>
             </div>
           </div>

@@ -58,10 +58,10 @@ class StartupExtraction(BaseModel):
     )
     founded_year: int = Field(description="Tashkil topgan yili (masalan 2022). Noma'lum bo‘lsa 2024.")
     clusters: list[str] = Field(
-        description="ASTI 8 ta klasteridan mos keladigan 1-3 ta cluster_id ro‘yxati."
+        description="ADTI 8 ta klasteridan mos keladigan 1-3 ta cluster_id ro‘yxati."
     )
     specialty_codes: list[str] = Field(
-        description="Tanlangan klasterlarga mos aniq ASTI bakalavr/magistratura shifrlari (masalan ['60610100', '70610103'])."
+        description="Tanlangan klasterlarga mos aniq ADTI bakalavr/magistratura shifrlari (masalan ['60610100', '70610103'])."
     )
     degrees: list[str] = Field(
         description="['bakalavr'], ['magistratura'] yoki ['bakalavr', 'magistratura']."
@@ -96,10 +96,10 @@ class BatchStartupExtraction(BaseModel):
 
 
 def _build_system_instruction() -> str:
-    """Create system instruction embedding the 8 ASTI clusters and specialty codes."""
+    """Create system instruction embedding the 8 ADTI clusters and specialty codes."""
     taxonomy_block = format_taxonomy_for_prompt()
     return (
-        "Sen Andijon davlat texnika instituti (ASTI) Startap klubi uchun startaplarni "
+        "Sen Andijon davlat texnika instituti (ADTI) Startaplar klubi uchun startaplarni "
         "tahlil qiluvchi Senior Startap Arxitektori va AI tahlilchisan.\n\n"
         "Vazifang:\n"
         "1. Berilgan xom matn haqiqiy startap/innovatsion loyiha haqida ekanini tekshir. "
@@ -112,9 +112,9 @@ def _build_system_instruction() -> str:
         "   - `central_asia`: Qozog‘iston, Qirg‘iziston, Tojikiston, Turkmaniston startaplari\n"
         "   - `emerging_local`: Hindiston, Turkiya, Indoneziya, Misr, Braziliya, Keniya kabi rivojlanayotgan davlatlardagi mahalliy muammoni arzon yechgan startaplar\n"
         "   - `global`: AQSh, Yevropa, Janubiy Koreya, Yaponiya va global miqyosdagi startaplar\n"
-        "4. Quyidagi 8 ta ASTI klasteri va aniq mutaxassislik shifrlari asosida `clusters` va `specialty_codes` ni aniq tanla:\n\n"
+        "4. Quyidagi 8 ta ADTI klasteri va aniq mutaxassislik shifrlari asosida `clusters` va `specialty_codes` ni aniq tanla:\n\n"
         f"{taxonomy_block}\n\n"
-        "5. Har bir startap uchun `andijan_adaptation` bo‘limida ASTI muhandislik, energetika, avtomobilsozlik, "
+        "5. Har bir startap uchun `andijan_adaptation` bo‘limida ADTI muhandislik, energetika, avtomobilsozlik, "
         "tekstil, kimyo, biotibbiyot yoki iqtisodiyot talabalari O‘zbekiston va mahalliy bozor sharoitida amalga oshira oladigan "
         "real, arzon va amaliy g‘oyani yoz.\n"
         "6. `website` maydoniga faqat startapning haqiqiy rasmiy sayti (yoki ilova/bot havolasi)ni yoz. "
@@ -254,8 +254,8 @@ def _persist_progress(
 ) -> None:
     """Save current startups database and processed URL index to disk."""
     db["meta"] = {
-        "title": "ASTI Startap Ensiklopediyasi",
-        "institution": "Andijon davlat texnika instituti (ASTI) Startap klubi",
+        "title": "ADTI Startap Atlas",
+        "institution": "Andijon davlat texnika instituti (ADTI) Startaplar klubi",
         "version": db.get("meta", {}).get("version", "1.0.0"),
         "updated_at": datetime.now(timezone.utc).date().isoformat(),
         "total_count": len(startups),
@@ -588,7 +588,7 @@ def reset_from_seed() -> None:
 
 def main() -> None:
     """CLI entry point for AI analyzer."""
-    parser = argparse.ArgumentParser(description="ASTI Gemini Startup Analyzer")
+    parser = argparse.ArgumentParser(description="ADTI Gemini Startup Analyzer")
     parser.add_argument("--seed-reset", action="store_true", help="Boshlang‘ich seed_startups.json dan bazani tiklash")
     parser.add_argument("--input", nargs="*", help="Maxsus xom JSON fayllar yo‘li")
     parser.add_argument("--limit", type=int, default=20, help="Bir martada tahlil qilinadigan maksimal xom yozuvlar")

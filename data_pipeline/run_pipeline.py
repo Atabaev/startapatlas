@@ -17,7 +17,7 @@ from web_collector import collect_web_sources
 def main() -> None:
     """Run selected collectors followed by Gemini AI analysis."""
     load_dotenv(ENV_FILE)
-    parser = argparse.ArgumentParser(description="ASTI Startap Ensiklopediyasi Data Pipeline")
+    parser = argparse.ArgumentParser(description="ADTI Startap Atlas Data Pipeline")
     parser.add_argument("--skip-telegram", action="store_true", help="Telegram yig‘ishni o‘tkazib yuborish")
     parser.add_argument("--skip-web", action="store_true", help="Veb kataloglardan yig‘ishni o‘tkazib yuborish")
     parser.add_argument("--analyze-only", action="store_true", help="Faqat mavjud xom fayllarni Gemini bilan tahlil qilish")

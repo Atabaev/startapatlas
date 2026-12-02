@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "ASTI Startap Ensiklopediyasi",
-    "institution": "Andijon davlat texnika instituti (ASTI) Startap klubi",
+    "title": "ADTI Startap Atlas",
+    "institution": "Andijon davlat texnika instituti (ADTI) Startaplar klubi",
     "version": "1.0.0",
     "updated_at": "2026-12-02",
     "total_count": 330
@@ -44,7 +44,7 @@
       "andijan_adaptation": "Mahalliy shahar va tumanlar (Asaka, Shahrixon, Xo‘jaobod) o‘rtasidagi qatnovlarda «Damas» va yo‘nalishsiz taksilar uchun Telegram-bot yoki yengil ilova orqali oldindan o‘rin band qilish va yuk (posilka) yetkazish tizimini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://mytaxi.uz"
       },
       "added_at": "2026-12-02"
@@ -86,7 +86,7 @@
       "andijan_adaptation": "Mahalliy bozorning «Jaxon bozori», «Eski shahar» va tuman savdo do‘konlari hamda avtomobil ehtiyot qismlari do‘konlari uchun o‘lcham/model (masalan, Damas/Cobalt ehtiyot qismlari katalogi) bo‘yicha moslashtirilgan, internet uzilganda ham oflayn ishlaydigan kassa-ombor moduli yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://billz.io"
       },
       "added_at": "2026-12-02"
@@ -127,7 +127,7 @@
       "andijan_adaptation": "Mahalliy tekstil sexlari va fermer xo‘jaliklari uchun buxgalteriyasi yo‘q kichik tadbirkorlarga Telegram-bot orqali ovozli yoki rasm (chek/yuk xati) asosida tayyor elektron faktura va soliq hisoboti tayyorlab beradigan yordamchi servis yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://didox.uz"
       },
       "added_at": "2026-12-02"
@@ -169,7 +169,7 @@
       "andijan_adaptation": "Mahalliy yoshlar va hunarmandlar uchun dastgoh, tikuv mashinasi yoki kompyuter xaridini kafolatli B2B-nasiya asosida moliyalashtirish hamda mahalliy kooperativlar uchun shaffof ulushdorlik platformasini ishlab chiqish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://iman.uz"
       },
       "added_at": "2026-12-02"
@@ -212,7 +212,7 @@
       "andijan_adaptation": "Mahalliy to‘qimachilik fabrikalari va avtobutlovchi korxonalarda nafaqat davomat, balki xodimning xavfsizlik kaskasi/maxsus kiyimini kiyganligini (PPE nazorati) oddiy IP-kamera va kompyuter ko‘rishi (CV) orqali tekshiruvchi modul qo‘shish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://workly.io"
       },
       "added_at": "2026-12-02"
@@ -252,7 +252,7 @@
       "andijan_adaptation": "Mahalliy bozorda avto-servis ustalari (elektrik, motorchi, kuzovchi) hamda quyosh paneli/kotel o‘rnatuvchilar uchun kafolatli reyting va diagnostika tarixini yurituvchi hududiy platforma + Telegram-bot yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://ustabor.uz"
       },
       "added_at": "2026-12-02"
@@ -289,10 +289,10 @@
       "problem": "Viloyatlardagi yoshlar uchun sifatli dasturlash va muhandislik IT kurslari asosan ingliz yoki rus tilida bo‘lib, Toshkentdagi oflayn markazlar esa qimmat va geografik jihatdan cheklangan edi.",
       "customer_discovery": "Asoschi Anvar Narzullayev o‘zining bepul YouTube darslari ostida minglab viloyatlik talabalar «kod yozishda xato chiqsa so‘raydigan mentor va tizimli o‘zbekcha amaliyot yo‘q» deb yozgan izohlarini tahlil qilib, pullik va mentorlik tizimiga talab borligini ko‘rdi.",
       "solution": "Video darslar, avtomatik kod tekshiruvchi amaliy topshiriqlar (LMS), mentorlar ko‘magi va AI-yordamchi birlashtirilgan onlayn platforma. Talaba istalgan tumandan turib amaliy loyihalar qilib portfolio yig‘adi.",
-      "andijan_adaptation": "ASTI talabalari uchun faqat dasturlash emas, balki PLC kontrollerlar, AutoCAD/SolidWorks, CNC dastgohlari va MATLAB bo‘yicha o‘zbek tilidagi interaktiv virtual laboratoriya va simulyator kurslari platformasini yo‘lga qo‘yish mumkin.",
+      "andijan_adaptation": "ADTI talabalari uchun faqat dasturlash emas, balki PLC kontrollerlar, AutoCAD/SolidWorks, CNC dastgohlari va MATLAB bo‘yicha o‘zbek tilidagi interaktiv virtual laboratoriya va simulyator kurslari platformasini yo‘lga qo‘yish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://mohirdev.uz"
       },
       "added_at": "2026-12-02"
@@ -333,7 +333,7 @@
       "andijan_adaptation": "Mahalliy hudud tibbiyot muassasalari bilan hamkorlikda tuman poliklinikalari uchun arzon rentgen/flyuorografiya tasvirlaridan o‘pka kasalliklarini yoki EKG signallaridan aritmiyani dastlabki saralash (triage) qiluvchi mahalliy AI-yordamchi yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://cerebra.ai"
       },
       "added_at": "2026-12-02"
@@ -376,7 +376,7 @@
       "andijan_adaptation": "Mahalliy shaharning tirband chorrahalarida (masalan, Bog‘ishamol, Eski shahar) piyodalar o‘tish joyi xavfsizligi va svetofor vaqtini mashinalar navbatiga qarab avtomatik o‘zgartiradigan aqlli kontroller prototipini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://sergek.kz"
       },
       "added_at": "2026-12-02"
@@ -416,7 +416,7 @@
       "andijan_adaptation": "Qishloq joylardagi ustalar, tikuvchilar va kichik dehqonlar uchun ularning Telegram/Click/Payme tushumlari asosida muqobil skoring hisoblab, kichik aylanma mablag‘ yoki uskunani bo‘lib to‘lashga olish imkonini beruvchi yechim yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://alif.tj"
       },
       "added_at": "2026-12-02"
@@ -457,7 +457,7 @@
       "andijan_adaptation": "Mahalliy hudud avtomobilsozlik markazi bo‘lgani uchun aynan UzAuto/Chevrolet modellari hamda elektromobillar uchun batareya qoldig‘ini (SOH) tekshiruvchi OBD-II skaner + ilova yordamida «tasdiqlangan texnik pasport» servisini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://kolesa.kz"
       },
       "added_at": "2026-12-02"
@@ -498,7 +498,7 @@
       "andijan_adaptation": "Mahalliy ishlab chiqarish zonalari va talabalar shaharchalarida tushlik vaqtida mahalliy oshxonalardan guruhli (bitta manzilga ko‘p buyurtma) yetkazib berish orqali kuryer narxini 3 barobar arzonlashtiradigan logistika botini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://nambafood.kg"
       },
       "added_at": "2026-12-02"
@@ -541,7 +541,7 @@
       "andijan_adaptation": "Mahalliy shahar va tuman markazlari uchun quyosh paneli bilan quvvatlanadigan, avtobus kelish vaqti, havo harorati va chang darajasini ko‘rsatuvchi arzon aqlli bekat (Smart Bekat) konstruksiyasini loyihalash mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://citix.me"
       },
       "added_at": "2026-12-02"
@@ -582,7 +582,7 @@
       "andijan_adaptation": "Mahalliy bozorda talabalar va yoshlar uchun bo‘sh turgan o‘quv markazlari, kovorking xonalari, sport maydonchalari va laboratoriyalarni soatbay band qilishning yagona «Student Pass» obuna tizimini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://1fit.app"
       },
       "added_at": "2026-12-02"
@@ -624,7 +624,7 @@
       "andijan_adaptation": "Mahalliy hudud tumanlaridagi tomorqa va paxta/g‘alla/bog‘dorchilik fermerlari uchun tuproq namligi va sho‘rlanishini arzon datchik bilan o‘lchab, o‘g‘it me’yorini Telegram-botda hisoblab beradigan va ulgurji xaridorlarni bog‘laydigan kooperativ platforma qurish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://agrevolution.in"
       },
       "added_at": "2026-12-02"
@@ -669,7 +669,7 @@
       "andijan_adaptation": "Asaka avtozavodi butlovchi korxonalari, Mahalliy hudud paxta tozalash va yog‘-moy zavodlaridagi elektr dvigatellar va nasoslar uchun ESP32 + akselerometr (MPU6050) asosida 30–50 dollarlik arzon vibratsiya monitoring qurilmasini yig‘ish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://tractian.com"
       },
       "added_at": "2026-12-02"
@@ -711,7 +711,7 @@
       "andijan_adaptation": "Mahalliy hudud va Xonoboddagi forel, karp baliqchilik xo‘jaliklari hamda parrandachilik fermalarida suv kislorodi/haroratini nazorat qiluvchi va yemni aniq doza bilan beruvchi arzon Arduino/ESP32 mexatronik qurilmasini joriy qilish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://efishery.com"
       },
       "added_at": "2026-12-02"
@@ -751,10 +751,10 @@
       "problem": "Istanbulda 2–4 kilometrlik masofani bosib o‘tish uchun taksi yoki avtobus tirbandlikda 40 daqiqa vaqt olar, metro bekatidan uyga yoki universitetga yetib olish esa noqulay edi.",
       "customer_discovery": "Asoschi Alper Oktem Istanbuldagi metro bekatlari oldida odamlarning oxirgi 2 kilometrni piyoda yoki qimmat taksida bosayotganini kuzatib, dastlabki skuterlarni o‘zi ko‘chaga qo‘yib odamlar qanchalik tez foydalanishini sinovdan o‘tkazdi.",
       "solution": "GPS-qulfli elektr skuterlar va mopedlar mobil ilova orqali QR-kod bilan ochiladi, daqiqabay to‘lanadi. Maxsus logistika jamoasi esa tunda batareyalarni almashtirib chiqadi.",
-      "andijan_adaptation": "ASTI kampusi, Bobur bog‘i va shahar markazi bo‘ylab talabalar uchun quyosh paneli o‘rnatilgan stansiyalarda quvvatlanadigan mahalliy elektr velosiped/skuter ijarasi va mahalliy batareya BMS nazoratchisi tizimini yaratish mumkin.",
+      "andijan_adaptation": "ADTI kampusi, Bobur bog‘i va shahar markazi bo‘ylab talabalar uchun quyosh paneli o‘rnatilgan stansiyalarda quvvatlanadigan mahalliy elektr velosiped/skuter ijarasi va mahalliy batareya BMS nazoratchisi tizimini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.marti.tech"
       },
       "added_at": "2026-12-02"
@@ -796,7 +796,7 @@
       "andijan_adaptation": "Mahalliy bozorning yozgi jaziramasi va qishki sovug‘iga moslashtirilgan, mahalliy kompozit/polimer materiallardan tayyorlanadigan tez yig‘iladigan tomorqa issiqxonasi va passiv quyosh issiqlik akkumulyatori loyihasini ishlab chiqish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.kheyti.com"
       },
       "added_at": "2026-12-02"
@@ -839,7 +839,7 @@
       "andijan_adaptation": "Farg‘ona vodiysidagi fermerlar va MTP (mashina-traktor parklari) uchun traktor va minitexnikalarni mavsumiy ijaraga berish («Agro-Uber») hamda ehtiyot qismlar yetkazib berish tizimini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.tractorjunction.com"
       },
       "added_at": "2026-12-02"
@@ -880,7 +880,7 @@
       "andijan_adaptation": "Mahalliy hudud tekstil va poyabzal ishlab chiqaruvchilari Telegram/Instagram orqali butun O‘zbekiston bo‘ylab sotayotgan tovarlarini bitta shtrix-kod va Telegram-bot orqali kuzatib, naqd/karta yig‘imini avtomatlashtiradigan viloyatlararo kuryer agregatorini qurish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://bosta.co"
       },
       "added_at": "2026-12-02"
@@ -923,7 +923,7 @@
       "andijan_adaptation": "Qishloq xonadonlari va issiqxonalar uchun quyosh suv isitgichi yoki 1–3 kVt lik gibrid quyosh stansiyasini IoT hisoblagich va Payme/Click orqali bo‘lib to‘lash (Pay-as-you-go) asosida taqdim etadigan muhandislik-fintech loyihasi.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://m-kopa.com"
       },
       "added_at": "2026-12-02"
@@ -964,7 +964,7 @@
       "andijan_adaptation": "Mahalliy IT-jamoalar uchun O‘zbekiston to‘lov tizimlari (Payme, Click, Uzum, Humo/Uzcard) hamda xalqaro kartalarni yagona API va tayyor Telegram Mini App to‘lov vidjetiga birlashtiruvchi yengil SDK yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://stripe.com"
       },
       "added_at": "2026-12-02"
@@ -1006,7 +1006,7 @@
       "andijan_adaptation": "Mahalliy ishlab chiqarish korxonalari va universitet bo‘limlarida qog‘oz arizalar, bojxona deklaratsiyalari va 1C/soliq portallari o‘rtasida ma’lumot ko‘chiradigan mahalliy AI-OCR + RPA avtomatlashtirish skriptlarini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.uipath.com"
       },
       "added_at": "2026-12-02"
@@ -1048,7 +1048,7 @@
       "andijan_adaptation": "Farg‘ona vodiysida chang va yozgi issiqlikda quyosh panellari FIKi pasayishini real vaqtda aniqlab, qaysi panelni yuvish yoki sovutish kerakligini ko‘rsatadigan arzon telemetriya va energoaudit tizimini ishlab chiqish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://enphase.com"
       },
       "added_at": "2026-12-02"
@@ -1093,7 +1093,7 @@
       "andijan_adaptation": "«Toshkent — Mahalliy hudud» Qamchiq dovoni orqali qatnovchi yuk mashinalari va avtobuslar uchun haydovchi ko‘zi yumilishini (charchoqni) aniqlovchi arzon Raspberry Pi/ESP32-CAM ogohlantirgichi va tormoz qizish datchigi yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.samsara.com"
       },
       "added_at": "2026-12-02"
@@ -1133,10 +1133,10 @@
       "problem": "Sanoat darajasidagi aniq SLA (lazerli fotopolimer) 3D printerlar 50–100 ming dollar turar, kichik konstruktorlik byurolari, protez laboratoriyalari va universitetlar esa sifatli prototip yasay olmas edi.",
       "customer_discovery": "MIT talabalari Maksim Lobovskiy va Devid Kreyner o‘z laboratoriyalarida qimmat sanoat printeridan navbat kutib charchab, arzon lazer komponentlar bilan uning 3000 dollarlik stolusti muqobilini yasashdi va Kickstarter’da talabni tekshirishdi.",
       "solution": "Lazerli stereolitografiya (SLA) va maxsus muhandislik smolalari (issiqlikka chidamli, egiluvchan, tibbiy biokompakt) uyg‘unligi orqali mikron aniqligida tayyor detallar va stomatologik/tibbiy qoliplar chop etiladi.",
-      "andijan_adaptation": "ASTI talabalari uchun mahalliy xomashyodan (qayta ishlangan PET/ABS plastik idishlardan) 3D-printer filamenti (ip) ishlab chiqaradigan kichik ekstruziya liniyasi va avtomobil ehtiyot qismlari prototip markazini tashkil etish mumkin.",
+      "andijan_adaptation": "ADTI talabalari uchun mahalliy xomashyodan (qayta ishlangan PET/ABS plastik idishlardan) 3D-printer filamenti (ip) ishlab chiqaradigan kichik ekstruziya liniyasi va avtomobil ehtiyot qismlari prototip markazini tashkil etish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://formlabs.com"
       },
       "added_at": "2026-12-02"
@@ -1177,7 +1177,7 @@
       "andijan_adaptation": "O‘zbekistonlik eksportchilar (meva-sabzavot va tekstil fabrikalari) uchun Qozog‘iston/Qirg‘iziston/Xitoy chegarasidagi yuk tashish tariflari, bojxona kodlari (TN VED) va konteyner band qilishni shaffof taqqoslovchi platforma yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.flexport.com"
       },
       "added_at": "2026-12-02"
@@ -1220,7 +1220,7 @@
       "andijan_adaptation": "Mahalliy hudud va Namangan tekstil klasterlari hamda paxta tolasi qayta ishlash korxonalari uchun mato sifati nuqsonlarini (teshik, dog‘, noto‘qima) stanok ustidagi kamera orqali real vaqtda aniqlaydigan AI-inspeksiya va avtomatik lekalo joylash (nesting) dasturini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.clo3d.com"
       },
       "added_at": "2026-12-02"
@@ -1263,7 +1263,7 @@
       "andijan_adaptation": "Mahalliy hudud yog‘-moy, g‘isht, ohak va to‘qimachilik qozonxonalaridan chiqayotgan tutun va issiqlikni kichik modulli skrubber + issiqlik almashtirgich orqali tozalab, issiq suv va texnik isitishga qaytaradigan tejamkor qurilma loyihasini ishlab chiqish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.carbonclean.com"
       },
       "added_at": "2026-12-02"
@@ -1501,7 +1501,7 @@
       "problem": "Tashqi xizmat ko‘rsatuvchi kompaniyalarda mijozlar murojaatlari Telegram guruhlari, qog‘oz daftarlar va tarqoq jadvallarda saqlanadi. Natijada brigadalarning qayerdaligi, naqd pul harakati va xodimlarning oylik maoshini hisoblash jarayoni juda murakkablashib ketadi.",
       "customer_discovery": "Asoschilar dezinfeksiya, klining va kurerlik kabi tashqi xizmat ko‘rsatuvchi kichik biznes egalari duch keladigan tartibsizlik va nazoratsizlikni o‘rganish jarayonida ushbu muammoni aniqlashgan.",
       "solution": "Instagram, Telegram va qo‘ng‘iroqlardan kelgan so‘rovlarni yagona oynada lidga aylantiruvchi, brigadalarni jonli xaritada kuzatuvchi va ishbay oyliklarni avtomatik hisoblovchi bulutli platforma.",
-      "andijan_adaptation": "Mahalliy bozorda faoliyat yurituvchi gilam yuvish shoxobchalari, mebel yig‘ish xizmatlari va suv yetkazib berish MChJlari uchun ushbu platformaga o‘xshash, internet past bo‘lganda ham ishlaydigan lokal mobil ilova yaratish mumkin. ASTI talabasi sifatida Axborot tizimlari va Iqtisodiyot yo‘nalishi talabalari birgalikda mahalliy xizmat ko‘rsatish shoxobchalarini raqamlashtirish uchun arzon CRM tizimini ishlab chiqishi maqsadga muvofiq.",
+      "andijan_adaptation": "Mahalliy bozorda faoliyat yurituvchi gilam yuvish shoxobchalari, mebel yig‘ish xizmatlari va suv yetkazib berish MChJlari uchun ushbu platformaga o‘xshash, internet past bo‘lganda ham ishlaydigan lokal mobil ilova yaratish mumkin. ADTI talabasi sifatida Axborot tizimlari va Iqtisodiyot yo‘nalishi talabalari birgalikda mahalliy xizmat ko‘rsatish shoxobchalarini raqamlashtirish uchun arzon CRM tizimini ishlab chiqishi maqsadga muvofiq.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -1541,7 +1541,7 @@
       "problem": "O‘quv markazlari va xizmat ko‘rsatish kompaniyalarida mijozlar ariza jarayoni, xodimlar boshqaruvi va moliyaviy hisob-kitoblar ko‘pincha tartibsiz holda Excel jadvallari hamda o‘nlab Telegram chatlarida olib boriladi. Bu esa filiallardagi real vaziyatni kuzatish va biznesni samarali boshqarishda jiddiy qiyinchiliklarni keltirib chiqaradi.",
       "customer_discovery": "Asoschilar ta'lim markazlari va xizmat ko'rsatish sohasidagi kichik bizneslar o'z kundalik faoliyatida mijozlar oqimi va xodimlar davomatini nazorat qilishda doimiy ravishda tartibsizlikka duch kelishini kuzatishgan. Ko'plab tarqoq dasturlar o'rniga barcha biznes jarayonlarini yagona ekranga jamlaydigan yechim yo'qligini tahlil qilib, ushbu platformani yaratishga qaror qilishgan.",
       "solution": "EmplBee — bu CRM, HR, moliya va LMS (ta'limni boshqarish tizimi) modullarini bitta ekranda birlashtirgan biznes operatsion tizimidir. Tizim Instagram, Telegram va saytdan kelgan arizalarni avtomatik bitta voronkaga tushiradi, FaceID orqali davomatni nazorat qiladi va barcha moliyaviy hisobotlarni yuritish imkonini beradi.",
-      "andijan_adaptation": "Mahalliy bozorda va Farg'ona vodiysida faoliyat yuritayotgan yuzlab xususiy o'quv markazlari, o'quv kurslari va xizmat ko'rsatish shoxobchalari uchun shu kabi mahalliy va arzon CRM tizimini yaratish mumkin. ASTI IT va iqtisodiyot yo'nalishi talabalari hududiy o'quv markazlarining ehtiyojlaridan kelib chiqib, FaceID davomat va to'lovlarni boshqarishga mo'ljallangan qulay mobil ilova prototipini ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy bozorda va Farg'ona vodiysida faoliyat yuritayotgan yuzlab xususiy o'quv markazlari, o'quv kurslari va xizmat ko'rsatish shoxobchalari uchun shu kabi mahalliy va arzon CRM tizimini yaratish mumkin. ADTI IT va iqtisodiyot yo'nalishi talabalari hududiy o'quv markazlarining ehtiyojlaridan kelib chiqib, FaceID davomat va to'lovlarni boshqarishga mo'ljallangan qulay mobil ilova prototipini ishlab chiqishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -1938,7 +1938,7 @@
       "problem": "Ommaviy kasblar (sotuvchi, kassir, oshpaz va hokazo) bo‘yicha ish qidirayotgan fuqarolar vakansiyalarni Telegram kanallari va turli tartibsiz e’lon saytlarida qidirishga majbur bo‘lishadi. Ish beruvchilar esa ko‘p sonli nomzodlar orasidan o‘zlariga mos mutaxassislarni tez va samarali saralab ola olmaydi, bu esa yollash jarayonini cho‘zib yuboradi.",
       "customer_discovery": "Loyihani yaratgan Jobster.hr jamoasi O‘zbekistonda kadrlar bozori va ommaviy yollash jarayonlaridagi qiyinchiliklarni o‘rganish davomida ish beruvchilar va ish izlovchilar o‘rtasidagi tezkor aloqa yetishmasligini payqagan. Shuningdek, ular o‘zlarining avvalgi rekruting tajribalariga tayanib, oddiy xodimlar uchun maxsus mobil platforma zarurligini aniqlashgan.",
       "solution": "ishGO platformasi ommaviy kasblar uchun bo‘sh ish o‘rinlarini bitta mobil ilova va veb-saytga jamlaydi. Foydalanuvchilar hududi, maoshi va ish turi bo‘yicha qulay filtrlardan foydalangan holda rezyume tuzib, onlayn tarzda darhol ariza topshirishlari va ish beruvchi bilan tez bog‘lanishlari mumkin.",
-      "andijan_adaptation": "Mahalliy bozorda ham yirik savdo majmualari, umumiy ovqatlanish shoxobchalari va kichik ishlab chiqarish korxonalari ko‘p bo‘lib, ommaviy kasblar uchun kadrlar topish dolzarb masala hisoblanadi. ASTI talabalari Mahalliy kichik biznes va xizmat ko‘rsatish obyektlarini qamrab oluvchi, mahalliy bozor talablariga moslashtirilgan shu turdagi mini-rekruting platformasi yoki Telegram botini yaratib, talabalar va mahalliy tadbirkorlarni o‘zaro bog‘lashi mumkin.",
+      "andijan_adaptation": "Mahalliy bozorda ham yirik savdo majmualari, umumiy ovqatlanish shoxobchalari va kichik ishlab chiqarish korxonalari ko‘p bo‘lib, ommaviy kasblar uchun kadrlar topish dolzarb masala hisoblanadi. ADTI talabalari Mahalliy kichik biznes va xizmat ko‘rsatish obyektlarini qamrab oluvchi, mahalliy bozor talablariga moslashtirilgan shu turdagi mini-rekruting platformasi yoki Telegram botini yaratib, talabalar va mahalliy tadbirkorlarni o‘zaro bog‘lashi mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -2254,7 +2254,7 @@
       "problem": "O‘quv markazlari lidlar, davomat va to‘lovlarni turli xil tarqoq jadvallar hamda messenjerlarda yuritishadi. Buning oqibatida potensial mijozlar murojaatlari yo‘qoladi, to‘lovlar o‘z vaqtida yig‘ilmaydi va ota-onalar bilan aloqa qo‘lda amalga oshirilgani sababli ko‘p vaqt yo‘qotiladi.",
       "customer_discovery": "Asoschilar o‘quv markazlari va o‘quv kurslari faoliyatini yaqindan kuzatib, ma'muriyatning kundalik operatsion jarayonlarda qog‘ozbozlik va tartibsizlikka duch kelishini payqashgan hamda mavjud xorijiy CRM tizimlari mahalliy bozor talablariga to‘liq mos kelmasligini aniqlashgan.",
       "solution": "Tizim lidlar voronkasi, davomat, moliya va ota-onalarga avtomatik SMS xabarnomalarni yuborishni bitta platformaga jamlaydi. Shuningdek, Click integratsiyasi, turniketlar orqali nazorat va ChatGPT/Claude kabi sun'iy intellekt modellariga ulangan AI yordamchi orqali barcha ma'lumotlarni oddiy tilda tahlil qilish imkonini beradi.",
-      "andijan_adaptation": "Mahalliy shahar va viloyat tumanlarida faoliyat yuritayotgan yuzlab o‘quv markazlari va o‘quv kurslari uchun ushbu lokalizatsiya qilingan CRM tizimini joriy etish mumkin. ASTI IT va iqtisodiyot talabalari o‘quv markazlari uchun mahalliy to‘lov tizimlari va tejamkor turniket qurilmalari bilan integratsiyalashgan arzonroq mikro-SaaS yechimini yaratib, viloyatdagi xususiy ta'lim sifatini raqamlashtirishga hissa qo‘shishlari mumkin.",
+      "andijan_adaptation": "Mahalliy shahar va viloyat tumanlarida faoliyat yuritayotgan yuzlab o‘quv markazlari va o‘quv kurslari uchun ushbu lokalizatsiya qilingan CRM tizimini joriy etish mumkin. ADTI IT va iqtisodiyot talabalari o‘quv markazlari uchun mahalliy to‘lov tizimlari va tejamkor turniket qurilmalari bilan integratsiyalashgan arzonroq mikro-SaaS yechimini yaratib, viloyatdagi xususiy ta'lim sifatini raqamlashtirishga hissa qo‘shishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -2332,7 +2332,7 @@
       "problem": "O‘quv markazlari va ta’lim muassasalarida o‘quvchilar ro‘yxati, guruhlar, davomat hamda to‘lovlar asosan qog‘oz daftarlarda yoki tartibsiz jadvallarda yuritiladi. Bu esa lidlarning yo‘qolishiga, qarzdorlarni va o‘qituvchilarning oylik ish haqini hisoblash jarayonida ko‘p vaqt yo‘qotilishiga sabab bo‘ladi.",
       "customer_discovery": "Asoschilar Jahongir Po‘latov (Cambridge Learning Centre rahbari) va Ruslan Yuldashev (Yandex edtech dasturchisi) ta’lim sohasidagi boshqaruv jarayonlarida qog‘ozbozlik va nazorat yetishmasligi muammosini o‘zlarining kundalik amaliy tajribasida yaqqol ko‘rib, buni raqamlashtirish zarurligini aniqlashgan.",
       "solution": "Lidlar oqimi, guruhlar jadvali, davomat, moliya va oylik hisob-kitoblarini yagona bulutli tizimga (CRM) jamlaydi. Shuningdek, o‘quvchilar va o‘qituvchilar uchun maxsus mobil ilovalar orqali dars jadvali va materiallarni masofadan turib boshqarish imkonini beradi.",
-      "andijan_adaptation": "Mahalliy shahar va viloyatdagi yuzlab o‘quv markazlari va xususiy bog‘chalar uchun shunga o‘xshash mahalliy CRM tizimini joriy etish mumkin. ASTI talabalari buning uchun arzon va mobil internetga moslashgan yengil veb-ilovalar yaratib, viloyatdagi xususiy ta’lim maskanlarining kundalik ishlarini avtomatlashtirishda amaliy yechim taklif qilishlari mumkin.",
+      "andijan_adaptation": "Mahalliy shahar va viloyatdagi yuzlab o‘quv markazlari va xususiy bog‘chalar uchun shunga o‘xshash mahalliy CRM tizimini joriy etish mumkin. ADTI talabalari buning uchun arzon va mobil internetga moslashgan yengil veb-ilovalar yaratib, viloyatdagi xususiy ta’lim maskanlarining kundalik ishlarini avtomatlashtirishda amaliy yechim taklif qilishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -2372,7 +2372,7 @@
       "problem": "Nasiyaga savdo qiluvchi kichik do‘konlar va chakana savdo korxonalari mijozlar shartnomalari, to‘lov jadvallari hamda qarzdorliklarni qo‘lda yoki daftarlarda yuritadi. Bu esa to‘lovlarning muddatidan o‘tib ketishiga, xaridorlarning to‘lov intizomini oldindan baholab bo‘lmasligiga va moliyaviy yo‘qotishlarga olib keladi.",
       "customer_discovery": "Asoschilar an'anaviy bozorlar va kichik do‘konlardagi savdo jarayonlarini kuzatish davomida tadbirkorlar nasiyaga berilgan pullarni undirishda va mijozlar ishonchliligini tekshirishda katta qiyinchiliklarga duch kelishini payqashgan.",
       "solution": "Platforma nasiya shartnomalarini avtomatik to‘ldiradi, xaridorlarning ishonchliligini skoring orqali tekshiradi, qarzdorlik va to‘lov muddatlari haqida avtomatik SMS eslatmalar yuboradi. Shuningdek, ombor hisobi, soliq cheklari va filiallar nazoratini bitta modulli tizimga birlashtiradi.",
-      "andijan_adaptation": "Mahalliy hududning yirik savdo markazlari va buyum bozorlaridagi (masalan, 'Shohjahon' yoki 'Jahon bozori') nasiyaga savdo qiluvchi kichik do‘konlar uchun shu kabi yengil va mobil qurilmalarga moslashgan CRM tizimini joriy etish mumkin. ASTI talabalari ushbu loyihani mahalliy savdogarlar uchun soddalashtirilgan va Telegram bot integratsiyalangan holda ishlab chiqishlari maqsadga muvofiq.",
+      "andijan_adaptation": "Mahalliy hududning yirik savdo markazlari va buyum bozorlaridagi (masalan, 'Shohjahon' yoki 'Jahon bozori') nasiyaga savdo qiluvchi kichik do‘konlar uchun shu kabi yengil va mobil qurilmalarga moslashgan CRM tizimini joriy etish mumkin. ADTI talabalari ushbu loyihani mahalliy savdogarlar uchun soddalashtirilgan va Telegram bot integratsiyalangan holda ishlab chiqishlari maqsadga muvofiq.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -2649,7 +2649,7 @@
       "problem": "Yangi uy izlayotgan xaridorlar har bir qurilish kompaniyasining ofisiga borishi yoki alohida saytlarini ko‘rib chiqishi talab etiladi. Narxlar, planirovkalar, muddatli to‘lov hamda ipoteka shartlarini o‘zaro solishtirish murakkab va ko‘p vaqt oladi.",
       "customer_discovery": "Asoschilar ko‘chmas mulk bozorida shaxsiy uylarini izlash jarayonida yuzaga kelgan qiyinchiliklar va mavjud ma'lumotlarning tartibsizligini ko‘rib, barcha quruvchilarni yagona raqamli platformaga jamlash g‘oyasini topishgan.",
       "solution": "Mamlakatdagi barcha yangi qurilayotgan uylarni narxi, planirovkasi va to‘lov shartlari bilan birgalikda yagona katalogga jamlaydi. Ipoteka kalkulyatori yordamida to‘lovlar hisoblanadi va foydalanuvchiga to‘g‘ridan-to‘g‘ri bankka ariza yuborish imkoniyati beriladi.",
-      "andijan_adaptation": "Mahalliy bozorda yangi ko‘p qavatli uylar va turar-joy majmualari soni jadal oshib bormoqda. ASTI Iqtisodiyot va IT fakulteti talabalari Mahalliy shahar va Farg‘ona vodiysidagi mahalliy qurilish kompaniyalari uchun mo‘ljallangan, xaridorlarga hududiy va narx jihatidan eng qulay variantlarni topishga yordam beradigan hududiy PropTech marketpleysini yaratishlari mumkin.",
+      "andijan_adaptation": "Mahalliy bozorda yangi ko‘p qavatli uylar va turar-joy majmualari soni jadal oshib bormoqda. ADTI Iqtisodiyot va IT fakulteti talabalari Mahalliy shahar va Farg‘ona vodiysidagi mahalliy qurilish kompaniyalari uchun mo‘ljallangan, xaridorlarga hududiy va narx jihatidan eng qulay variantlarni topishga yordam beradigan hududiy PropTech marketpleysini yaratishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -2850,7 +2850,7 @@
       "problem": "Korxonalarda kadrlar hisobi, xodimlarning ish vaqti davomati va oylik maoshlarini hisoblash jarayonlari turli xil dasturlar hamda Excel jadvallarida qo‘lda olib boriladi. Bu esa HR mutaxassislari va buxgalterlar uchun ko‘p vaqt yo‘qotilishiga, inson omili tufayli xatolarga yo‘l qo‘yilishiga sabab bo‘ladi.",
       "customer_discovery": "Asoschilar kichik va o‘rta biznes subyektlarida kadrlar boshqaruvi va ish vaqtini nazorat qilishda qog‘ozbozlik hamda qo‘lda hisob-kitob qilish jarayoni juda qiyin va samarasiz ekanligini kuzatishgan. Ayniqsa, chakana savdo, ishlab chiqarish va xizmat ko‘rsatish sohalarida davomatni avtomatlashtirishga katta ehtiyoj borligini payqashgan.",
       "solution": "Platforma Face ID va SKUD texnologiyalari yordamida xodimlarning ishga kelish-ketish vaqtini aniq qayd etadi, smena jadvallarini tuzadi hamda soliqlar, ustamalar va jarimalarni hisobga olgan holda avtomatik ravishda ish haqi hisoblaydi. Shuningdek, KPI, OKR va elektron hujjat aylanishi kabi qo‘shimcha modullarni yagona tizimga birlashtiradi.",
-      "andijan_adaptation": "Mahalliy yirik tikish fabrikalari, xususiy maktablar va savdo majmualari uchun lokal biometrik davomat va oylik hisoblaydigan, arzonroq turuvchi mini-HR tizimini ishlab chiqish mumkin. ASTI talabalari va dasturlash klubi a'zolari tomonidan mahalliy kichik biznes uchun mobil ilovaga ulangan Face ID skanerli arzon qurilma va dasturiy ta'minot paketini yaratish amaliy va foydali loyiha bo'ladi.",
+      "andijan_adaptation": "Mahalliy yirik tikish fabrikalari, xususiy maktablar va savdo majmualari uchun lokal biometrik davomat va oylik hisoblaydigan, arzonroq turuvchi mini-HR tizimini ishlab chiqish mumkin. ADTI talabalari va dasturlash klubi a'zolari tomonidan mahalliy kichik biznes uchun mobil ilovaga ulangan Face ID skanerli arzon qurilma va dasturiy ta'minot paketini yaratish amaliy va foydali loyiha bo'ladi.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -2889,7 +2889,7 @@
       "problem": "Fitnes studiyalarida jadval, mijozlarning yozilishlari va abonementlar ko‘pincha daftar yoki messenjerlar orqali qo‘lda yuritiladi. Bu jarayon mijozlarning abonement muddatini o‘tkazib yuborishiga va administratorlarning ortiqcha vaqt sarflashiga olib keladi.",
       "customer_discovery": "Asoschilar mahalliy sport zallari va fitnes markazlarining kundalik ish jarayonini kuzatib, boshqaruvning qog‘ozbozlik va qo‘lda bajariladigan amallarga asoslangani hamda mijozlar bilan aloqa o‘rnatishda muammolar borligini payqashgan.",
       "solution": "Studiya boshqaruvi uchun maxsus CRM tizimi va mijozlar uchun qulay mobil ilovani bitta platformaga birlashtirib, jadval tuzish, bron qilish, onlayn to‘lov va eslatmalarni to‘liq avtomatlashtiradi.",
-      "andijan_adaptation": "Mahalliy ko‘plab xususiy sport zallari va yirik fitnes markazlari uchun shunday lokal CRM tizimini yaratish mumkin. ASTI talabalari ushbu modelni Mahalliy sport obyektlariga moslashtirib, talabalar uchun chegirmali obunalar va mahalliy to‘lov tizimlarini integratsiya qilgan holda arzon yechim sifatida joriy etishlari mumkin.",
+      "andijan_adaptation": "Mahalliy ko‘plab xususiy sport zallari va yirik fitnes markazlari uchun shunday lokal CRM tizimini yaratish mumkin. ADTI talabalari ushbu modelni Mahalliy sport obyektlariga moslashtirib, talabalar uchun chegirmali obunalar va mahalliy to‘lov tizimlarini integratsiya qilgan holda arzon yechim sifatida joriy etishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -2970,7 +2970,7 @@
       "problem": "Restoran egalari pul oqimi, kassa, oshxona, ombor va yetkazib berish jarayonlarini alohida dasturlarda yoki qog‘ozda yuritishadi. Bu esa xarajatlarning chalkashishiga, mahsulotlar o‘g‘irlanishi yoki nobud bo‘lishiga hamda moliyaviy nazoratning yo‘qolishiga olib keladi.",
       "customer_discovery": "Asoschilar mahalliy umumiy ovqatlanish shoxobchalari va choyxonalardagi hisob-kitob jarayoni qog‘ozda yoki eskirgan dasturlarda chalkashib ketishini, shuningdek internet uzilishlarida kassa ishdan chiqishidan qiynalayotganini kuzatib, ushbu muammoni hal qilishga qaror qilishgan.",
       "solution": "Kassa (POS), ofitsiant ilovasi, oshxona ekrani va ombor hisobini internet bo‘lmaganda ham oflayn rejimda ishlaydigan yagona bulutli tizimga birlashtiradi. Tizim orqali rahbarlar barcha moliyaviy hisobotlarni real vaqt rejimida boshqarish imkoniyatiga ega bo‘lishadi.",
-      "andijan_adaptation": "Mahalliy va viloyatdagi yuzlab oshxonalar, kafelar va fast-fud shoxobchalari uchun shu kabi qulay, internet uzilishlariga chidamli va so‘mda ishlaydigan lokal POS tizimini yaratish. ASTI talabalari buni dasturiy ta'minot va iqtisodiyot yo‘nalishlari kesishmasida kichik umumiy ovqatlanish nuqtalari uchun arzon alternativ sifatida ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy va viloyatdagi yuzlab oshxonalar, kafelar va fast-fud shoxobchalari uchun shu kabi qulay, internet uzilishlariga chidamli va so‘mda ishlaydigan lokal POS tizimini yaratish. ADTI talabalari buni dasturiy ta'minot va iqtisodiyot yo‘nalishlari kesishmasida kichik umumiy ovqatlanish nuqtalari uchun arzon alternativ sifatida ishlab chiqishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -3050,7 +3050,7 @@
       "problem": "Restoran, kiyim-kechak do‘konlari va savdo nuqtalaridagi ekranlarda reklama yoki menyuni almashtirish uchun har safar flesh-disk bilan har bir obyektga jismoniy borishga to‘g‘ri keladi. Bu esa vaqt va resurslarning behuda ketishiga, aksiyalarning kechikib chiqishiga hamda ekranlarning samarasiz ishlashiga olib keladi.",
       "customer_discovery": "Mualliflar va tadbirkorlar kundalik savdo va xizmat ko‘rsatish shoxobchalarida turli aksiyalarni o‘tkazishda marketing materiallarini ekranlarga chiqarish naqadar qiyin va qo‘lbola usullarda bajarilishini ko‘rib, ushbu jarayonni raqamlashtirish va avtomatlashtirish zarurligini tushunishgan.",
       "solution": "Smartcast — bu digital signage platformasi bo‘lib, foydalanuvchilarga dunyoning istalgan nuqtasidan turib, restoran yoki do‘kondagi ekranlarga video va rasmlarni flesh-disklarsiz, bulutli panel orqali jadval asosida masofadan uzatish imkonini beradi. Ekranlar Android TV ilovasi orqali tarmoqqa ulanadi va qo‘shimcha tashqi reklamalarni joylab daromad topishni ta'minlaydi.",
-      "andijan_adaptation": "Mahalliy yirik savdo markazlari, 'Afсона' kafelar tarmog‘i, dorixonalar va o‘quv markazlaridagi monitorlar uchun shu turdagi arzon va qulay bulutli boshqaruv tizimini joriy etish mumkin. ASTI talabalari Android TV uchun mahalliy dasturiy ta'minot ishlab chiqib, Mahalliy kichik bizneslarga reklama va e'lonlarni masofadan boshqarish xizmatini arzon narxlarda taklif qilishlari mumkin.",
+      "andijan_adaptation": "Mahalliy yirik savdo markazlari, 'Afсона' kafelar tarmog‘i, dorixonalar va o‘quv markazlaridagi monitorlar uchun shu turdagi arzon va qulay bulutli boshqaruv tizimini joriy etish mumkin. ADTI talabalari Android TV uchun mahalliy dasturiy ta'minot ishlab chiqib, Mahalliy kichik bizneslarga reklama va e'lonlarni masofadan boshqarish xizmatini arzon narxlarda taklif qilishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -3247,7 +3247,7 @@
       "problem": "Yetkazib beruvchi tovarni jo‘natadi, lekin puli xaridorning 30–60 kunlik kechiktirish muddati tugaguncha muzlab qoladi: xomashyo, maosh va keyingi yetkazib berish uchun aylanma mablag‘ yetishmaydi. Qog‘ozbozlik va uzoq bank jarayonlari kichik biznesni qiyin ahvolga soladi.",
       "customer_discovery": "Asoschilar O‘zbekistondagi kichik va o‘rta biznes subyektlari hamda yetkazib beruvchilarning tovarlarni kechiktirilgan to‘lov bilan sotishdagi moliyaviy uzilishlari va aylanma mablag‘ taqchilligini o‘rganish jarayonida ushbu muammoni aniqlashgan.",
       "solution": "Hisob-faktura, tasdiqlash, skoring va E-IMZO imzosini bitta onlayn platformaga ulab, bank faktoringini qog‘ozsiz va bir necha kunda rasmiylashtirish imkonini beradi. Soliq qo‘mitasi ma'lumotlari bilan integratsiya qilingan.",
-      "andijan_adaptation": "Mahalliy kichik to‘qimachilik sexi yoki mebel ishlab chiqaruvchilar o‘z mahsulotlarini yirik savdo shoxobchalariga berib, pulini 60 kungacha kutishadi. ASTI iqtisodiyot va IT talabalari hududdagi kichik korxonalar uchun Soliq va bank tizimlariga ulangan shu kabi soddalashtirilgan mahalliy mini-faktoring yoki xomashyo oldi-sermadani tezlashtiruvchi raqamli platforma prototipini ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy kichik to‘qimachilik sexi yoki mebel ishlab chiqaruvchilar o‘z mahsulotlarini yirik savdo shoxobchalariga berib, pulini 60 kungacha kutishadi. ADTI iqtisodiyot va IT talabalari hududdagi kichik korxonalar uchun Soliq va bank tizimlariga ulangan shu kabi soddalashtirilgan mahalliy mini-faktoring yoki xomashyo oldi-sermadani tezlashtiruvchi raqamli platforma prototipini ishlab chiqishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -3287,7 +3287,7 @@
       "problem": "Kichik va o‘rta biznes subyektlarida shartnoma tuzish, soliq oqibatlarini hisoblash hamda kontragentlarni tekshirish ko‘p vaqt talab qiladi. Shuningdek, hujjat aylanishi jarayoni ko‘pincha qog‘ozbozlik va kuryer xizmatlariga bog‘lanib qolgan.",
       "customer_discovery": "Asoschilar mahalliy tadbirkorlar va buxgalterlarning kundalik ish jarayonidagi qiyinchiliklarini, jumladan, soliq qonunchiligiga oid shartnomalarni tayyorlash va tekshirishda yo‘qotilayotgan vaqtni o‘rganish natijasida ushbu g‘oyaga kelishgan.",
       "solution": "Platforma PDF yoki Word formatidagi hujjatlarni tahlil qiladi, soliq hisob-kitoblarini amalga oshiradi, kontragent ishonchliligini tekshiradi va O‘zbekiston qonunchiligiga mos ravishda elektron imzo orqali onlayn imzolash imkonini beradi.",
-      "andijan_adaptation": "Mahalliy ko‘plab kichik ishlab chiqarish korxonalari va xususiy tadbirkorlar uchun shartnoma tuzish va soliq hisob-kitoblarini avtomatlashtiruvchi, mahalliy qonunchilikka moslashtirilgan o‘zimizning mini-servisimizni yaratish. ASTI talabalari uchun bu sun'iy intellekt modellarini o‘zbek tilidagi yuridik hujjatlarga moslashtirish bo‘yicha ajoyib amaliy loyiha bo‘la oladi.",
+      "andijan_adaptation": "Mahalliy ko‘plab kichik ishlab chiqarish korxonalari va xususiy tadbirkorlar uchun shartnoma tuzish va soliq hisob-kitoblarini avtomatlashtiruvchi, mahalliy qonunchilikka moslashtirilgan o‘zimizning mini-servisimizni yaratish. ADTI talabalari uchun bu sun'iy intellekt modellarini o‘zbek tilidagi yuridik hujjatlarga moslashtirish bo‘yicha ajoyib amaliy loyiha bo‘la oladi.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -3408,7 +3408,7 @@
       "problem": "An'anaviy tashqi va transport reklamalarida uni haqiqatan kim va necha kishi ko‘rgani aniq statistikada ko‘rinmaydi. Reklama beruvchilar ekran yoki banner ishlagan umumiy vaqt uchun haq to‘laydi, lekin real qamrov va samaradorlikni aniq o‘lchay olmaydi.",
       "customer_discovery": "Asoschilar shahar bo‘ylab harakatlanish davomida transport vositalaridagi bannerlar va e'lonlar samarasiz ekanligini, tadbirkorlar o‘z budjetini real mijozlarga yetkaza olmayotganini kuzatish davomida bu g‘oyaga kelishgan.",
       "solution": "Taksilarga maxsus planshetlar o‘rnatilib, yo‘lovchining jinsi, yoshi va joylashuvi bo‘yicha maqsadli video reklama namoyish etiladi. Qurilma oldida yo‘lovchi borligini o‘zi aniqlaydi va to‘lov faqat real ko‘rishlar uchun olinadi, shuningdek tadbirkorlar uchun shaxsiy kabinetda to‘liq tahliliy hisobot taqdim etiladi.",
-      "andijan_adaptation": "Mahalliy bozorda faoliyat yurituvchi mahalliy taksi parklari va yo‘nalishli transportlar uchun shunga o‘xshash arzon planshetli reklama tarmog‘ini yaratish mumkin. ASTI talabalari mikrokontrollerlar va sodda datchiklar yordamida yo‘lovchi borligini aniqlovchi qurilma yig‘ib, Mahalliy kichik biznes va kafe egalariga o‘z mahsulotlarini arzon va nishonlangan tarzda reklama qilish imkonini beruvchi mahalliy startap prototipini ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy bozorda faoliyat yurituvchi mahalliy taksi parklari va yo‘nalishli transportlar uchun shunga o‘xshash arzon planshetli reklama tarmog‘ini yaratish mumkin. ADTI talabalari mikrokontrollerlar va sodda datchiklar yordamida yo‘lovchi borligini aniqlovchi qurilma yig‘ib, Mahalliy kichik biznes va kafe egalariga o‘z mahsulotlarini arzon va nishonlangan tarzda reklama qilish imkonini beruvchi mahalliy startap prototipini ishlab chiqishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -3488,7 +3488,7 @@
       "problem": "Chegirma va aksiyalar har bir do‘kon va restoranning o‘z ijtimoiy tarmoq yoki aloqa kanallarida tarqoq holda e’lon qilinadi. Natijada mijoz eng yaxshi takliflardan o‘z vaqtida bexabar qoladi, mahalliy bizneslar esa yangi xaridorlarga yetib borishda qiynaladi.",
       "customer_discovery": "Asoschilar shahar bo‘ylab turli xil kafe, do‘kon va xizmat ko‘rsatish shoxobchalaridagi chegirmalarni kuzatib, ularni yagona platformaga jamlash va mijozlar uchun foydali sodiqlik tizimini yaratish g‘oyasini ilgari surishgan.",
       "solution": "Hamkorlarning barcha chegirma va 1+1 aksiyalarini xaritada ko‘rsatadigan hamda QR-kod orqali ishlaydigan yagona mobil ilovaga jamlaydi. Xaridlar uchun beriladigan coin bonuslari orqali foydalanuvchilarning xizmatga bo‘lgan qiziqishi oshiriladi va bizneslar uchun yangi mijozlarni qaytarish kanali taqdim etiladi.",
-      "andijan_adaptation": "Mahalliy Bobur shoh ko‘chasi va yirik savdo markazlaridagi kafelar, do‘konlar uchun shunga o‘xshash sodiqlik va chegirmalar platformasini ishlab chiqish. ASTI talabalari mobil ilova va QR-kod tizimini yaratib, Mahalliy hudud tadbirkorlariga mijozlarni jalb qilishda yordam beruvchi startap loyihasini yo‘lga qo‘yishlari mumkin.",
+      "andijan_adaptation": "Mahalliy Bobur shoh ko‘chasi va yirik savdo markazlaridagi kafelar, do‘konlar uchun shunga o‘xshash sodiqlik va chegirmalar platformasini ishlab chiqish. ADTI talabalari mobil ilova va QR-kod tizimini yaratib, Mahalliy hudud tadbirkorlariga mijozlarni jalb qilishda yordam beruvchi startap loyihasini yo‘lga qo‘yishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -3608,7 +3608,7 @@
       "problem": "Kompaniyalar ofis va xo‘jalik uchun kerakli narsalarni o‘nlab yetkazib beruvchilardan alohida-alohida sotib oladi. Har bir ta’minotchi bilan alohida shartnoma, hisob-faktura va yetkazib berish jarayonlari boshqarilib, narxlarni solishtirish va hujjatlarni rasmiylashtirish ko'p vaqt oladi.",
       "customer_discovery": "Asoschilar korxonalar uchun har oylik ofis xarajatlari va ta’minot zanjirini boshqarishdagi qog‘ozbozlik hamda yetkazib beruvchilarning ko‘pligi sababli yuzaga keladigan vaqt yo‘qotishlarini o‘rganish jarayonida ushbu muammoni aniqlashgan.",
       "solution": "Tekshirilgan yetkazib beruvchilarni yagona marketpleysga jamlab, xaridlarni bitta shartnoma, bitta hisob va Didox orqali to‘liq elektron hujjatlar to‘plami bilan rasmiylashtirish imkonini beradi. Platformada AI qidiruv rejimi va limitlarni boshqarish vositalari mavjud.",
-      "andijan_adaptation": "Mahalliy yirik ishlab chiqarish korxonalari, to‘qimachilikklasterlari va kichik biznes ofislari uchun xomashyo, ehtiyot qismlar va xo‘jalik mollarini yetkazib beruvchi hududiy B2B marketpleys platformasini yaratish. ASTI talabalari ushbu tizim uchun lokal omborlarni boshqarish dasturini ishlab chiqishi mumkin.",
+      "andijan_adaptation": "Mahalliy yirik ishlab chiqarish korxonalari, to‘qimachilikklasterlari va kichik biznes ofislari uchun xomashyo, ehtiyot qismlar va xo‘jalik mollarini yetkazib beruvchi hududiy B2B marketpleys platformasini yaratish. ADTI talabalari ushbu tizim uchun lokal omborlarni boshqarish dasturini ishlab chiqishi mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -3688,7 +3688,7 @@
       "problem": "Kichik mehmonxona, mehmon uylari va hostellarda bronlar, to‘lovlar va mehmonlar ro‘yxati asosan daftar, Excel jadvallari va messenjerlarda tartibsiz yuritiladi. Oqibatda bronlar ustma-ust tushib qoladi, to‘lovlarni nazorat qilish qiyinlashadi va rahbar daromad hamda xonalarning bandligini faqat oy oxirida bilib oladi.",
       "customer_discovery": "Asoschilar kichik turizm obyektlari va xususiy mehmon uylarida ish jarayonlari raqamlashtirilmagani, menejer va resepshn xodimlari mijozlar oqimini boshqarishda qo‘shaloq xatoliklarga yo‘l qo‘yayotganini kuzatish davomida ushbu bozor ehtiyojini aniqlashgan.",
       "solution": "Bron kalendari, xonalar bandligi, to‘lovlar, mehmonlar ro‘yxati va hisobotlarni bitta bulutli tizimga jamlaydi. Payme va Click orqali kelgan to‘lovlar bronlarga avtomatik tarzda bog‘lanadi, shuningdek, QR kodlar yordamida mehmonlar o‘zini o‘zi ro‘yxatdan o‘tkazish va qo‘shimcha xizmatlarga buyurtma berish imkoniyatiga ega bo‘ladi.",
-      "andijan_adaptation": "Mahalliy bozorda va Xonobod dam olish maskanlarida turizm jadal rivojlanmoqda, mahalliy mehmon uylari uchun shunga o‘xshash arzon, mahalliy to‘lov tizimlariga ulangan mobil va bulutli boshqaruv ilovasini ASTI dasturlash talabalari amaliy loyiha sifatida yaratib, hududiy mehmon uylariga taklif qilishlari mumkin.",
+      "andijan_adaptation": "Mahalliy bozorda va Xonobod dam olish maskanlarida turizm jadal rivojlanmoqda, mahalliy mehmon uylari uchun shunga o‘xshash arzon, mahalliy to‘lov tizimlariga ulangan mobil va bulutli boshqaruv ilovasini ADTI dasturlash talabalari amaliy loyiha sifatida yaratib, hududiy mehmon uylariga taklif qilishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -3769,7 +3769,7 @@
       "problem": "Ko‘p bizneslarda savdo, ombor, moliya va xodimlar hisobi qog‘ozda yoki bir-biriga ulanmagan turli dasturlarda yuritiladi. Buning oqibatida qoldiqlar chalkashadi, soliq va xarajatlar nazorati buziladi, rahbar esa biznesning real holatini o‘z vaqtida ko‘ra olmaydi.",
       "customer_discovery": "Asoschilar kichik va o‘rta biznes egalari kundalik faoliyatida ombor qoldig‘ini topish, xodimlar savdosini hisoblash va kundalik tushumini aniqlash uchun bir nechta alohida jadvallar va qog‘ozlardan foydalanayotganini kuzatishgan. Ayniqsa chakana savdo va kichik ishlab chiqarish korxonalarida bu jarayon juda ko'p vaqt va mablag' yo'qotishiga olib kelishi aniqlangan.",
       "solution": "Savdo, ombor, ta’minot, ishlab chiqarish, HR va moliyaviy hisoblarni bitta yagona ERP tizimiga jamlaydi. Bulutli texnologiyalar va ochiq API yordamida korxonalarga real vaqt rejimida avtomatlashgan hisobot va analitika taqdim etadi.",
-      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi yirik savdo majmualari (masalan, 'Nurafshon' yoki 'Jahon bozori' atrofi) hamda kichik tikuvchilik sexlari uchun mo‘ljallangan, mahalliy internet tezligi va qulay mobil interfeysga moslashtirilgan soddalashtirilgan ERP versiyasini yaratish. ASTI talabalari buni mobil ilova shaklida ishlab chiqib, mahalliy tadbirkorlarga arzon obuna asosida taklif qilishlari mumkin.",
+      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi yirik savdo majmualari (masalan, 'Nurafshon' yoki 'Jahon bozori' atrofi) hamda kichik tikuvchilik sexlari uchun mo‘ljallangan, mahalliy internet tezligi va qulay mobil interfeysga moslashtirilgan soddalashtirilgan ERP versiyasini yaratish. ADTI talabalari buni mobil ilova shaklida ishlab chiqib, mahalliy tadbirkorlarga arzon obuna asosida taklif qilishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -4437,7 +4437,7 @@
       "problem": "Kompaniyalarda kelib tushayotgan lidlarga o'z vaqtida javob berish va takrorlanuvchi kundalik vazifalar ko'p xodimlarning vaqtini oladi. Mijozlar oqimi keskin oshganda an'anaviy sotuv bo'limlari so'rovlarni o'z vaqtida qamrab ololmay, potensial mijozlarni yo'qotadi.",
       "customer_discovery": "Asoschilar kichik va o'rta biznes vakillari duch keladigan kundalik qo'ng'iroqlar, chatlardagi murojaatlar va sotuv jarayonidagi kechikishlarni kuzatish davomida ushbu muammoni aniqlashgan. Mijozlar bilan muloqotni tezlashtirish va xarajatlarni qisqartirish zarurati ularni ushbu platformani yaratishga undagan.",
       "solution": "Platforma mijozlarning so'rovlarini qabul qilib oluvchi, ularni saralovchi va savdo jarayonini to'liq avtomatlashtiradigan sun'iy intellekt agentlarini taklif etadi. Sun'iy intellekt agentlari inson aralashuvisiz takrorlanuvchi vazifalarni bajarib, kompaniyalarga ko'proq mijozlarga xizmat ko'rsatish imkonini beradi.",
-      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi ko'plab kichik va o'rta tadbirkorlik subyektlari, jumladan mebelchilik, to'qimachilik va savdo do'konlari mijozlar bilan ishlashda yetarlicha tezkorlikka ega emas. ASTI talabalari ushbu model asosida o'zbek tilida muloqot qiluvchi, mahalliy savdo shoxobchalari va internet-do'konlar uchun mo'ljallangan arzon sun'iy intellekt chat-botlari va savdo assistentlarini yaratishlari mumkin.",
+      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi ko'plab kichik va o'rta tadbirkorlik subyektlari, jumladan mebelchilik, to'qimachilik va savdo do'konlari mijozlar bilan ishlashda yetarlicha tezkorlikka ega emas. ADTI talabalari ushbu model asosida o'zbek tilida muloqot qiluvchi, mahalliy savdo shoxobchalari va internet-do'konlar uchun mo'ljallangan arzon sun'iy intellekt chat-botlari va savdo assistentlarini yaratishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -4476,7 +4476,7 @@
       "problem": "Brendlar uchun mos blogerni topish, ular bilan narx-navo bo‘yicha kelishish va marketing kampaniyasi natijalarini kuzatish ko‘p vaqt talab qiladi. Shuningdek, jarayonlar turli tarqoq messenjerlar va kanallar orqali amalga oshirilgani sababli nazorat qilish qiyinlashadi.",
       "customer_discovery": "Asoschilar influencer-marketing bozoridagi tartibsizlikni, kichik va o‘rta biznes egalari reklama berishda duch keladigan qiyinchiliklarni kuzatish davomida aniqlashgan. Shuningdek, ijodkorlar va blogerlar o‘z xizmatlarini taklif qilish uchun yagona bazaga ehtiyoj sezishgan.",
       "solution": "Kampaniyani noldan ishga tushirish, ijodkorlar bilan shartnoma tuzish va hamkorliklarni yagona boshqaruv panelida kuzatish imkonini beruvchi SaaS platforma va mobil ilovalar yaratilgan. Tizimda 10 mingdan ortiq faol kontent yaratuvchilar mavjud bo‘lib, ular bilan ishlash avtomatlashtirilgan.",
-      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi kichik va o‘rta bizneslar, xususan, mahalliy kiyim-kechak brendlari, kafe va o‘quv markazlari uchun mikro-influencerlar bazasini shakllantiruvchi hududiy platforma yaratish mumkin. ASTI talabalari ushbu tizim orqali viloyatdagi yoshlar va tadbirkorlarni o‘zaro bog‘lovchi mobil ilova prototipini ishlab chiqishlari imkoniyati mavjud.",
+      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi kichik va o‘rta bizneslar, xususan, mahalliy kiyim-kechak brendlari, kafe va o‘quv markazlari uchun mikro-influencerlar bazasini shakllantiruvchi hududiy platforma yaratish mumkin. ADTI talabalari ushbu tizim orqali viloyatdagi yoshlar va tadbirkorlarni o‘zaro bog‘lovchi mobil ilova prototipini ishlab chiqishlari imkoniyati mavjud.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -4633,7 +4633,7 @@
       "problem": "Ota-onalar o‘z farzandiga mos keladigan to‘garak yoki mashg‘ulot turini topish uchun har bir o‘quv markaziga alohida pul to‘lab, qimmat obunalar sotib olishga majbur bo‘lishadi. Natijada bolaning aniq qiziqishi va qobiliyatini topish jarayoni ota-onalar uchun qimmatga tushadi va ortiqcha vaqt talab qiladi.",
       "customer_discovery": "Loyihaning asoschilari ota-onalarning farzandlarini turli to‘garaklarga qatnashtirishdagi moliyaviy va vaqt bo‘yicha yo‘qotishlarini ko‘rib, bolalar uchun yagona universal to‘lov mexanizmi va moslashuvchan jadval yetishmasligini payqashgan.",
       "solution": "Lumi xizmati bitta oylik obuna yoki coin tizimi orqali yuzlab markazlardagi o‘nlab yo‘nalishlarga (suzish, sport, raqs, robototexnika) kirish imkonini beradi. Ota-onalar mobil ilova orqali bolaning qaysi mashg‘ulotga borishini oson boshqaradi va uning rivojlanish dinamikasini kuzatib boradi.",
-      "andijan_adaptation": "Mahalliy bozorda va tumanlarida faoliyat yurituvchi xususiy o‘quv markazlari, sport seksiyalari hamda til o‘rganish to‘garaklarini yagona \"Mahalliy hudud Yoshlar Pass\" platformasiga birlashtirish mumkin. ASTI talablari bu kabi B2C mobil ilovasini dasturlab, shahardagi mavjud to‘garaklar bilan hamkorlik tarmog‘ini yaratib, mahalliy ota-onalar uchun bolalar ta’limi va sportini arzonlashtirishgan holda yo‘lga qo‘yishlari mumkin.",
+      "andijan_adaptation": "Mahalliy bozorda va tumanlarida faoliyat yurituvchi xususiy o‘quv markazlari, sport seksiyalari hamda til o‘rganish to‘garaklarini yagona \"Mahalliy hudud Yoshlar Pass\" platformasiga birlashtirish mumkin. ADTI talablari bu kabi B2C mobil ilovasini dasturlab, shahardagi mavjud to‘garaklar bilan hamkorlik tarmog‘ini yaratib, mahalliy ota-onalar uchun bolalar ta’limi va sportini arzonlashtirishgan holda yo‘lga qo‘yishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -4673,7 +4673,7 @@
       "problem": "Restoranlar, go‘zallik salonlari va turizm subyektlarida mijozlar broni hali ham eskirgan usulda, ya'ni telefon qo‘ng‘iroqlari va qog‘oz daftarlar orqali yuritiladi. Bu esa mijozlar bazasining yo‘qolishiga, bo‘sh o‘rinlar qolishi va marketing imkoniyatlarining boy berilishiga olib keladi.",
       "customer_discovery": "Asoschilar xizmat ko‘rsatish sohasidagi tadbirkorlarning kundalik jarayonlarini kuzatib, mijozlar oqimini boshqarishda qog‘ozbozlik va tartibsizlik katta muammo ekanini va bu bizneslar uchun qo‘shimcha daromad yo‘qotilishiga sabab bo‘layotganini aniqlashgan.",
       "solution": "REZVO platformasi restoranlar uchun stol bron qilish va QR-menyu, turizm uchun mualliflik turlarini sotish, go‘zallik salonlari uchun esa onlayn yozilish modullarini yagona CRM tizimiga birlashtiradi. Barcha ma'lumotlar bitta bazada saqlanib, biznes egasiga chuqur tahlil va sodiqlik dasturini yuritish imkonini beradi.",
-      "andijan_adaptation": "Mahalliy yirik restoranlar, kafe va choyxonalar hamda mahalliy mehmondo‘stlik maskanlari uchun shunga o‘xshash arzon, mahalliy serverlarda ishlaydigan mobil va vebga asoslangan bron tizimini ishlab chiqish mumkin. ASTI talabalari buni yakuniy malaka ishi sifatida amalga oshirib, vodiy tadbirkorlariga raqamli xizmat sifatida taklif etishlari maqsadga muvofiq.",
+      "andijan_adaptation": "Mahalliy yirik restoranlar, kafe va choyxonalar hamda mahalliy mehmondo‘stlik maskanlari uchun shunga o‘xshash arzon, mahalliy serverlarda ishlaydigan mobil va vebga asoslangan bron tizimini ishlab chiqish mumkin. ADTI talabalari buni yakuniy malaka ishi sifatida amalga oshirib, vodiy tadbirkorlariga raqamli xizmat sifatida taklif etishlari maqsadga muvofiq.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -4792,7 +4792,7 @@
       "problem": "O‘zbekistonda qurilish bozori juda tarqoq bo‘lib, materiallar, ishonchli pudratchilar va maxsus texnikalarni qidirish ko‘p vaqt oladi. Narx va sifatni shaffof solishtirish imkoniyati yo‘qligi sababli jarayon ko‘pincha tanish-bilish va ortiqcha ovvoragarchiliklar orqali amalga oshiriladi.",
       "customer_discovery": "Asoschilar shaxsiy qurilish jarayonlarida material tanlash, yetkazib beruvchilarni topish va maxsus texnika ijaraga olishdagi qiyinchiliklarni o‘z boshidan kechirib, bozordagi ushbu bo‘shliqni payqashgan va UzCombinator akseleratorida loyihani shakllantirishgan.",
       "solution": "Binova qurilish materiallari yetkazib beruvchilari, quruvchilar va texnika ijarasi kompaniyalarini bitta ilovada birlashtiradi. Foydalanuvchilar narxlarni solishtirib buyurtma berishlari mumkin va jarayonda qaror qabul qilishga ko‘maklashuvchi sun'iy intellekt yordamchidan foydalaniladi.",
-      "andijan_adaptation": "ASTI talabalari Mahalliy hudud va Farg‘ona vodiysidagi qurilish mollari bozorlari (masalan, Mahalliy ulgurji bozorlar) uchun mahalliy pudratchilar va texnika egalarini raqamlashtiradigan, kichikroq hududiy 'Binova' klonini yaratishlari va mahalliy quruvchilar uchun qulay mobil ilova ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "ADTI talabalari Mahalliy hudud va Farg‘ona vodiysidagi qurilish mollari bozorlari (masalan, Mahalliy ulgurji bozorlar) uchun mahalliy pudratchilar va texnika egalarini raqamlashtiradigan, kichikroq hududiy 'Binova' klonini yaratishlari va mahalliy quruvchilar uchun qulay mobil ilova ishlab chiqishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -5307,7 +5307,7 @@
       "problem": "Ko‘p stomatologiya klinikalarida bemorlarni yozish va shifokorlar jadvali haligacha qog‘oz daftarlarda yuritiladi. Bu esa navbatlar chalkashishiga, bemorlarning vaqtida kelmasligiga va moliyaviy hisobotlarni yuritishda xatoliklarga olib keladi.",
       "customer_discovery": "Mualliflar mahalliy stomatologiya klinikalariga tashrif buyurib, qabul jarayonidagi qog‘ozbozlik, bemorlarning yo‘qolib qolishi va kassadagi kamomad kabi kundalik muammolarni yaqindan kuzatishgan va klinika rahbarlari bilan suhbatlashishgan.",
       "solution": "Tizim bemorlarga onlayn yozilish imkonini beradi, avtomatik SMS eslatmalar yuboradi, shifokorlarning ish jadvalini optimallashtiradi va moliyaviy hisobotlarni bir tugma orqali shakllantiradi. Platforma bir nechta tillarda ishlaydi.",
-      "andijan_adaptation": "Mahalliy shahar va tumanlaridagi xususiy stomatologiya markazlari uchun ushbu CRM tizimining arzon va soddalashtirilgan, hatto mobil internet past bo‘lganda ham ishlaydigan lokal versiyasini yaratish. ASTI talabalari IT va iqtisodiyot yo‘nalishlarini birlashtirib, Mahalliy o‘nlab klinikalarga bu dasturni taklif qilishlari mumkin.",
+      "andijan_adaptation": "Mahalliy shahar va tumanlaridagi xususiy stomatologiya markazlari uchun ushbu CRM tizimining arzon va soddalashtirilgan, hatto mobil internet past bo‘lganda ham ishlaydigan lokal versiyasini yaratish. ADTI talabalari IT va iqtisodiyot yo‘nalishlarini birlashtirib, Mahalliy o‘nlab klinikalarga bu dasturni taklif qilishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -5543,7 +5543,7 @@
       "problem": "O‘zbekistondagi kichik va o‘rta do‘konlar nasiya savdosini asosan qog‘oz daftarlar yoki tartibsiz Excel jadvallarida yuritishadi. Bu esa to‘lov muddatlarining unutilishiga, mijozlar qarzdorligi nazoratdan chiqishiga va do‘kon egalarining moliyaviy zarar ko‘rishiga sabab bo‘ladi.",
       "customer_discovery": "Asoschilar mahalliy bozor va kichik savdo nuqtalari faoliyatini o‘rganish davomida do‘kon egalarining qarz daftarlarini yuritishda qiynalayotganini, mijozlarga eslatma berish vaqti ko‘p ketishini va moliyaviy hisob-kitoblarda xatolar ko‘p kuzatilishini bevosita kuzatishgan.",
       "solution": "Bulutli CRM tizimi orqali nasiya shartnomalari raqamlanadi, to‘lov jadvallari avtomatik hisoblanadi va to‘lov muddati yaqinlashganda mijozlarga Telegram orqali avtomatik eslatmalar yuboriladi. Shuningdek, tizim ombor hisobi, Click/Payme integratsiyasi va bir nechta filialni bir joydan boshqarish imkonini beradi.",
-      "andijan_adaptation": "Mahalliy shaharning yirik savdo markazlari, jumladan 'Jahon bozori' yoki 'Eski shahar' buyum bozoridagi kichik do‘konlar va maishiy texnika sotuvchilari uchun ushbu CRM tizimining mobil versiyasini yoki soddalashtirilgan Telegram bot talqinini yaratib tatbiq etish mumkin. ASTI talabalari savdo nuqtalariga borib, ularga qarz nazoratini avtomatlashtirishda amaliy yordam ko‘rsatishlari mumkin.",
+      "andijan_adaptation": "Mahalliy shaharning yirik savdo markazlari, jumladan 'Jahon bozori' yoki 'Eski shahar' buyum bozoridagi kichik do‘konlar va maishiy texnika sotuvchilari uchun ushbu CRM tizimining mobil versiyasini yoki soddalashtirilgan Telegram bot talqinini yaratib tatbiq etish mumkin. ADTI talabalari savdo nuqtalariga borib, ularga qarz nazoratini avtomatlashtirishda amaliy yordam ko‘rsatishlari mumkin.",
       "source": {
         "type": "web",
         "name": "KunStartapi.uz",
@@ -5776,7 +5776,7 @@
       "problem": "Kichik va o'rta bizneslar uchun soliq hisobotlarini topshirish, elektron hisob-fakturalarni yuritish va moliyaviy boshqaruv jarayonlari juda murakkab, ko'p vaqt va qog'ozbozlik talab qiladi. An'anaviy usullar xatolarga yo'l qo'yish ehtimolini oshiradi va moliyaviy resurslarni isrof qiladi.",
       "customer_discovery": "Asoschilar Hindistonda soliq tizimi va biznes hisob-kitoblari o'ta murakkabligini hamda tadbirkorlar har oy soliq va buxgalteriya ishoralariga juda ko'p vaqt sarflayotganini o'z tajribalari va bozor tahlili orqali aniqlashgan.",
       "solution": "Clear platformasi korxonalar uchun onlayn elektron hisob-faktura yaratish, soliq deklaratsiyasini oson topshirish, boylikni boshqarish va kredit olish imkoniyatlarini bir joyda jamlagan bulutli SaaS yechimini taklif qiladi. Tizim avtomatlashtirilgan algoritmlar yordamida moliyaviy xatolarni kamaytiradi va vaqtni tejaydi.",
-      "andijan_adaptation": "Mahalliy kichik biznes subyektlari va yakka tartibdagi tadbirkorlar uchun soliq hisob-kitoblarini avtomatlashtiruvchi, elektron faktura va buxgalteriya operatsiyalarini soddalashtiruvchi lokal mobil va veb ilova yaratish mumkin. ASTI iqtisodiyot va IT talabalarining qo'shma loyihasi sifatida viloyatdagi kichik bozorlar va xususiy do'konlar uchun arzon SaaS xizmatini yo'lga qo'yish maqsadga muvofiq.",
+      "andijan_adaptation": "Mahalliy kichik biznes subyektlari va yakka tartibdagi tadbirkorlar uchun soliq hisob-kitoblarini avtomatlashtiruvchi, elektron faktura va buxgalteriya operatsiyalarini soddalashtiruvchi lokal mobil va veb ilova yaratish mumkin. ADTI iqtisodiyot va IT talabalarining qo'shma loyihasi sifatida viloyatdagi kichik bozorlar va xususiy do'konlar uchun arzon SaaS xizmatini yo'lga qo'yish maqsadga muvofiq.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -6564,7 +6564,7 @@
       "problem": "An'anaviy qishloq xo'jaligi ta'minot zanjiri juda parchalangan bo'lib, vositachilar ko'pligi sababli shaffof emas va fermerlar o'z mahsulotlari uchun adolatli daromad olisholmaydi. Shuningdek, qog'ozbozlik va hosil sifatini baholashda inson omilining yuqoriligi jarayonni sekinlashtiradi.",
       "customer_discovery": "Asoschilar qishloq xo'jaligi bozorlaridagi ulkan tafovutni va kichik fermerlarning bozorga to'g'ridan-to'g'ri chiqish imkoni yo'qligini kuzatib, ta'minot zanjirini raqamlashtirish zarurligini tushunishgan.",
       "solution": "Kisan Network fermerlarni bevosita xaridorlar bilan bog'laydigan, 100 foiz raqamlashtirilgan va qog'ozsiz ishlaydigan ta'minot platformasidir. Tizim orqali har bir qadam raqamli ravishda nazorat qilinadi va ma'lumotlarga asoslangan holda hosil sifati baholanadi.",
-      "andijan_adaptation": "Mahalliy hududning dehqon va fermer xo'jaliklari uchun ham qishloq xo'jaligi mahsulotlarini xaridorlarga vositachilarsiz yetkazib berish, ularning daromadini oshirish maqsadida shunday raqamli platforma yaratish mumkin. ASTI IT va iqtisodiyot yo'nalishi talabalari Farg'ona vodiysidagi meva-sabzavot yetishtiruvchilar uchun qog'ozsiz logistika va buyurtma tizimini ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy hududning dehqon va fermer xo'jaliklari uchun ham qishloq xo'jaligi mahsulotlarini xaridorlarga vositachilarsiz yetkazib berish, ularning daromadini oshirish maqsadida shunday raqamli platforma yaratish mumkin. ADTI IT va iqtisodiyot yo'nalishi talabalari Farg'ona vodiysidagi meva-sabzavot yetishtiruvchilar uchun qog'ozsiz logistika va buyurtma tizimini ishlab chiqishlari mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -6803,7 +6803,7 @@
       "problem": "Tadbirlar va sport o'yinlari uchun chiptalarni sotishda firibgarlik holatlari va spekulyatsiya (qora bozor) keng tarqalgan. Tashkilotchilar ikkilamchi bozorni nazorat qila olmagani sababli daromaddan ayriladi va haqiqiy muxlislar qimmat narxlarda chipta sotib olishga majbur bo'ladi.",
       "customer_discovery": "Asoschilar Lotin Amerikasidagi yirik konsert va futbol o'yinlariga chipta xarid qilishdagi qiyinchiliklarni, shuningdek, chiptalarni qalbaki tarzda qayta sotish holatlarini shaxsan kuzatib, tashkilotchilar duch keladigan moliyaviy yo'qotishlarni o'rganish natijasida ushbu g'oyaga kelishgan.",
       "solution": "Platforma chiptalarning birlamchi va ikkilamchi bozorlarini to'liq nazorat qiluvchi xavfsiz transaksiya mexanizmini taqdim etadi. Tizim chiptalarning boshqa platformalarda ruxsatsiz qayta sotilishining oldini oladi va faqat haqiqiy muxlislarga adolatli narxda yetib borishini ta'minlaydi.",
-      "andijan_adaptation": "Mahalliy futbol stadionlari, konsert zallari va yirik ko'ngilochar tadbirlar uchun ham shunday raqamli chiptalash tizimini joriy etish mumkin. ASTI IT va iqtisodiyot talabalari o'zbekistonlik tadbirlar tashkilotchilari uchun qalbaki chiptalardan himoyalangan mahalliy mobil ilova va QR-kodli tizim yaratishlari maqsadga muvofiq.",
+      "andijan_adaptation": "Mahalliy futbol stadionlari, konsert zallari va yirik ko'ngilochar tadbirlar uchun ham shunday raqamli chiptalash tizimini joriy etish mumkin. ADTI IT va iqtisodiyot talabalari o'zbekistonlik tadbirlar tashkilotchilari uchun qalbaki chiptalardan himoyalangan mahalliy mobil ilova va QR-kodli tizim yaratishlari maqsadga muvofiq.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -7000,7 +7000,7 @@
       "problem": "Savdo jamoalari har kuni yuzlab sovuq va issiq potensial mijozlarga (leads) qo‘ng‘iroq qilish va elektron xat yuborish kabi bir xil turdagi zerikarli ma'muriy ishlarga juda ko‘p vaqt sarflaydi. Natijada malakali mijozlarni o‘z vaqtida aniqlash va ular bilan bog‘lanish jarayoni sekinlashib, savdo samaradorligi pasayib ketadi.",
       "customer_discovery": "Asoschilar B2B kompaniyalarining savdo bo‘limlari va menejerlari mijozlar bazasini qayta ishlash va CRM tizimiga ma'lumot kiritish kabi qo‘l mehnati talab qiladigan ishlarga ish vaqtining yarmidan ko‘pini sarflashini kuzatishgan. Shu muammoni hal qilish uchun sun'iy intellekt yordamida mijozlar bilan avtomatik muloqot qiluvchi yordamchi yaratish g‘oyasi tug‘ilgan.",
       "solution": "Saleswhale — bu elektron pochta orqali ikki tomonlama muloqot qila oladigan va potensial mijozlarni malakalovchi sun'iy intellektga asoslangan yordamchi. Tizim xaridorlar bilan tabiiy tilda yozishmalar olib boradi, eng so‘nggi ma'lumotlarni CRM ga avtomatik kiritadi va faqatgina xaridga tayyor bo‘lgan malakali mijozlarni hamda uchrashuvlarni savdo menejerlariga yo‘naltiradi.",
-      "andijan_adaptation": "Mahalliy kichik va o‘rta biznes korxonalari, xususan mebelsozlik, to‘qimachilik va xususiy o‘quv markazlari mijozlardan keladigan murojaatlarni boshqarishda qiynalishadi. ASTI talablari mahalliy bozor uchun Telegram bot yoki sun'iy intellektli chat-assistent shaklida shunga o‘xshash CRM integratsiyalashgan savdo yordamchisini ishlab chiqib, Mahalliy hudud tadbirkorlariga arzon va samarali yechim sifatida taqdim etishlari mumkin.",
+      "andijan_adaptation": "Mahalliy kichik va o‘rta biznes korxonalari, xususan mebelsozlik, to‘qimachilik va xususiy o‘quv markazlari mijozlardan keladigan murojaatlarni boshqarishda qiynalishadi. ADTI talablari mahalliy bozor uchun Telegram bot yoki sun'iy intellektli chat-assistent shaklida shunga o‘xshash CRM integratsiyalashgan savdo yordamchisini ishlab chiqib, Mahalliy hudud tadbirkorlariga arzon va samarali yechim sifatida taqdim etishlari mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -7079,7 +7079,7 @@
       "problem": "Rivojlanayotgan hududlarda yangi tashkil etilgan startaplar, kichik korxonalar va frilanserlar uchun qulay joylashgan, barcha zarur infratuzilma bilan ta'minlangan va arzon narxdagi ofis maydonlarini topish qiyin. An'anaviy ofisni ijaraga olish esa yuqori boshlang'ich xarajatlar va uzoq muddatli shartnomalarni talab qiladi.",
       "customer_discovery": "Asoschilar Hindistonda IT va startaplar ekotizimi jadal rivojlanayotgan paytda yosh mutaxassislar va kichik jamoalar uchun alohida jihozlangan ofis yetishmasligini va ular uyda yoki tarqoq holda ishlashga majbur bo'layotganini ko'rib, jamoat bo'lib ishlash konsepsiyasini yaratishga qaror qilishgan.",
       "solution": "Innov8 startapi frilanserlar, startapchilar va tadbirkorlar uchun yuqori darajada jihozlangan, ergonomik va tayyor holdagi shaxsiy hamda umumiy ishchi maydonlarini ijaraga beradi. Bu yerda mijozlar tarmoq qurish, o'zaro tajriba almashish va mahsuldorlikni oshirish uchun qulay sharoit topadilar.",
-      "andijan_adaptation": "Andijon davlat texnika instituti talabalari uchun Mahalliy bozorda yoki talabalar turar joyi yaqinida yosh startapchilar, frilanserlar va kichik IT jamoalari uchun arzon va qulay 'ASTI Kovorking Markazi'ni tashkil etish mumkin. Bu talabalarga o'z loyihalari ustida jamoa bo'lib ishlash va biznes ko'nikmalarini oshirish imkonini beradi.",
+      "andijan_adaptation": "Andijon davlat texnika instituti talabalari uchun Mahalliy bozorda yoki talabalar turar joyi yaqinida yosh startapchilar, frilanserlar va kichik IT jamoalari uchun arzon va qulay 'ADTI Kovorking Markazi'ni tashkil etish mumkin. Bu talabalarga o'z loyihalari ustida jamoa bo'lib ishlash va biznes ko'nikmalarini oshirish imkonini beradi.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -7237,7 +7237,7 @@
       "problem": "Kompaniyalarning savdo vakillari (SDR) potensial mijozlarni qidirish, ularga individual xatlar yozish va aloqaga chiqish kabi ko‘p vaqt oladigan va takrorlanuvchi vazifalarga haddan tashqari ko‘p vaqt sarflashadi. Bu esa savdo bo‘limi xarajatlarini oshiradi va samaradorlikni pasaytiradi.",
       "customer_discovery": "Asoschilar savdo va marketing jamoalari har kuni mijoz topish jarayonida ko‘plab qo‘shimcha resurslar va vaqt yo‘qotishini kuzatishgan hamda ushbu jarayonni to‘liq avtomatlashtirish zarurligini tushunishgan.",
       "solution": "Scribe sun’iy intellektga asoslangan savdo yordamchisi bo‘lib, u eng yaxshi potensial mijozlarni avtomatik ravishda topadi, shaxsiylashtirilgan elektron xatlar yozadi, e’tirozlar bilan ishlaydi va oldindan saralangan mijozlar bilan dars yoki uchrashuvlarni rejalashtiradi.",
-      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi eksportyor korxonalar, to‘qimachilik va mebel sexlari tashqi bozorlarga chiqishda xorijiy mijozlar bilan ingliz yoki rus tillarida tezkor muloqot qilishda qiynalishadi. ASTI talabalari ushbu AI yechimga o‘xshash, mahalliy kichik biznes uchun xorijiy xaridorlarni qidiruvchi va ularga tijorat takliflarini yuboruvchi o‘zbek tilini qo‘llab-quvvatlaydigan mahalliy CRM-bot yaratishlari mumkin.",
+      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi eksportyor korxonalar, to‘qimachilik va mebel sexlari tashqi bozorlarga chiqishda xorijiy mijozlar bilan ingliz yoki rus tillarida tezkor muloqot qilishda qiynalishadi. ADTI talabalari ushbu AI yechimga o‘xshash, mahalliy kichik biznes uchun xorijiy xaridorlarni qidiruvchi va ularga tijorat takliflarini yuboruvchi o‘zbek tilini qo‘llab-quvvatlaydigan mahalliy CRM-bot yaratishlari mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -7995,7 +7995,7 @@
       "problem": "Janubi-Sharqiy Osiyo va rivojlanayotgan bozorlardagi kichik va o'rta bizneslar, shu jumladan kichik do'konlar an'anaviy bank xizmatlaridan foydalanishda katta qiyinchiliklarga duch kelishadi. To'lovlarni qabul qilish, hisob-kitob qilish, kredit olish va inventarni boshqarish jarayonlari juda murakkab va tarqoq holatda edi.",
       "customer_discovery": "Asoschilar Amazon, Grab, Quora va Traveloka kabi yetakchi kompaniyalarda ishlagan davrida kichik tadbirkorlar va chakana savdo nuqtalari kundalik moliyaviy amaliyotlarda duch keladigan to'siqlar va naqd pulsiz iqtisodiyotga o'tishdagi yetishmovchiliklarni o'rganish natijasida ushbu muammoni aniqlashgan.",
       "solution": "FAZZ — bu B2B neobank bo'lib, bizneslarga onlayn to'lovlarni qabul qilish, korporativ hisob raqamlar orqali foizlar topish, pul o'tkazmalari, tezkor kreditlash hamda ombor va xarajatlarni boshqarish kabi qo'shimcha SaaS xizmatlarini yagona super-ilova ichida taqdim etadi.",
-      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi kichik savdo shoxobchalari, do'konlar va xususiy tadbirkorlar uchun mahalliy to'lov agregatorlari, inventar nazorati va tezkor mikro-kreditlash funksiyalarini birlashtirgan, o'zbek tilidagi qulay mobil ilova yaratish mumkin. ASTI iqtisodiyot va IT talabalari bu yechimni vodiydagi savdo bozorlariga tatbiq etib, tadbirkorlarning buxgalteriya va to'lov jarayonlarini raqamlashtirishi mumkin.",
+      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi kichik savdo shoxobchalari, do'konlar va xususiy tadbirkorlar uchun mahalliy to'lov agregatorlari, inventar nazorati va tezkor mikro-kreditlash funksiyalarini birlashtirgan, o'zbek tilidagi qulay mobil ilova yaratish mumkin. ADTI iqtisodiyot va IT talabalari bu yechimni vodiydagi savdo bozorlariga tatbiq etib, tadbirkorlarning buxgalteriya va to'lov jarayonlarini raqamlashtirishi mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -8035,7 +8035,7 @@
       "problem": "Afrika qishloq xo'jaligida iqlim o'zgarishi natijasida haroratning keskin ko'tarilishi fermerlar hosildorligini pasaytirmoqda va oziq-ovqat hamda qishloq xo'jaligi chiqindilari ekologiyaga jiddiy zarar yetkazmoqda.",
       "customer_discovery": "Asoschilar qishloq xo'jaligi mahsulotlarini qayta ishlash jarayonida yuzaga keladigan ko'plab organik chiqindilar va palm yong'og'i qobig'idan oqilona foydalanish mumkinligini payqab, ushbu loyihaga asos solishgan.",
       "solution": "Startap qishloq xo'jaligi chiqindilarini maxsus texnologiya yordamida yuqori sifatli biocharga (Biochar Carbon Removal) aylantiradi. Bu orqali atmosferadagi CO2 gazini yutibgina qolmay, tuproq unumdorligini oshiruvchi tabiiy o'g'it ham yaratiladi.",
-      "andijan_adaptation": "Mahalliy paxta tozalash zavodlari, meva-sabzavot qoldiqlari hamda sholi qobig'i chiqindilaridan piroliz usulida biochar (uglerodli o'g'it) olish texnologiyasini joriy etish mumkin. ASTI kimyo, muhandislik va energetika yo'nalishi talabalari ushbu qurilmaning mahalliy prototipini yaratib, fermerlarga tuproq unumdorligini oshirishda amaliy yordam berishi mumkin.",
+      "andijan_adaptation": "Mahalliy paxta tozalash zavodlari, meva-sabzavot qoldiqlari hamda sholi qobig'i chiqindilaridan piroliz usulida biochar (uglerodli o'g'it) olish texnologiyasini joriy etish mumkin. ADTI kimyo, muhandislik va energetika yo'nalishi talabalari ushbu qurilmaning mahalliy prototipini yaratib, fermerlarga tuproq unumdorligini oshirishda amaliy yordam berishi mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -8152,7 +8152,7 @@
       "problem": "Resurslar cheklangan oilalardagi kichik yoshdagi bolalarning rivojlanishi va maktabga tayyorgarligi yetarli darajada e'tiborga olinmaydi. Ota-onalarning ma'lumot darajasi pastligi yoki vaqti yo'qligi sababli bolalarning ilk ta'lim olish imkoniyatlari cheklanib qoladi.",
       "customer_discovery": "Asoschilar Hindistonda kam ta'minlangan oilalardagi bolalarning ilk rivojlanish bosqichida tengdoshlaridan orqada qolayotganini va ota-onalar uy sharoitida qanday ta'lim berishni bilmasligini kuzatishgan. Muammoni o'rganish jarayonida oddiy smartfonlar orqali ota-onalarga qisqa audio va video darsliklar yetkazish eng yaxshi yo'l ekanini aniqlashgan.",
       "solution": "Dost Education ota-onalar uchun mo'ljallangan mobil platforma bo'lib, ular savodxonlik darajasidan qat'i nazar farzandlariga uyda ilk ta'lim berishlari uchun qisqa audio va video resurslarni taqdim etadi. Texnologiya va foydalanuvchiga yo'naltirilgan dizayn yordamida oilalarning hayot tarzi va bolalarning bilim olish traektoriyasini ijobiy tomonga o'zgartiradi.",
-      "andijan_adaptation": "Mahalliy hudud va tumanlaridagi MTM qamrab olinmagan olis qishloqlardagi yosh oilalar uchun ham shunday ovozli va video maslahatlar beruvchi mahalliy Telegram bot yoki mobil ilova yaratish mumkin. ASTI talabalari IT va menejment yo'nalishlarini birlashtirib, ota-onalar uchun o'zbek tilida qisqa tarbiyaviy va ta'limiy kontentlar bazasini ishlab chiqib joriy etishlari maqsadga muvofiq.",
+      "andijan_adaptation": "Mahalliy hudud va tumanlaridagi MTM qamrab olinmagan olis qishloqlardagi yosh oilalar uchun ham shunday ovozli va video maslahatlar beruvchi mahalliy Telegram bot yoki mobil ilova yaratish mumkin. ADTI talabalari IT va menejment yo'nalishlarini birlashtirib, ota-onalar uchun o'zbek tilida qisqa tarbiyaviy va ta'limiy kontentlar bazasini ishlab chiqib joriy etishlari maqsadga muvofiq.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -8233,7 +8233,7 @@
       "problem": "An’anaviy umumiy ovqatlanish shoxobchalarida oshpazlar yetishmasligi, xodimlar malakasiga qaramlik va taomlar sifatining turlicha bo‘lishi mijozlar va biznes uchun katta muammo tug‘diradi. Shuningdek, yuqori ijara to‘lovlari va restoran ochish xarajatlari kichik tadbirkorlarni cheklaydi.",
       "customer_discovery": "Asoschilar Kuala-Lumpur shahrida yirik shaharlarda ofis xodimlari uchun arzon, tez va sifatli tushlik topish qiyinligini, mavjud oshxonalar esa yuqori xarajatlar sababli narxlarni arzon saqlay olmasligini kuzatishgan.",
       "solution": "Pop Meals oshpazlarsiz ishlaydigan bulutli oshxonalar tarmog‘i va texnologik tezkor ovqatlanish nuqtalarini boshqaradi. Barcha retseptlar avtomatlashtirilgan bo‘lib, maxsus jihozlar va aniq texnologik jarayonlar orqali bir xil sifatdagi taomlar tez tayyorlanadi va mijozlarga yetkazib beriladi.",
-      "andijan_adaptation": "Mahalliy bozorda talabalar turar joylari va yirik savdo majmualari yaqinida kichik formatdagi avtomatlashtirilgan bulutli oshxona tashkil etish mumkin. ASTI oziq-ovqat va mexatronika talabalari hamkorlikda taom tayyorlash jarayonini qisman avtomatlashtiruvchi qurilmalar yaratib, arzon va tezkor 'dark kitchen' tarmog‘ini yo‘lga qo‘yishlari mumkin.",
+      "andijan_adaptation": "Mahalliy bozorda talabalar turar joylari va yirik savdo majmualari yaqinida kichik formatdagi avtomatlashtirilgan bulutli oshxona tashkil etish mumkin. ADTI oziq-ovqat va mexatronika talabalari hamkorlikda taom tayyorlash jarayonini qisman avtomatlashtiruvchi qurilmalar yaratib, arzon va tezkor 'dark kitchen' tarmog‘ini yo‘lga qo‘yishlari mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -8390,7 +8390,7 @@
       "problem": "Hindistondagi bizneslar mijozlardan har oylik obuna, ijara, o'qish to'lovlari yoki kredit qoldiqlarini yig'ishda qog'ozbozlik va qo'lda bajariladigan bank o'tkazmalari sababli katta vaqt hamda mablag' yo'qotishardi. An'anaviy to'lov usullari murakkab va xatolarga moyil edi.",
       "customer_discovery": "Asoschilar Hindistonda moliyaviy xizmatlar va kichik bizneslar o'rtasidagi to'lov jarayonlarining o'ta qog'ozga asoslanganligini kuzatishgan. Ayniqsa, mikro moliya va ta'lim muassasalari muntazam to'lovlarni yig'ishda qiynalayotganini payqab, raqamli yechim yaratishga qaror qilishgan.",
       "solution": "LotusPay mijozlarning bank hisob raqamlaridan to'g'ridan-to'g'ri, qog'ozsiz NACH Debit tizimi orqali avtomatlashtirilgan tarzda takroriy to'lovlarni yig'ish imkonini beradi. Platforma qat'iy yoki o'zgaruvchan miqdordagi summalar, jumladan kredit to'lovlari va o'quv kontraktlarini o'z vaqtida yig'ishni ta'minlaydi.",
-      "andijan_adaptation": "Mahalliy xususiy o'quv markazlari, fitness klublar va kommunal xizmat ko'rsatuvchi tashkilotlar uchun mijozlarning bank kartalaridan avtomatlashtirilgan oylik to'lovlarni (recurrent billing) yechib oluvchi mahalliy fintech ilovasini yaratish mumkin. ASTI iqtisodiyot va IT talabalari bu tizimni Uzcard/Humo API'lari bilan integratsiya qilib, mahalliy tadbirkorlarning vaqtini tejashlari mumkin.",
+      "andijan_adaptation": "Mahalliy xususiy o'quv markazlari, fitness klublar va kommunal xizmat ko'rsatuvchi tashkilotlar uchun mijozlarning bank kartalaridan avtomatlashtirilgan oylik to'lovlarni (recurrent billing) yechib oluvchi mahalliy fintech ilovasini yaratish mumkin. ADTI iqtisodiyot va IT talabalari bu tizimni Uzcard/Humo API'lari bilan integratsiya qilib, mahalliy tadbirkorlarning vaqtini tejashlari mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -8548,7 +8548,7 @@
       "problem": "Shaharlarda ichimlik suvi ta'minotining tartibsizligi, aholining suv kelish vaqti haqida oldindan xabardor emasligi hamda kommunal xizmatlarning tarmoqdagi nosozliklardan o'z vaqtida xabar topa olmasligi katta muammo tug'diradi. Natijada suv isrofgarchiligi va aholining haqli e'tirozlari ko'payadi.",
       "customer_discovery": "Asoschilar Hindistonning Karnataka shtatidagi Hubli-Dharwad tumanida suv ta'minotidagi uzilishlar va aholining qiynalayotganini shaxsan kuzatib, aholi va suv ta'minoti idoralari o'rtasida ishonchli axborot ko'prigi yetishmasligini payqashgan va 2011-yilda sinov loyihasini boshlashgan.",
       "solution": "NextDrop suv taqsimotini yaxshilash uchun ma'lumotlarni yig'adi va algoritmlar hamda vizualizatsiyadan foydalanadi. Shahar aholisiga suv kelishidan bir soat oldin SMS orqali xabar yuboriladi yoki bosim pasayishi haqida ogohlantiriladi, kommunal xizmat muhandislariga esa tizimdagi nosozliklar bo'yicha jonli ma'lumot uzatiladi.",
-      "andijan_adaptation": "Mahalliy hudud shahar suv ta'minoti va tumandagi ko'p qavatli uylar hamda mahallalar uchun suv taqsimotini avtomatlashtiruvchi SMS yoki mobil ilova tizimini yaratish mumkin. ASTI talabasi sifatida IoT datchiklari va mobil platforma yordamida suv quvurlaridagi bosimni nazorat qiluvchi va aholiga vaqtida xabar beruvchi lokal startap loyihasini ishlab chiqish juda qo'l keladi.",
+      "andijan_adaptation": "Mahalliy hudud shahar suv ta'minoti va tumandagi ko'p qavatli uylar hamda mahallalar uchun suv taqsimotini avtomatlashtiruvchi SMS yoki mobil ilova tizimini yaratish mumkin. ADTI talabasi sifatida IoT datchiklari va mobil platforma yordamida suv quvurlaridagi bosimni nazorat qiluvchi va aholiga vaqtida xabar beruvchi lokal startap loyihasini ishlab chiqish juda qo'l keladi.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -8827,7 +8827,7 @@
       "problem": "Kichik va o‘rta biznes egalari o‘zlarining kundalik moliyaviy amaliyotlarini, xarajatlarini boshqarish va xalqaro to‘lovlarni amalga oshirishda bir nechta turli xizmatlardan foydalanishga majbur bo‘lishadi. An’anaviy banklar esa bu jarayonlarni sekin, murakkab va ortiqcha byurokratiya bilan ta’minlaydi, bu esa tadbirkorlarning vaqtini oladi.",
       "customer_discovery": "Asoschilar Janubi-Sharqiy Osiyoda yangi startap ochish jarayonida duch kelgan moliyaviy byurokratiya va an’anaviy bank xizmatlarining eskirganligini o‘z tajribalaridan kelib chiqib payqashgan. Ular bizneslar uchun barcha moliyaviy vositalarni yagona va tezkor platformaga jamlash zarurligini tushunishgan.",
       "solution": "Aspire kompaniyalarga to‘lovlarni amalga oshirish, moliyaviy oqimlarni boshqarish va keshbek ishlash imkonini beruvchi yagona moliya operatsion tizimini taqdim etadi. Platforma neobank imkoniyatlarini buxgalteriya va mukofotlash dasturlari bilan birlashtirib, tadbirkorlarga bitta interfeysda to‘liq nazoratni ta’minlaydi.",
-      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi kichik biznes, xususiy korxonalar va yosh tadbirkorlar uchun ham buxgalteriya, xarajatlar nazorati va raqamli to‘lovlarni birlashtiruvchi mobil ilova yaratish mumkin. ASTI iqtisodiyot va IT yo‘nalishi talabalari mahalliy bozor talablariga mos keladigan, kassa va ombor hisobini yuritish bilan birga onlayn to‘lovlarni qamrab oluvchi arzon mahalliy moliyaviy platforma prototipini ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi kichik biznes, xususiy korxonalar va yosh tadbirkorlar uchun ham buxgalteriya, xarajatlar nazorati va raqamli to‘lovlarni birlashtiruvchi mobil ilova yaratish mumkin. ADTI iqtisodiyot va IT yo‘nalishi talabalari mahalliy bozor talablariga mos keladigan, kassa va ombor hisobini yuritish bilan birga onlayn to‘lovlarni qamrab oluvchi arzon mahalliy moliyaviy platforma prototipini ishlab chiqishlari mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -9105,7 +9105,7 @@
       "problem": "Katta shaharlardagi ko'p qavatli uylar va yirik ofis binolarida yashovchi hamda ishlovchi insonlar kundalik oziq-ovqat mahsulotlari va maishiy xizmatlarni buyurtma qilishda yuqori logistika xarajatlari va vaqt yo'qotishlariga duch kelishadi. An'anaviy kurerlik xizmatlari har bir xonadon uchun alohida yetkazib berishni amalga oshirgani sababli oxirgi mil (last-mile) xarajatlari juda qimmatga tushadi.",
       "customer_discovery": "Asoschilar yirik shaharlardagi odamlar va ofis xodimlari o'zlarining ish joyi yoki yashash binolarida doimiy ravishda mayda xaridlar va xizmatlarga ehtiyoj sezishlarini, lekin har safar alohida buyurtma berish noqulay ekanligini payqashgan. Binolarning o'zini yagona savdo nuqtasiga aylantirish g'oyasi orqali bu muammoni hal qilish mumkinligini tushunishgan.",
       "solution": "Avo turar-joy va tijorat binolari uchun maxsus virtual bozor platformasini yaratadi. Platforma binolardagi barcha buyurtmalarni bitta markazga jamlaydi va binoning boshqaruv operatori bilan hamkorlik qilib, yetkazib berish xarajatlarini keskin kamaytiradi hamda mijozlarni jalb qilish xarajatlarini nolga tenglashtiradi.",
-      "andijan_adaptation": "Mahalliy yangi ko'p qavatli uylar va yirik biznes markazlari uchun shu modelga o'xshash 'Mahalla/Uy-joy bozori' ilovasini yaratish mumkin. ASTI talabalari axborot texnologiyalari va iqtisodiyot yo'nalishlari bilimlarini birlashtirib, Mahalliy har bir yangi qurilgan 16 qavatli uylar yoki Talabalar shaharchasi uchun oziq-ovqat va maishiy xizmatlarni bitta nuqtaga guruhlab yetkazib beruvchi arzon platforma ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy yangi ko'p qavatli uylar va yirik biznes markazlari uchun shu modelga o'xshash 'Mahalla/Uy-joy bozori' ilovasini yaratish mumkin. ADTI talabalari axborot texnologiyalari va iqtisodiyot yo'nalishlari bilimlarini birlashtirib, Mahalliy har bir yangi qurilgan 16 qavatli uylar yoki Talabalar shaharchasi uchun oziq-ovqat va maishiy xizmatlarni bitta nuqtaga guruhlab yetkazib beruvchi arzon platforma ishlab chiqishlari mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -9265,7 +9265,7 @@
       "problem": "Lotin Amerikasi mamlakatlarida kichik va o'rta biznes korxonalari xodimlarning ish haqi hisob-kitobi, soliqlar va kadrlar hisobini yuritishda eskirgan va qog'ozbozlikka asoslangan tizimlardan foydalanishadi. Bu esa ko'p vaqt yo'qotilishiga va inson omili tufayli xatolar kelib chiqishiga sabab bo'ladi.",
       "customer_discovery": "Asoschilar mintaqadagi korxonalarning buxgalteriya va kadrlar bo'limlaridagi kundalik qog'ozbozlik hamda murakkab soliq qonunchiligi tufayli yuzaga keladigan og'riqlarni o'rganish chog'ida ushbu muammoni aniqlashgan.",
       "solution": "Runa – bu zamonaviy, bulutli ish haqi va kadrlar boshqaruvi dasturiy ta'minoti. Kompaniyalar ish haqi, xodimlar vaqti, samaradorlik va hisobotlarni bitta yagona platformada avtomatlashtirilgan tarzda boshqarishlari mumkin.",
-      "andijan_adaptation": "Mahalliy kichik korxonalar, xususiy bog'chalar va o'quv markazlari uchun ham xodimlarning ish haqi, davomat va soliq hisob-kitoblarini yurituvchi mahalliy bulutli ilova yaratish mumkin. ASTI IT va iqtisodiyot talabalari ushbu tizimni Mahalliy hudud sharoitiga moslashtirib, mahalliy korxonalarga arzon B2B xizmat sifatida taklif etishlari mumkin.",
+      "andijan_adaptation": "Mahalliy kichik korxonalar, xususiy bog'chalar va o'quv markazlari uchun ham xodimlarning ish haqi, davomat va soliq hisob-kitoblarini yurituvchi mahalliy bulutli ilova yaratish mumkin. ADTI IT va iqtisodiyot talabalari ushbu tizimni Mahalliy hudud sharoitiga moslashtirib, mahalliy korxonalarga arzon B2B xizmat sifatida taklif etishlari mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -9503,7 +9503,7 @@
       "problem": "Indoneziyaning kichik shahar va qishloqlarida kundalik iste'mol tovarlarini yetkazib berish juda qimmatga tushadi va an'anaviy logistika tarmog'i yaxshi rivojlanmagan. Hududlardagi aholi poytaxtdagi ulgurji narxlardan foydalana olmaydi va vositachilar sababli tovarlar qimmat sotib olinadi.",
       "customer_discovery": "Asoschilar kichik shaharlardagi aholi shaharliklardan ko'ra kundalik ehtiyoj mollari uchun ko'proq pul sarflayotganini kuzatishgan. Mahalliy do'konlar va jamoa yetakchilarining o'z jamoatchiligiga tovar sotishga bo'lgan ehtiyojini o'rganib chiqib, ushbu ijtimoiy savdo modelini yaratishgan.",
       "solution": "Super ilovasi jamoa yetakchilarini o'z hududlarida chakana sotuvchilarga aylantiradi. Texnologiya orqali eng yaxshi ulgurji narxlarni topishga yordam beradi, eng past narxdagi logistika tarmog'ini shakllantiradi va jamoaviy xarid jarayonini osonlashtiradi.",
-      "andijan_adaptation": "Mahalliy hududning chekka qishloqlari va tumanlarida (masalan, Paxtaobod, Asaka yoki Marhamat) mahalla faollari yoki kichik do'kon egalarini yagona ilova orqali bog'lab, shahar bozoridagi ulgurji narxlarda kundalik mahsulotlarni jamoaviy xarid qilish va arzon logistika tarmog'ini yaratish uchun ASTI logistika va IT talabalari ushbu platformaning lokal versiyasini ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy hududning chekka qishloqlari va tumanlarida (masalan, Paxtaobod, Asaka yoki Marhamat) mahalla faollari yoki kichik do'kon egalarini yagona ilova orqali bog'lab, shahar bozoridagi ulgurji narxlarda kundalik mahsulotlarni jamoaviy xarid qilish va arzon logistika tarmog'ini yaratish uchun ADTI logistika va IT talabalari ushbu platformaning lokal versiyasini ishlab chiqishlari mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -9782,7 +9782,7 @@
       "problem": "Afrikada aholining katta qismi bank xizmatlaridan foydalana olmaydi va an'anaviy pul o'tkazmalari uchun juda yuqori komissiya to'lovlari olinadi. Bu esa kichik biznes va oddiy fuqarolar uchun kundalik moliyaviy amaliyotlarni og'irlashtiradi.",
       "customer_discovery": "Asoschilar rivojlanayotgan bozorlarda bank xizmatlari qimmatligi va ko'pchilik rasmiy bank hisobiga ega emasligini kuzatib, oddiy smartfonlar orqali amalga oshiriladigan arzon raqamli hamyon zarurligini tushunishgan.",
       "solution": "Wave foydalanuvchilarga juda past komissiyalar evaziga pul o'tkazish, to'lovlarni amalga oshirish va mablag'larni saqlash imkonini beruvchi mobil ilova va agentlar tarmog'ini taqdim etadi. Tizim sodda interfeys va yuqori xavfsizlik protokollariga asoslangan.",
-      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi bozorlar hamda kichik savdo nuqtalari uchun naqd pulsiz hisob-kitoblarni yanada soddalashtiruvchi, QR-kod va past komissiyali mahalliy to'lov ilovasini yaratish mumkin. Buni ASTI Iqtisodiyot va IT yo'nalishi talabalari mintaqaviy kichik biznes uchun amaliy loyiha sifatida ishlab chiqishlari maqsadga muvofiq.",
+      "andijan_adaptation": "Mahalliy hudud va Farg‘ona vodiysidagi bozorlar hamda kichik savdo nuqtalari uchun naqd pulsiz hisob-kitoblarni yanada soddalashtiruvchi, QR-kod va past komissiyali mahalliy to'lov ilovasini yaratish mumkin. Buni ADTI Iqtisodiyot va IT yo'nalishi talabalari mintaqaviy kichik biznes uchun amaliy loyiha sifatida ishlab chiqishlari maqsadga muvofiq.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -9903,7 +9903,7 @@
       "problem": "Rivojlanayotgan mamlakatlardagi kichik fermerlar o'z ekinlarini yetishtirish uchun yetarli moliyaviy resurslarga, sifatli urug'larga va xomashyolarga ega emas. Shuningdek, ular o'z mahsulotlarini adolatli narxlarda sotish uchun qulay bozorlar va agrotexnik maslahatlarga ulanishda katta qiyinchiliklarga duch kelishadi.",
       "customer_discovery": "Asoschilar Nigeriyaning qishloq hududlarini o'rganish davomida millionlab fermerlar bank xizmatlaridan foydalana olmasligi va hosilni sotishda vositachilar sababli katta zarar ko'rayotganini o'z ko'zlari bilan ko'rib, ushbu muammoni hal qilishga qaror qilishgan.",
       "solution": "Thrive Agric raqamli bozor va moliyaviy platforma yaratib, qishloq fermerlariga qulay kreditlar olish, qishloq xo'jaligi resurslarini sotib olish va hosilni mahalliy hamda xalqaro bozorlarda sotish imkonini beradi. Platforma orqali fermerlar zamonaviy agrotexnik maslahatlar va tahliliy ma'lumotlarga ega bo'lishadi.",
-      "andijan_adaptation": "Mahalliy dehqonlar va fermer xo'jaliklari uchun ham aynan shunday mobil ilova yaratish mumkin. ASTI talabalari IT va iqtisodiyot yo'nalishlarini birlashtirgan holda, Mahalliy paxta, g'alla va sabzavot yetishtiruvchilarga mikro-kreditlar olish, mineral o'g'itlar va urug'larni onlayn buyurtma qilish hamda hosilni to'g'ridan-to'g'ri xaridorlarga sotish imkonini beruvchi mahalliy 'AgroFin' platformasini ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy dehqonlar va fermer xo'jaliklari uchun ham aynan shunday mobil ilova yaratish mumkin. ADTI talabalari IT va iqtisodiyot yo'nalishlarini birlashtirgan holda, Mahalliy paxta, g'alla va sabzavot yetishtiruvchilarga mikro-kreditlar olish, mineral o'g'itlar va urug'larni onlayn buyurtma qilish hamda hosilni to'g'ridan-to'g'ri xaridorlarga sotish imkonini beruvchi mahalliy 'AgroFin' platformasini ishlab chiqishlari mumkin.",
       "source": {
         "type": "web",
         "name": "Y Combinator Emerging",
@@ -10426,7 +10426,7 @@
       "problem": "Fizik sun'iy intellekt va robototexnika tizimlarini o'qitish uchun real zavod hamda omborxonalardagi inson harakatlari aks etgan sifatli va yirik ma'lumotlar bazasi yetishmaydi. Mavjud ma'lumotlar sun'iy ravishda yaratilgan bo'lib, haqiqiy ishlab chiqarish muhitidagi murakkabliklarni to'liq qamrab olmaydi.",
       "customer_discovery": "Asoschilar robototexnika kompaniyalari o'z mahsulotlarini real dunyo sharoitiga moslashtirishda ma'lumot yetishmovchiligidan qiynalayotganini kuzatishdi. Zavod va omborxonalarda ishchilarning kundalik faoliyatini yozib olish orqali bu muammoni hal qilish mumkinligini tushunib yetishdi.",
       "solution": "Boshga taqiladigan yengil kameralar (wedge) yordamida zavod va omborxonalardagi inson mehnatini real vaqt rejimida yozib oladi. Ushbu olingan videolavhalarni qayta ishlab, robototexnika kompaniyalari uchun tayyor sun'iy intellekt o'quv ma'lumotlar bazasiga aylantirib beradi.",
-      "andijan_adaptation": "Mahalliy hudud mashinasozlik zavodlari va yirik omborlaridagi ishchilarning harakatlarini o'rganish orqali mahalliy korxonalar uchun ham shunday ma'lumotlar yig'ish tizimini yaratish mumkin. ASTI talabalari mexatronika va sun'iy intellekt yo'nalishlarida kichik boshga taqiladigan kamera prototipini yasab, Mahalliy hudud avtozavodi yoki to'qimachilik korxonalarida sinovdan o'tkazishlari mumkin.",
+      "andijan_adaptation": "Mahalliy hudud mashinasozlik zavodlari va yirik omborlaridagi ishchilarning harakatlarini o'rganish orqali mahalliy korxonalar uchun ham shunday ma'lumotlar yig'ish tizimini yaratish mumkin. ADTI talabalari mexatronika va sun'iy intellekt yo'nalishlarida kichik boshga taqiladigan kamera prototipini yasab, Mahalliy hudud avtozavodi yoki to'qimachilik korxonalarida sinovdan o'tkazishlari mumkin.",
       "source": {
         "type": "telegram",
         "name": "Startup Beaker",
@@ -10782,7 +10782,7 @@
       "problem": "Yakkakurash tadbirkorlar va frilanserlar o'zlarining buxgalteriya, soliq, ish haqi va sug'urta kabi moliyaviy jarayonlarini alohida dasturlar orqali yuritishda qiynalishadi. Bu esa ortiqcha vaqt yo'qotishga va soliq hisob-kitoblarida qimmatbaho xatolarga olib keladi.",
       "customer_discovery": "Asoschilar AQSh bozorida millionlab frilanserlar va yakkakurash tadbirkorlar biznesni yuritishda an'anaviy buxgalteriya xizmatlariga juda ko'p pul va vaqt sarflayotganini tahlil qilishgan va yagona to'liq sikldagi platformaga ehtiyoj borligini ko'rishgan.",
       "solution": "Collective — bu soliqlar, buxgalteriya, ish haqi va sug'urtani yagona ekotizimga birlashtirgan sun'iy intellektga asoslangan moliyaviy operatsion tizim. Platforma foydalanuvchilarning moliyaviy amaliyotlarini avtomatlashtirib, ularga soliqni optimallashtirish va xarajatlarni qisqartirishga yordam beradi.",
-      "andijan_adaptation": "Mahalliy o'zini o'zi band qilgan fuqarolar, xususiy hunarmandlar va kichik onlayn xizmat ko'rsatuvchi tadbirkorlar uchun soliq hisobotlari, elektron kvitansiyalar va daromad-xarajatlarni avtomatik hisoblab beruvchi mobil ilova yaratish. ASTI dasturlash va iqtisodiyot talabalari buni mahalliy soliq qo'mitasi API'lari bilan integratsiya qilgan holda arzon yechim sifatida ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy o'zini o'zi band qilgan fuqarolar, xususiy hunarmandlar va kichik onlayn xizmat ko'rsatuvchi tadbirkorlar uchun soliq hisobotlari, elektron kvitansiyalar va daromad-xarajatlarni avtomatik hisoblab beruvchi mobil ilova yaratish. ADTI dasturlash va iqtisodiyot talabalari buni mahalliy soliq qo'mitasi API'lari bilan integratsiya qilgan holda arzon yechim sifatida ishlab chiqishlari mumkin.",
       "source": {
         "type": "telegram",
         "name": "Startup Beaker",
@@ -10821,7 +10821,7 @@
       "problem": "Sun'iy intellekt agentlari va dasturchilar tomonidan yoziladigan kodlar hajmining keskin oshishi shaxsiy kalitlar, parollar va maxfiy ma'lumotlar sizib chiqish xavfini bir necha barobar oshirgan. Hujumchilar ko'pincha tizimga kirish uchun aynan shunday himoyalanmagan ma'lumotlarni nishonga oladi va inson nazoratsiz ishlaydigan AI agentlari xavfsizlikni zaiflashtiradi.",
       "customer_discovery": "Asoschilar zamonaviy dasturiy ta'minot yaratish jarayonida maxfiy kalitlarni (API keys, passwords) xavfsiz saqlash va jamoa bo'lib ularni boshqarish qanchalik qiyin va qo'lda bajariladigan jarayon ekanligini o'z tajribalaridan kelib chiqib aniqlashgan.",
       "solution": "Infisical — bu ishlab chiquvchilarga maxfiy ma'lumotlar, SSL sertifikatlar va imtiyozli kirish huquqlarini bitta yagona ochiq kodli platformada xavfsiz boshqarish imkonini beruvchi tizim. Platforma AI agentlarining ishlab chiqarish muhitiga xavfsiz ulanishini ta'minlovchi Maxfiy Agent Vault funksiyasini taqdim etadi.",
-      "andijan_adaptation": "ASTI talabalari Mahalliy IT-park rezidentlari va mahalliy korxonalar uchun serverlar, ma'lumotlar bazalari hamda talaba loyihalaridagi maxfiy kalitlarni o'g'irlanishidan saqlaydigan lokal ma'lumotlarni shifrlash va boshqarish xizmatini (lokal Infisical analogini) ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "ADTI talabalari Mahalliy IT-park rezidentlari va mahalliy korxonalar uchun serverlar, ma'lumotlar bazalari hamda talaba loyihalaridagi maxfiy kalitlarni o'g'irlanishidan saqlaydigan lokal ma'lumotlarni shifrlash va boshqarish xizmatini (lokal Infisical analogini) ishlab chiqishlari mumkin.",
       "source": {
         "type": "telegram",
         "name": "Startup Beaker",
@@ -10900,7 +10900,7 @@
       "problem": "Zamonaviy sun'iy intellekt klasterlari va ma'lumotlar markazlarida minglab GPU'larni bir-biriga bog'lashda an'anaviy elektr simlari va konvertatsiyalar katta quvvat sarflaydi hamda tezlikni cheklaydi.",
       "customer_discovery": "Asoschilar Oksford universiteti fotonika laboratoriyalaridagi uzoq yillik tadqiqotlar va McKinsey tahlillari asosida ma'lumotlar markazlarining energiyani tejashga bo'lgan o'tkir ehtiyojini payqashgan.",
       "solution": "Ma'lumotlarni elektr signaliga o'girmasdan, to'g'ridan-to'g'ri yorug'lik yordamida tezkor uzatuvchi 64 portli to'liq optik kommutator (circuit switch) tizimini taqdim etadi.",
-      "andijan_adaptation": "ASTI talabasi va yosh muhandislari Mahalliy yirik sanoat korxonalari yoki ma'lumot uzatish tarmoqlari uchun kichik hajmdagi optik signal taqsimlash va tezkor boshqarish moslamalarining lokal prototipini yaratishlari mumkin.",
+      "andijan_adaptation": "ADTI talabasi va yosh muhandislari Mahalliy yirik sanoat korxonalari yoki ma'lumot uzatish tarmoqlari uchun kichik hajmdagi optik signal taqsimlash va tezkor boshqarish moslamalarining lokal prototipini yaratishlari mumkin.",
       "source": {
         "type": "telegram",
         "name": "Startup Beaker",
@@ -10940,7 +10940,7 @@
       "problem": "Sanoat korxonalarida robotlar faqat oldindan yozilgan qat'iy dasturlar asosida harakat qiladi va kutilmagan vaziyatlarda qaror qabul qila olmaydi. Zavodlardagi murakkab muhit va o'zgaruvchan sharoitlar an'anaviy robotlarning samaradorligini keskin pasaytiradi.",
       "customer_discovery": "Boston Dynamics 15 yildan ortiq vaqt davomida mukammal robototexnika apparat qismini yaratdi, ammo ularga haqiqiy mantiqiy fikrlash yetishmas edi. Google DeepMind esa vizual-til modellari ustida olib borgan tadqiqotlarini jismoniy robotlar bilan birlashtirish zaruriyatini tushundi va hamkorlikni boshladi.",
       "solution": "Boston Dynamics apparat ta'minoti Google DeepMind'ning Gemini Robotics ko'p modalli sun'iy intellekt modeli bilan uyg'unlashtirildi. Bu robotlarga atrof-muhitni tushunish, mantiqiy xulosa chiqarish va sanoat sharoitida moslashuvchan qarorlar qabul qilish imkonini beradi.",
-      "andijan_adaptation": "Mahalliy hudud mashinasozlik zavodlari va avtomobilsozlik korxonalarida oddiy sensorli va arzon mikrokontrollerlarga asoslangan (ESP32, Raspberry Pi) kichik tashish robotlari yoki vizual nazorat tizimlarini yaratish mumkin. ASTI talabalari mexatronika va dasturlash bilimlarini birlashtirib, mahalliy zavodlar uchun detallarni saralovchi arzon avtomatlashgan qurilmalar prototipini ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy hudud mashinasozlik zavodlari va avtomobilsozlik korxonalarida oddiy sensorli va arzon mikrokontrollerlarga asoslangan (ESP32, Raspberry Pi) kichik tashish robotlari yoki vizual nazorat tizimlarini yaratish mumkin. ADTI talabalari mexatronika va dasturlash bilimlarini birlashtirib, mahalliy zavodlar uchun detallarni saralovchi arzon avtomatlashgan qurilmalar prototipini ishlab chiqishlari mumkin.",
       "source": {
         "type": "telegram",
         "name": "Startup Beaker",
@@ -10980,7 +10980,7 @@
       "problem": "Yillik 98 trillion dollarlik B2B to‘lovlari qo‘lda tasdiqlash jarayonlari tufayli har safar 8 kundan ortiq muddatga cho‘zilib ketadi. Korxonalar o‘rtasidagi moliyaviy hisob-kitoblar va byurokratiya biznes tezligini sezilarli darajada sekinlashtiradi.",
       "customer_discovery": "Asoschilar Madridda boshqa startaplar ustida ishlayotgan paytda tanishishgan va yillar davomidagi do‘stlik natijasida sun'iy intellekt imkoniyatlarini tahlil qilishgan. Ular ichki AI agentlari insonlarning elektron pochta javoblarini kutib kunlab vaqt yo‘qotishini amaliyotda ko‘rib, ushbu loyihaga asos solishgan.",
       "solution": "Causa Prima xaridor va ta'minotchi kompaniyalarning sun'iy intellekt agentlariga to‘lovlar bo‘yicha to‘g‘ridan-to‘g‘ri va avtomatlashtirilgan tarzda o‘zaro muzokara o‘tkazish imkonini beradi. Bu esa moliyaviy operatsiyalarni inson aralashuvisiz, tezkor va xatosiz bajarishni ta'minlaydi.",
-      "andijan_adaptation": "Mahalliy to‘qimachilik korxonalari va xom ashyo yetkazib beruvchilar o‘rtasidagi shartnomaviy hisob-kitoblar va elektron fakturalarni tezlashtirish uchun kichik lokal AI agent tizimini yaratish mumkin. ASTI talabalari ushbu yechimni mahalliy kichik biznes uchun soddalashtirilgan tarzda joriy etishlari mumkin.",
+      "andijan_adaptation": "Mahalliy to‘qimachilik korxonalari va xom ashyo yetkazib beruvchilar o‘rtasidagi shartnomaviy hisob-kitoblar va elektron fakturalarni tezlashtirish uchun kichik lokal AI agent tizimini yaratish mumkin. ADTI talabalari ushbu yechimni mahalliy kichik biznes uchun soddalashtirilgan tarzda joriy etishlari mumkin.",
       "source": {
         "type": "telegram",
         "name": "Startup Beaker",
@@ -11452,7 +11452,7 @@
       "problem": "Agentik sun'iy intellekt tizimlari o'nlab model chaqiruvlarini zanjirsimon bajaradi. Har bir bosqich turlicha apparat ta'minotini talab qiladi va hech qanday yagona chip ularning barchasini birdek samarali bajara olmaydi.",
       "customer_discovery": "Asoschilar zamonaviy sun'iy intellekt modellarini o'qitish va ishlatish jarayonida energiya sarfi yuqori va tezlik cheklanganligini kuzatib, ushbu muammoni hal qilishga qaror qilishgan.",
       "solution": "Gimlet Labs dasturiy ta'minoti har bir ish yukini eng maqbul apparatga yo'naltiradi, bu esa o'sha quvvat sarfida 3-10 barobar tezroq ishlashni ta'minlaydi.",
-      "andijan_adaptation": "ASTI talabalari Mahalliy hudud sharoitida lokal serverlar va korxonalar uchun sun'iy intellekt modellari ishini optimallashtiruvchi, energiya tejamkor dasturiy ta'minot arxitekturasini ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "ADTI talabalari Mahalliy hudud sharoitida lokal serverlar va korxonalar uchun sun'iy intellekt modellari ishini optimallashtiruvchi, energiya tejamkor dasturiy ta'minot arxitekturasini ishlab chiqishlari mumkin.",
       "source": {
         "type": "telegram",
         "name": "Startup Beaker",
@@ -11491,7 +11491,7 @@
       "problem": "Ko'plab umumiy ovqatlanish shoxobchalari va kichik kafelar buyurtmalarni qabul qilish, mijozlarga xizmat ko'rsatish va ichki jarayonlarni raqamlashtirishda zamonaviy hamda arzon dasturiy ta'minot yetishmasligidan aziyat chekadi. Mavjud xorijiy yechimlar esa ko'pincha qimmat va mahalliy bozor talablariga moslashmagan.",
       "customer_discovery": "Asoschilar hududdagi umumiy ovqatlanish shoxobchalari faoliyatini o'rganib, kafelar egalari buyurtmalarni qog'ozda yuritish va qo'ng'iroqlar orqali boshqarishda ko'plab vaqt va mijoz yo'qotayotganini kuzatishgan hamda shaxsiy tajribadan kelib chiqib ushbu xizmatni yaratishgan.",
       "solution": "BIAR platformasi kafelar va restoranlarga mijozlar uchun raqamli menyu, buyurtma rasmiylashtirish va xizmatlarni yagona tizimda boshqarish imkonini beradi. Tizimda foydalanuvchilarga qulaylik yaratish maqsadida milliy folklor qahramoni Ýartygulak obrazidan yordamchi sifatida foydalaniladi.",
-      "andijan_adaptation": "Mahalliy ko'plab kichik kafe va choyxonalar uchun shu kabi arzon va qulay veb-ilovaga asoslangan buyurtma tizimini ishlab chiqish mumkin. ASTI dasturlash va iqtisodiyot yo'nalishi talabalari hamkorlikda Mahalliy bozorning umumiy ovqatlanish shoxobchalari uchun qulay QR-menyu va buyurtmani boshqarish platformasini yaratib, joriy etishlari maqsadga muvofiq.",
+      "andijan_adaptation": "Mahalliy ko'plab kichik kafe va choyxonalar uchun shu kabi arzon va qulay veb-ilovaga asoslangan buyurtma tizimini ishlab chiqish mumkin. ADTI dasturlash va iqtisodiyot yo'nalishi talabalari hamkorlikda Mahalliy bozorning umumiy ovqatlanish shoxobchalari uchun qulay QR-menyu va buyurtmani boshqarish platformasini yaratib, joriy etishlari maqsadga muvofiq.",
       "source": {
         "type": "telegram",
         "name": "The Tech",
@@ -11571,7 +11571,7 @@
       "problem": "An'anaviy dizayn jarayonlari ko'p vaqt talab qiladi va marketing hamda biznes uchun unikal, sifatli vektorli va rastrli tasvirlarni tezda yaratish qimmatga tushadi. Mavjud yirik AI modellar har doim ham dizaynerlarning aniq talablari va brend uslubiga mos kelavermaydi.",
       "customer_discovery": "Asoschisi Anna Veronika Yandeksda muhandis bo'lib ishlagan davrida dizaynerlar duch keladigan kundalik vizual kontent yaratishdagi qiyinchiliklarni ko'rgan va o'zining mustaqil sun'iy intellekt modellarini yaratish g'oyasini ilgari surgan.",
       "solution": "Recraft o'zining xususiy sun'iy intellekt modellarini yaratish orqali foydalanuvchilarga vektorli tasvirlar, ikonkalar va 3D grafikalarni aniq brend uslubida generatsiya qilish imkonini beruvchi professional vositalarni taqdim etadi.",
-      "andijan_adaptation": "ASTI IT va dizayn yo'nalishi talabalari Mahalliy kichik biznes va hunarmandlarga milliy naqshlar, Atlas va Adras elementlarini o'z ichiga olgan zamonaviy brend dizaynlari va logotiplarni tezda tayyorlab berish uchun shu kabi generativ AI vositalarini mahalliy darajada joriy etishlari mumkin.",
+      "andijan_adaptation": "ADTI IT va dizayn yo'nalishi talabalari Mahalliy kichik biznes va hunarmandlarga milliy naqshlar, Atlas va Adras elementlarini o'z ichiga olgan zamonaviy brend dizaynlari va logotiplarni tezda tayyorlab berish uchun shu kabi generativ AI vositalarini mahalliy darajada joriy etishlari mumkin.",
       "source": {
         "type": "telegram",
         "name": "The Tech",
@@ -11650,7 +11650,7 @@
       "problem": "Bugungi kunda marketing agentliklari va korporatsiyalar sifatli, tezkor va arzon reklama kontentini yaratishda vaqt hamda katta moliyaviy resurslarni yo'qotmoqda. An'anaviy usulda video va tasvirlarni tayyorlash uzoq muddat talab qiladi va masshtablash qiyin.",
       "customer_discovery": "Asoschilar Aleks Mashrabov va Erzat Dulat raqamli marketing va kontent yaratish bozoridagi yuqori xarajatlar hamda jarayonlarning sekinligini tahlil qilib, generativ sun'iy intellekt orqali bu muammoni hal qilish mumkinligini aniqlashdi.",
       "solution": "Higgsfield foydalanuvchilarga sun'iy intellekt vositalari yordamida tezkor va sifatli video hamda tasvirlarni generatsiya qilish, tahrirlash hamda reklama kampaniyalarini sinovdan o'tkazish imkonini beruvchi platformani taqdim etadi.",
-      "andijan_adaptation": "ASTI talabalari Mahalliy kichik biznes va mahalliy kiyim-kechak brendlari uchun sun'iy intellekt asosida mahsulot reklama videolari va posterlarini avtomatik yaratib beruvchi lokal mini-platforma ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "ADTI talabalari Mahalliy kichik biznes va mahalliy kiyim-kechak brendlari uchun sun'iy intellekt asosida mahsulot reklama videolari va posterlarini avtomatik yaratib beruvchi lokal mini-platforma ishlab chiqishlari mumkin.",
       "source": {
         "type": "telegram",
         "name": "Stanbase 🦄",
@@ -11769,7 +11769,7 @@
       "problem": "Ko'plab zavod va fabrikalarda ishlab chiqarish jarayonlari eskirgan, xavfli hamda inson omiliga bog'liq bo'lib, ular monoton va og'ir vazifalarni bajarishda samaradorlikni pasaytiradi. Mavjud xorijiy sanoat robotlari esa mahalliy korxonalar uchun juda qimmat va ularni sozlash murakkab.",
       "customer_discovery": "Asoschilar sanoat korxonalaridagi texnologik jarayonlarni o'rganish davomida zavodlarda qo'l mehnati ko'p ishlatilishini va ishchilar uchun xavfli hududlar mavjudligini kuzatishgan. Shuningdek, mavjud avtomatlashtirish tizimlarining moslashuvchan emasligi ularni ushbu yechimni yaratishga undagan.",
       "solution": "Defex Robotics ishlab chiqarish korxonalari uchun o'z-o'zini o'rganuvchi va muhitga moslashuvchi intellektual sanoat robotlarini taqdim etadi. Ushbu robotlar zavod ichidagi maxsus vazifalarni avtomatlashtirib, xavfsizlikni oshiradi va ishlab chiqarish tezligini optimallashtiradi.",
-      "andijan_adaptation": "Mahalliy hudud mashinasozlik va yengil sanoat korxonalari, xususan 'UzAuto Motors' zavodi hamda mahalliy ehtiyot qismlar ishlab chiqaruvchi kichik sexlar uchun arzon va sodda manipulyator robotlarni yaratish mumkin. ASTI mexatronika va robototexnika talabalari ushbu g'oyani mahalliy zavodlar ehtiyojiga moslab, konveyer liniyalari uchun qismlarni saralovchi arzon lokal prototiplarini ishlab chiqishlari mumkin.",
+      "andijan_adaptation": "Mahalliy hudud mashinasozlik va yengil sanoat korxonalari, xususan 'UzAuto Motors' zavodi hamda mahalliy ehtiyot qismlar ishlab chiqaruvchi kichik sexlar uchun arzon va sodda manipulyator robotlarni yaratish mumkin. ADTI mexatronika va robototexnika talabalari ushbu g'oyani mahalliy zavodlar ehtiyojiga moslab, konveyer liniyalari uchun qismlarni saralovchi arzon lokal prototiplarini ishlab chiqishlari mumkin.",
       "source": {
         "type": "telegram",
         "name": "Stanbase 🦄",
@@ -12665,7 +12665,7 @@
       "problem": "O‘zbekistonda 16 yoshgacha bo‘lgan 12 milliondan ortiq bola bor, lekin ularning kuchli tomonlari, qiziqishlari va rivojlanish progressini kuzatadigan yagona shaxsiy tizim yo‘q.",
       "customer_discovery": "Asoschi Temur Erkinov ota-onalar va maktab o‘quvchilari bilan suhbatlashib, kasb va to‘garak tanlash ko‘pincha tasodifga qolayotganini aniqlagan.",
       "solution": "O‘quvchining qobiliyat va qiziqishlarini aniqlovchi diagnostika, progress treker va shaxsiy tavsiyalar beruvchi yagona ta’lim platformasi.",
-      "andijan_adaptation": "Maktab bitiruvchilari uchun ularning matematika, fizika yoki chizmachilik qobiliyatiga qarab ASTI ning 8 ta muhandislik klasteridan mos yo‘nalishni tavsiya qiluvchi kasbga yo‘naltirish testi yaratish mumkin.",
+      "andijan_adaptation": "Maktab bitiruvchilari uchun ularning matematika, fizika yoki chizmachilik qobiliyatiga qarab ADTI ning 8 ta muhandislik klasteridan mos yo‘nalishni tavsiya qiluvchi kasbga yo‘naltirish testi yaratish mumkin.",
       "source": {
         "type": "web",
         "name": "UzCombinator.uz",

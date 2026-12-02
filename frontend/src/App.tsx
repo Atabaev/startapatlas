@@ -351,11 +351,10 @@ export function App() {
       </main>
 
       <footer className="no-print border-t border-slate-200 bg-white py-4 mt-8">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex items-center justify-center sm:justify-between text-xs text-slate-500">
           <span>
-            ASTI Startap Ensiklopediyasi • Andijon davlat texnika instituti Startap klubi
+            ADTI Startap Atlas • Andijon davlat texnika instituti Startaplar klubi
           </span>
-          <span>100% statik GitHub Pages • Server talab qilmaydi</span>
         </div>
       </footer>
 

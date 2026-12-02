@@ -224,11 +224,11 @@ export function StartupModal({
             </div>
           </div>
 
-          {/* ASTI unified directions */}
+          {/* ADTI unified directions */}
           <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-3">
             <div className="flex items-center gap-2 text-sm font-bold text-slate-900">
               <GraduationCap className="h-4 w-4 text-indigo-600" />
-              <span>Mos keladigan ASTI yo‘nalishlari</span>
+              <span>Mos keladigan ADTI yo‘nalishlari</span>
             </div>
 
             {specialties.length > 0 && (

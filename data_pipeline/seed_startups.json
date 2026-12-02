@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "ASTI Startap Ensiklopediyasi",
-    "institution": "Andijon davlat texnika instituti (ASTI) Startap klubi",
+    "title": "ADTI Startap Atlas",
+    "institution": "Andijon davlat texnika instituti (ADTI) Startaplar klubi",
     "version": "1.0.0",
     "updated_at": "2026-12-02",
     "total_count": 30
@@ -44,7 +44,7 @@
       "andijan_adaptation": "Mahalliy shahar va tumanlar (Asaka, Shahrixon, Xo‘jaobod) o‘rtasidagi qatnovlarda «Damas» va yo‘nalishsiz taksilar uchun Telegram-bot yoki yengil ilova orqali oldindan o‘rin band qilish va yuk (posilka) yetkazish tizimini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://mytaxi.uz"
       },
       "added_at": "2026-12-02"
@@ -86,7 +86,7 @@
       "andijan_adaptation": "Mahalliy bozorning «Jaxon bozori», «Eski shahar» va tuman savdo do‘konlari hamda avtomobil ehtiyot qismlari do‘konlari uchun o‘lcham/model (masalan, Damas/Cobalt ehtiyot qismlari katalogi) bo‘yicha moslashtirilgan, internet uzilganda ham oflayn ishlaydigan kassa-ombor moduli yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://billz.io"
       },
       "added_at": "2026-12-02"
@@ -127,7 +127,7 @@
       "andijan_adaptation": "Mahalliy tekstil sexlari va fermer xo‘jaliklari uchun buxgalteriyasi yo‘q kichik tadbirkorlarga Telegram-bot orqali ovozli yoki rasm (chek/yuk xati) asosida tayyor elektron faktura va soliq hisoboti tayyorlab beradigan yordamchi servis yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://didox.uz"
       },
       "added_at": "2026-12-02"
@@ -169,7 +169,7 @@
       "andijan_adaptation": "Mahalliy yoshlar va hunarmandlar uchun dastgoh, tikuv mashinasi yoki kompyuter xaridini kafolatli B2B-nasiya asosida moliyalashtirish hamda mahalliy kooperativlar uchun shaffof ulushdorlik platformasini ishlab chiqish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://iman.uz"
       },
       "added_at": "2026-12-02"
@@ -212,7 +212,7 @@
       "andijan_adaptation": "Mahalliy to‘qimachilik fabrikalari va avtobutlovchi korxonalarda nafaqat davomat, balki xodimning xavfsizlik kaskasi/maxsus kiyimini kiyganligini (PPE nazorati) oddiy IP-kamera va kompyuter ko‘rishi (CV) orqali tekshiruvchi modul qo‘shish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://workly.io"
       },
       "added_at": "2026-12-02"
@@ -252,7 +252,7 @@
       "andijan_adaptation": "Mahalliy bozorda avto-servis ustalari (elektrik, motorchi, kuzovchi) hamda quyosh paneli/kotel o‘rnatuvchilar uchun kafolatli reyting va diagnostika tarixini yurituvchi hududiy platforma + Telegram-bot yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://ustabor.uz"
       },
       "added_at": "2026-12-02"
@@ -289,10 +289,10 @@
       "problem": "Viloyatlardagi yoshlar uchun sifatli dasturlash va muhandislik IT kurslari asosan ingliz yoki rus tilida bo‘lib, Toshkentdagi oflayn markazlar esa qimmat va geografik jihatdan cheklangan edi.",
       "customer_discovery": "Asoschi Anvar Narzullayev o‘zining bepul YouTube darslari ostida minglab viloyatlik talabalar «kod yozishda xato chiqsa so‘raydigan mentor va tizimli o‘zbekcha amaliyot yo‘q» deb yozgan izohlarini tahlil qilib, pullik va mentorlik tizimiga talab borligini ko‘rdi.",
       "solution": "Video darslar, avtomatik kod tekshiruvchi amaliy topshiriqlar (LMS), mentorlar ko‘magi va AI-yordamchi birlashtirilgan onlayn platforma. Talaba istalgan tumandan turib amaliy loyihalar qilib portfolio yig‘adi.",
-      "andijan_adaptation": "ASTI talabalari uchun faqat dasturlash emas, balki PLC kontrollerlar, AutoCAD/SolidWorks, CNC dastgohlari va MATLAB bo‘yicha o‘zbek tilidagi interaktiv virtual laboratoriya va simulyator kurslari platformasini yo‘lga qo‘yish mumkin.",
+      "andijan_adaptation": "ADTI talabalari uchun faqat dasturlash emas, balki PLC kontrollerlar, AutoCAD/SolidWorks, CNC dastgohlari va MATLAB bo‘yicha o‘zbek tilidagi interaktiv virtual laboratoriya va simulyator kurslari platformasini yo‘lga qo‘yish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://mohirdev.uz"
       },
       "added_at": "2026-12-02"
@@ -333,7 +333,7 @@
       "andijan_adaptation": "Mahalliy hudud tibbiyot muassasalari bilan hamkorlikda tuman poliklinikalari uchun arzon rentgen/flyuorografiya tasvirlaridan o‘pka kasalliklarini yoki EKG signallaridan aritmiyani dastlabki saralash (triage) qiluvchi mahalliy AI-yordamchi yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://cerebra.ai"
       },
       "added_at": "2026-12-02"
@@ -376,7 +376,7 @@
       "andijan_adaptation": "Mahalliy shaharning tirband chorrahalarida (masalan, Bog‘ishamol, Eski shahar) piyodalar o‘tish joyi xavfsizligi va svetofor vaqtini mashinalar navbatiga qarab avtomatik o‘zgartiradigan aqlli kontroller prototipini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://sergek.kz"
       },
       "added_at": "2026-12-02"
@@ -416,7 +416,7 @@
       "andijan_adaptation": "Qishloq joylardagi ustalar, tikuvchilar va kichik dehqonlar uchun ularning Telegram/Click/Payme tushumlari asosida muqobil skoring hisoblab, kichik aylanma mablag‘ yoki uskunani bo‘lib to‘lashga olish imkonini beruvchi yechim yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://alif.tj"
       },
       "added_at": "2026-12-02"
@@ -457,7 +457,7 @@
       "andijan_adaptation": "Mahalliy hudud avtomobilsozlik markazi bo‘lgani uchun aynan UzAuto/Chevrolet modellari hamda elektromobillar uchun batareya qoldig‘ini (SOH) tekshiruvchi OBD-II skaner + ilova yordamida «tasdiqlangan texnik pasport» servisini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://kolesa.kz"
       },
       "added_at": "2026-12-02"
@@ -498,7 +498,7 @@
       "andijan_adaptation": "Mahalliy ishlab chiqarish zonalari va talabalar shaharchalarida tushlik vaqtida mahalliy oshxonalardan guruhli (bitta manzilga ko‘p buyurtma) yetkazib berish orqali kuryer narxini 3 barobar arzonlashtiradigan logistika botini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://nambafood.kg"
       },
       "added_at": "2026-12-02"
@@ -541,7 +541,7 @@
       "andijan_adaptation": "Mahalliy shahar va tuman markazlari uchun quyosh paneli bilan quvvatlanadigan, avtobus kelish vaqti, havo harorati va chang darajasini ko‘rsatuvchi arzon aqlli bekat (Smart Bekat) konstruksiyasini loyihalash mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://citix.me"
       },
       "added_at": "2026-12-02"
@@ -582,7 +582,7 @@
       "andijan_adaptation": "Mahalliy bozorda talabalar va yoshlar uchun bo‘sh turgan o‘quv markazlari, kovorking xonalari, sport maydonchalari va laboratoriyalarni soatbay band qilishning yagona «Student Pass» obuna tizimini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://1fit.app"
       },
       "added_at": "2026-12-02"
@@ -624,7 +624,7 @@
       "andijan_adaptation": "Mahalliy hudud tumanlaridagi tomorqa va paxta/g‘alla/bog‘dorchilik fermerlari uchun tuproq namligi va sho‘rlanishini arzon datchik bilan o‘lchab, o‘g‘it me’yorini Telegram-botda hisoblab beradigan va ulgurji xaridorlarni bog‘laydigan kooperativ platforma qurish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://agrevolution.in"
       },
       "added_at": "2026-12-02"
@@ -669,7 +669,7 @@
       "andijan_adaptation": "Asaka avtozavodi butlovchi korxonalari, Mahalliy hudud paxta tozalash va yog‘-moy zavodlaridagi elektr dvigatellar va nasoslar uchun ESP32 + akselerometr (MPU6050) asosida 30–50 dollarlik arzon vibratsiya monitoring qurilmasini yig‘ish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://tractian.com"
       },
       "added_at": "2026-12-02"
@@ -711,7 +711,7 @@
       "andijan_adaptation": "Mahalliy hudud va Xonoboddagi forel, karp baliqchilik xo‘jaliklari hamda parrandachilik fermalarida suv kislorodi/haroratini nazorat qiluvchi va yemni aniq doza bilan beruvchi arzon Arduino/ESP32 mexatronik qurilmasini joriy qilish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://efishery.com"
       },
       "added_at": "2026-12-02"
@@ -751,10 +751,10 @@
       "problem": "Istanbulda 2–4 kilometrlik masofani bosib o‘tish uchun taksi yoki avtobus tirbandlikda 40 daqiqa vaqt olar, metro bekatidan uyga yoki universitetga yetib olish esa noqulay edi.",
       "customer_discovery": "Asoschi Alper Oktem Istanbuldagi metro bekatlari oldida odamlarning oxirgi 2 kilometrni piyoda yoki qimmat taksida bosayotganini kuzatib, dastlabki skuterlarni o‘zi ko‘chaga qo‘yib odamlar qanchalik tez foydalanishini sinovdan o‘tkazdi.",
       "solution": "GPS-qulfli elektr skuterlar va mopedlar mobil ilova orqali QR-kod bilan ochiladi, daqiqabay to‘lanadi. Maxsus logistika jamoasi esa tunda batareyalarni almashtirib chiqadi.",
-      "andijan_adaptation": "ASTI kampusi, Bobur bog‘i va shahar markazi bo‘ylab talabalar uchun quyosh paneli o‘rnatilgan stansiyalarda quvvatlanadigan mahalliy elektr velosiped/skuter ijarasi va mahalliy batareya BMS nazoratchisi tizimini yaratish mumkin.",
+      "andijan_adaptation": "ADTI kampusi, Bobur bog‘i va shahar markazi bo‘ylab talabalar uchun quyosh paneli o‘rnatilgan stansiyalarda quvvatlanadigan mahalliy elektr velosiped/skuter ijarasi va mahalliy batareya BMS nazoratchisi tizimini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.marti.tech"
       },
       "added_at": "2026-12-02"
@@ -796,7 +796,7 @@
       "andijan_adaptation": "Mahalliy bozorning yozgi jaziramasi va qishki sovug‘iga moslashtirilgan, mahalliy kompozit/polimer materiallardan tayyorlanadigan tez yig‘iladigan tomorqa issiqxonasi va passiv quyosh issiqlik akkumulyatori loyihasini ishlab chiqish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.kheyti.com"
       },
       "added_at": "2026-12-02"
@@ -839,7 +839,7 @@
       "andijan_adaptation": "Farg‘ona vodiysidagi fermerlar va MTP (mashina-traktor parklari) uchun traktor va minitexnikalarni mavsumiy ijaraga berish («Agro-Uber») hamda ehtiyot qismlar yetkazib berish tizimini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.tractorjunction.com"
       },
       "added_at": "2026-12-02"
@@ -880,7 +880,7 @@
       "andijan_adaptation": "Mahalliy hudud tekstil va poyabzal ishlab chiqaruvchilari Telegram/Instagram orqali butun O‘zbekiston bo‘ylab sotayotgan tovarlarini bitta shtrix-kod va Telegram-bot orqali kuzatib, naqd/karta yig‘imini avtomatlashtiradigan viloyatlararo kuryer agregatorini qurish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://bosta.co"
       },
       "added_at": "2026-12-02"
@@ -923,7 +923,7 @@
       "andijan_adaptation": "Qishloq xonadonlari va issiqxonalar uchun quyosh suv isitgichi yoki 1–3 kVt lik gibrid quyosh stansiyasini IoT hisoblagich va Payme/Click orqali bo‘lib to‘lash (Pay-as-you-go) asosida taqdim etadigan muhandislik-fintech loyihasi.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://m-kopa.com"
       },
       "added_at": "2026-12-02"
@@ -964,7 +964,7 @@
       "andijan_adaptation": "Mahalliy IT-jamoalar uchun O‘zbekiston to‘lov tizimlari (Payme, Click, Uzum, Humo/Uzcard) hamda xalqaro kartalarni yagona API va tayyor Telegram Mini App to‘lov vidjetiga birlashtiruvchi yengil SDK yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://stripe.com"
       },
       "added_at": "2026-12-02"
@@ -1006,7 +1006,7 @@
       "andijan_adaptation": "Mahalliy ishlab chiqarish korxonalari va universitet bo‘limlarida qog‘oz arizalar, bojxona deklaratsiyalari va 1C/soliq portallari o‘rtasida ma’lumot ko‘chiradigan mahalliy AI-OCR + RPA avtomatlashtirish skriptlarini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.uipath.com"
       },
       "added_at": "2026-12-02"
@@ -1048,7 +1048,7 @@
       "andijan_adaptation": "Farg‘ona vodiysida chang va yozgi issiqlikda quyosh panellari FIKi pasayishini real vaqtda aniqlab, qaysi panelni yuvish yoki sovutish kerakligini ko‘rsatadigan arzon telemetriya va energoaudit tizimini ishlab chiqish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://enphase.com"
       },
       "added_at": "2026-12-02"
@@ -1093,7 +1093,7 @@
       "andijan_adaptation": "«Toshkent — Mahalliy hudud» Qamchiq dovoni orqali qatnovchi yuk mashinalari va avtobuslar uchun haydovchi ko‘zi yumilishini (charchoqni) aniqlovchi arzon Raspberry Pi/ESP32-CAM ogohlantirgichi va tormoz qizish datchigi yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.samsara.com"
       },
       "added_at": "2026-12-02"
@@ -1133,10 +1133,10 @@
       "problem": "Sanoat darajasidagi aniq SLA (lazerli fotopolimer) 3D printerlar 50–100 ming dollar turar, kichik konstruktorlik byurolari, protez laboratoriyalari va universitetlar esa sifatli prototip yasay olmas edi.",
       "customer_discovery": "MIT talabalari Maksim Lobovskiy va Devid Kreyner o‘z laboratoriyalarida qimmat sanoat printeridan navbat kutib charchab, arzon lazer komponentlar bilan uning 3000 dollarlik stolusti muqobilini yasashdi va Kickstarter’da talabni tekshirishdi.",
       "solution": "Lazerli stereolitografiya (SLA) va maxsus muhandislik smolalari (issiqlikka chidamli, egiluvchan, tibbiy biokompakt) uyg‘unligi orqali mikron aniqligida tayyor detallar va stomatologik/tibbiy qoliplar chop etiladi.",
-      "andijan_adaptation": "ASTI talabalari uchun mahalliy xomashyodan (qayta ishlangan PET/ABS plastik idishlardan) 3D-printer filamenti (ip) ishlab chiqaradigan kichik ekstruziya liniyasi va avtomobil ehtiyot qismlari prototip markazini tashkil etish mumkin.",
+      "andijan_adaptation": "ADTI talabalari uchun mahalliy xomashyodan (qayta ishlangan PET/ABS plastik idishlardan) 3D-printer filamenti (ip) ishlab chiqaradigan kichik ekstruziya liniyasi va avtomobil ehtiyot qismlari prototip markazini tashkil etish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://formlabs.com"
       },
       "added_at": "2026-12-02"
@@ -1177,7 +1177,7 @@
       "andijan_adaptation": "O‘zbekistonlik eksportchilar (meva-sabzavot va tekstil fabrikalari) uchun Qozog‘iston/Qirg‘iziston/Xitoy chegarasidagi yuk tashish tariflari, bojxona kodlari (TN VED) va konteyner band qilishni shaffof taqqoslovchi platforma yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.flexport.com"
       },
       "added_at": "2026-12-02"
@@ -1220,7 +1220,7 @@
       "andijan_adaptation": "Mahalliy hudud va Namangan tekstil klasterlari hamda paxta tolasi qayta ishlash korxonalari uchun mato sifati nuqsonlarini (teshik, dog‘, noto‘qima) stanok ustidagi kamera orqali real vaqtda aniqlaydigan AI-inspeksiya va avtomatik lekalo joylash (nesting) dasturini yaratish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.clo3d.com"
       },
       "added_at": "2026-12-02"
@@ -1263,7 +1263,7 @@
       "andijan_adaptation": "Mahalliy hudud yog‘-moy, g‘isht, ohak va to‘qimachilik qozonxonalaridan chiqayotgan tutun va issiqlikni kichik modulli skrubber + issiqlik almashtirgich orqali tozalab, issiq suv va texnik isitishga qaytaradigan tejamkor qurilma loyihasini ishlab chiqish mumkin.",
       "source": {
         "type": "seed",
-        "name": "ASTI Curated Seed",
+        "name": "ADTI Curated Seed",
         "url": "https://www.carbonclean.com"
       },
       "added_at": "2026-12-02"

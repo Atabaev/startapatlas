@@ -1,4 +1,4 @@
-name: Deploy ASTI Startap Ensiklopediyasi to GitHub Pages
+name: Deploy ADTI Startap Atlas to GitHub Pages
 
 on:
   push:

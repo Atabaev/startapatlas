@@ -23,7 +23,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
       <div className="border-b-2 border-slate-900 pb-3 mb-4 flex items-start justify-between gap-4">
         <div>
           <p className="text-[10px] font-bold uppercase tracking-widest text-indigo-700">
-            Andijon davlat texnika instituti (ASTI) • Startap klubi tarqatma materiali
+            Andijon davlat texnika instituti (ADTI) • Startaplar klubi tarqatma materiali
           </p>
           <h1 className="text-2xl font-extrabold mt-1">
             {startup.country_flag} {startup.name}
@@ -45,7 +45,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
       {/* Clusters & directions */}
       <div className="mb-4 rounded-lg border border-slate-300 bg-slate-50 p-2.5 text-[10px]">
         <div className="font-bold text-slate-800 mb-1">
-          ASTI Yo‘nalish klasterlari:{" "}
+          ADTI Yo‘nalish klasterlari:{" "}
           <span className="font-normal">
             {startup.clusters
               .map((id) => {
@@ -109,14 +109,14 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
             Ushbu yechimning eng arzon birinchi prototipini (MVP) 2 hafta ichida qanday yasash mumkin?
           </li>
           <li>
-            Sizning yo‘nalishingiz ({specialties[0]?.name ?? "ASTI"}) bu jamoada qaysi texnik qismni bajaradi?
+            Sizning yo‘nalishingiz ({specialties[0]?.name ?? "ADTI"}) bu jamoada qaysi texnik qismni bajaradi?
           </li>
         </ol>
       </div>
 
       <div className="mt-3 pt-2 border-t border-slate-200 flex items-center justify-between text-[9px] text-slate-500">
         <span>Teglar: {startup.tags.map((t) => `#${t}`).join(" ")}</span>
-        <span>ASTI Startap Ensiklopediyasi • GitHub Pages Static Handout</span>
+        <span>ADTI Startap Atlas • Andijon davlat texnika instituti Startaplar klubi</span>
       </div>
     </div>
   );

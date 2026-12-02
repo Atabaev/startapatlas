@@ -19,7 +19,7 @@ from config import RAW_DIR, merge_raw_items
 WEB_RAW_FILE = RAW_DIR / "web_raw.json"
 
 DEFAULT_HEADERS = {
-    "User-Agent": "ASTI-StartupAtlas-Collector/1.0 (+https://github.com/Atabaev/startapatlas)"
+    "User-Agent": "ADTI-StartupAtlas-Collector/1.0 (+https://github.com/Atabaev/startapatlas)"
 }
 
 
@@ -523,7 +523,7 @@ async def collect_web_sources(
 
 def main() -> None:
     """CLI entry point for Web collector."""
-    parser = argparse.ArgumentParser(description="ASTI Web startup collector")
+    parser = argparse.ArgumentParser(description="ADTI Web startup collector")
     parser.add_argument("--limit", type=int, default=30, help="Har bir manbadan maksimal yozuvlar soni")
     parser.add_argument("--delay", type=float, default=1.0, help="So‘rovlar orasidagi kutish (soniya)")
     parser.add_argument("--urls", nargs="*", default=[], help="Qo‘shimcha katalog URL manzillari")

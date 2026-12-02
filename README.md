@@ -1,6 +1,6 @@
-# ASTI Startap Atlas Ensiklopediyasi
+# ADTI Startap Atlas
 
-**Andijon davlat texnika instituti (ASTI)** Startap klubi talabalari va magistrantlari uchun interaktiv Startap Ensiklopediyasi va AI ma’lumot yig‘ish tizimi.
+**Andijon davlat texnika instituti (ADTI)** Startaplar klubi talabalari va magistrantlari uchun interaktiv Startap Atlas va AI ma’lumot yig‘ish tizimi.
 
 ---
 
@@ -11,7 +11,7 @@
   - 🇰🇿🇰🇬 **Markaziy Osiyo** — Qozog‘iston, Qirg‘iziston va Tojikiston startaplari
   - 🌍 **Lokal-G‘oyalar** — Hindiston, Turkiya, Indoneziya, Misr, Braziliya va boshqa rivojlanayotgan davlatlardagi mahalliy sharoitga mos andozalar
   - 🚀 **Global** — katta masshtabli ilg‘or texnologik startaplar
-- **ASTI’ning 8 ta yo‘nalish klasteri va barcha bakalavr/magistratura shifrlari** bo‘yicha aniq filtrlar
+- **ADTI’ning 8 ta yo‘nalish klasteri va barcha bakalavr/magistratura shifrlari** bo‘yicha aniq filtrlar
 - **Jonli qidiruv va teglar** (`#IoT`, `#paxta`, `#avto`, `#quyosh_energiyasi`, `#B2B`, `#arzon_yechim`)
 - **Har bir startap kartasida 4 bosqichli tahlil:**
   1. Muammo (*Problem*)
@@ -38,26 +38,26 @@ startapatlas/
 │   └── .env.example
 └── frontend/                         # Vite + React + TypeScript + TailwindCSS statik sayt
     ├── public/data/startups.json     # Sayt o‘qiydigan yagona JSON baza (30 ta tayyor startap)
-    └── src/data/taxonomy.json        # 8 ta ASTI klasteri va shifrlari bazasi
+    └── src/data/taxonomy.json        # 8 ta ADTI klasteri va shifrlari bazasi
 ```
 
 ---
 
 ## GitHub Pages’ga 5 daqiqada joylash (100% tekin)
 
-1. **GitHub’da yangi repository oching** (masalan, `asti-startap-ensiklopediyasi`).
+1. **GitHub’da yangi repository oching** (masalan, `adti-startap-atlas`).
 2. Loyiha papkasida terminal ochib, kodni GitHub’ga yuklang:
    ```bash
    git init
    git add .
-   git commit -m "ASTI Startap Ensiklopediyasi v1.0"
+   git commit -m "ADTI Startap Atlas v1.0"
    git branch -M main
    git remote add origin https://github.com/<SIZNING_USERNAME>/<REPO_NOMI>.git
    git push -u origin main
    ```
 3. GitHub repository sahifasida **Settings → Pages** bo‘limiga kiring.
 4. **Source** qismidan **GitHub Actions** ni tanlang.
-5. **Actions** yorlig‘ida *Deploy ASTI Startap Ensiklopediyasi to GitHub Pages* jarayoni tugashini kuting (1–2 daqiqa). Tayyor! Saytingiz `https://<SIZNING_USERNAME>.github.io/<REPO_NOMI>/` manzilida ochiladi — shu havoladan QR-kod yasab talabalarga tarqatishingiz mumkin.
+5. **Actions** yorlig‘ida *Deploy ADTI Startap Atlas to GitHub Pages* jarayoni tugashini kuting (1–2 daqiqa). Tayyor! Saytingiz `https://<SIZNING_USERNAME>.github.io/<REPO_NOMI>/` manzilida ochiladi — shu havoladan QR-kod yasab talabalarga tarqatishingiz mumkin.
 
 ---
 
@@ -101,3 +101,7 @@ npm install
 npm run dev
 ```
 > Eslatma: GitHub Pages’ga deploy qilish uchun lokal kompyuterda Node.js bo‘lishi shart emas — GitHub Actions serverda o‘zi `npm install && npm run build` bajaradi.
+
+---
+
+ADTI Startap Atlas • Andijon davlat texnika instituti Startaplar klubi

@@ -194,7 +194,7 @@ def main() -> None:
     default_limit = int(os.getenv("TELEGRAM_LIMIT_PER_CHANNEL", "30"))
     default_delay = float(os.getenv("TELEGRAM_DELAY_SECONDS", "2.5"))
 
-    parser = argparse.ArgumentParser(description="ASTI Telegram startup collector")
+    parser = argparse.ArgumentParser(description="ADTI Telegram startup collector")
     parser.add_argument("--channels", default=default_channels, help="Vergul bilan ajratilgan kanallar")
     parser.add_argument(
         "--folder-url",
