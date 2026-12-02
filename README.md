@@ -1,6 +1,6 @@
-# ASTIEDU Startap Ensiklopediyasi
+# ASTIEDU Startap Atlas Ensiklopediyasi
 
-**Andijon davlat texnika instituti (ASTIEDU)** Startap klubi talabalari va magistrantlari uchun **100% bepul GitHub Pages** da ishlaydigan (hech qanday server yoki ma’lumotlar bazasi talab qilmaydigan) interaktiv Startap Ensiklopediyasi va AI ma’lumot yig‘ish tizimi.
+**Andijon davlat texnika instituti (ASTIEDU)** Startap klubi talabalari va magistrantlari uchun interaktiv Startap Ensiklopediyasi va AI ma’lumot yig‘ish tizimi.
 
 ---
 
