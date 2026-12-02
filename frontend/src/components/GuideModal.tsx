@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { Download, FileText, HelpCircle, Search, Send, X } from "lucide-react";
+import { Download, FileText, HelpCircle, Search, UserPlus, X } from "lucide-react";
 
 interface GuideModalProps {
   open: boolean;
@@ -102,11 +102,11 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
           </li>
 
           <li className="rounded-xl border border-slate-200 bg-slate-50 p-3 flex items-start gap-2.5 dark:border-slate-800 dark:bg-slate-800/70">
-            <Send className="h-4 w-4 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5" />
+            <UserPlus className="h-4 w-4 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5" />
             <div>
-              <div className="font-bold text-slate-900 dark:text-white">4. O‘z loyihangizga ariza bering</div>
+              <div className="font-bold text-slate-900 dark:text-white">4. ADTI Startaplar klubiga a’zo bo‘ling</div>
               <p className="mt-0.5 text-[13px] leading-relaxed text-slate-600 dark:text-slate-300">
-                Ko‘k <strong>“Ariza topshirish”</strong> tugmasi orqali o‘z startap g‘oyangizni ADTI Startaplar klubiga yuboring.
+                Ko‘k <strong>“Ro‘yxatdan o‘tish”</strong> tugmasi orqali ADTI Startaplar klubiga ro‘yxatdan o‘ting va jamoaga qo‘shiling.
               </p>
             </div>
           </li>
