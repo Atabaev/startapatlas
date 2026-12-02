@@ -75,9 +75,11 @@ export function Header({
               href={APPLICATION_FORM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[38px] sm:min-h-[34px] shrink-0 items-center gap-1.5 rounded-xl bg-emerald-600 px-3 py-1.5 text-[13px] font-semibold text-white hover:bg-emerald-700 active:bg-emerald-800 active:scale-[0.99] transition-colors duration-100"
+              className="cta-breathe inline-flex min-h-[40px] sm:min-h-[36px] shrink-0 items-center gap-2 rounded-full bg-emerald-600 pl-2 pr-3.5 py-1 text-[13px] font-semibold text-white hover:bg-emerald-700 active:bg-emerald-800 active:scale-[0.99] transition-colors duration-100"
             >
-              <Send className="h-3.5 w-3.5 shrink-0" />
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white/20 shrink-0">
+                <Send className="h-3.5 w-3.5" />
+              </span>
               <span>Ariza topshirish</span>
             </a>
           </div>
