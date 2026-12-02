@@ -1,9 +1,6 @@
-import { BookOpen, HelpCircle, Moon, RotateCcw, Send, Sun } from "lucide-react";
+import { HelpCircle, Moon, RotateCcw, Send, Sun } from "lucide-react";
 
 interface HeaderProps {
-  totalCount: number;
-  filteredCount: number;
-  updatedAt?: string;
   hasActiveFilters: boolean;
   onResetFilters: () => void;
   onOpenGuide: () => void;
@@ -14,9 +11,6 @@ interface HeaderProps {
 const APPLICATION_FORM_URL = "https://forms.gle/HtF9YuU2Gc1jtBzt7";
 
 export function Header({
-  totalCount,
-  filteredCount,
-  updatedAt,
   hasActiveFilters,
   onResetFilters,
   onOpenGuide,
@@ -46,16 +40,6 @@ export function Header({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <div className="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 px-2.5 py-1.5 text-[13px] font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300">
-              <BookOpen className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400" />
-              <span>
-                <strong className="text-slate-900 dark:text-white">{filteredCount}</strong> / {totalCount}
-              </span>
-              {updatedAt && (
-                <span className="hidden md:inline text-slate-400 dark:text-slate-500">• {updatedAt}</span>
-              )}
-            </div>
-
             {hasActiveFilters && (
               <button
                 type="button"

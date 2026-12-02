@@ -74,7 +74,7 @@ export function GuideModal({ open, onClose }: GuideModalProps) {
               <div className="font-bold text-slate-900 dark:text-white">1. O‘z yo‘nalishingizdagi startapni toping</div>
               <p className="mt-0.5 text-[13px] leading-relaxed text-slate-600 dark:text-slate-300">
                 Qidiruvga sohaning nomini yozing (<em>paxta, avto, quyosh, tibbiyot</em>) yoki{" "}
-                <strong>“Bosqich, yo‘nalish va teglar”</strong> tugmasi orqali o‘z mutaxassisligingiz va startap bosqichiga qarab saralang.
+                <strong>“Filtrlar”</strong> tugmasi orqali o‘z mutaxassisligingiz va startap bosqichiga qarab saralang.
               </p>
             </div>
           </li>

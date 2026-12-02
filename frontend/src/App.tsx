@@ -2,10 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import {
   AlertTriangle,
   ArrowUpDown,
-  Layers,
-  LayoutGrid,
   Loader2,
-  MessageSquare,
   Sparkles,
 } from "lucide-react";
 import { FilterPanel } from "./components/FilterPanel";
@@ -15,9 +12,7 @@ import { InstallAppButton } from "./components/InstallAppButton";
 import { Pagination } from "./components/Pagination";
 import { PrintHandout } from "./components/PrintHandout";
 import { SimpleStartupCard } from "./components/SimpleStartupCard";
-import { StartupCard } from "./components/StartupCard";
 import { StartupModal } from "./components/StartupModal";
-import { TelegramPostCard } from "./components/TelegramPostCard";
 import type { RegionId, Startup, StartupDatabase, StartupStageId } from "./types/startup";
 import {
   getRegionById,
@@ -29,7 +24,6 @@ import {
 
 const PAGE_SIZE = 12;
 
-type ViewMode = "simple" | "telegram" | "classic";
 type SortMode = "random" | "newest" | "funded" | "name";
 
 interface IndexedStartup {
@@ -56,30 +50,10 @@ export function App() {
   const [activeStartup, setActiveStartup] = useState<Startup | null>(null);
   const [printTarget, setPrintTarget] = useState<Startup | null>(null);
   const [guideOpen, setGuideOpen] = useState(false);
-  const [viewMode, setViewMode] = useState<ViewMode>(() => {
-    try {
-      const saved = localStorage.getItem("adti-view-mode");
-      if (saved === "simple" || saved === "telegram" || saved === "classic") {
-        return saved;
-      }
-    } catch {
-      // Ignore storage errors
-    }
-    return "simple";
-  });
   const [sortMode, setSortMode] = useState<SortMode>("random");
   const [isDark, setIsDark] = useState<boolean>(() =>
     typeof document !== "undefined" && document.documentElement.classList.contains("dark")
   );
-
-  const handleViewModeChange = useCallback((mode: ViewMode) => {
-    setViewMode(mode);
-    try {
-      localStorage.setItem("adti-view-mode", mode);
-    } catch {
-      // Ignore storage errors
-    }
-  }, []);
 
   const handleToggleTheme = useCallback(() => {
     setIsDark((prev) => {
@@ -354,9 +328,6 @@ export function App() {
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 transition-colors duration-150">
       <Header
-        totalCount={startups.length}
-        filteredCount={filteredStartups.length}
-        updatedAt={database?.meta?.updated_at}
         hasActiveFilters={hasActiveFilters}
         onResetFilters={handleResetFilters}
         onOpenGuide={() => setGuideOpen(true)}
@@ -430,51 +401,19 @@ export function App() {
 
         {!loading && !error && sortedStartups.length > 0 && (
           <>
-            {/* 3 xil ko'rinish + Saralash paneli */}
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 rounded-2xl border border-slate-200 bg-white px-3.5 py-2.5 dark:border-slate-800 dark:bg-slate-900">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-                  Ko‘rinish:
-                </span>
-                <div className="inline-flex rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
-                  <button
-                    type="button"
-                    onClick={() => handleViewModeChange("simple")}
-                    className={`inline-flex min-h-[34px] items-center gap-1.5 rounded-lg px-3 py-1 text-xs font-semibold transition-colors duration-100 ${
-                      viewMode === "simple"
-                        ? "bg-white text-indigo-700 shadow-sm dark:bg-slate-900 dark:text-indigo-400"
-                        : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
-                    }`}
-                  >
-                    <LayoutGrid className="h-3.5 w-3.5" />
-                    <span>Sodda</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => handleViewModeChange("telegram")}
-                    className={`inline-flex min-h-[34px] items-center gap-1.5 rounded-lg px-3 py-1 text-xs font-semibold transition-colors duration-100 ${
-                      viewMode === "telegram"
-                        ? "bg-white text-indigo-700 shadow-sm dark:bg-slate-900 dark:text-indigo-400"
-                        : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
-                    }`}
-                  >
-                    <MessageSquare className="h-3.5 w-3.5" />
-                    <span>Telegram lenta</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => handleViewModeChange("classic")}
-                    className={`inline-flex min-h-[34px] items-center gap-1.5 rounded-lg px-3 py-1 text-xs font-semibold transition-colors duration-100 ${
-                      viewMode === "classic"
-                        ? "bg-white text-indigo-700 shadow-sm dark:bg-slate-900 dark:text-indigo-400"
-                        : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
-                    }`}
-                  >
-                    <Layers className="h-3.5 w-3.5" />
-                    <span>Klassik</span>
-                  </button>
-                </div>
-              </div>
+            {/* Yengil hisoblagich va Saralash qatori */}
+            <div className="flex flex-wrap items-center justify-between gap-2 px-1">
+              <p className="text-xs sm:text-[13px] font-medium text-slate-500 dark:text-slate-400">
+                {sortedStartups.length === startups.length ? (
+                  <>
+                    Jami <strong className="text-slate-800 dark:text-slate-200">{startups.length}</strong> ta startap
+                  </>
+                ) : (
+                  <>
+                    Topildi: <strong className="text-slate-800 dark:text-slate-200">{sortedStartups.length}</strong> / {startups.length} ta startap
+                  </>
+                )}
+              </p>
 
               <div className="flex items-center gap-2">
                 <label
@@ -488,7 +427,7 @@ export function App() {
                   id="sort-select"
                   value={sortMode}
                   onChange={(e) => setSortMode(e.target.value as SortMode)}
-                  className="min-h-[36px] rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-semibold text-slate-800 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+                  className="min-h-[36px] rounded-xl border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-800 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
                 >
                   <option value="random">Tavsiya (Aralash)</option>
                   <option value="newest">Eng yangilari (Yil ↓)</option>
@@ -498,42 +437,16 @@ export function App() {
               </div>
             </div>
 
-            {viewMode === "telegram" ? (
-              <div className="mx-auto max-w-3xl space-y-3.5">
-                {paginatedStartups.map((startup) => (
-                  <TelegramPostCard
-                    key={startup.id}
-                    startup={startup}
-                    onOpen={handleOpenStartup}
-                    onQuickPrint={handlePrintStartup}
-                    onTagClick={handleTagClick}
-                  />
-                ))}
-              </div>
-            ) : viewMode === "simple" ? (
-              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-5">
-                {paginatedStartups.map((startup) => (
-                  <SimpleStartupCard
-                    key={startup.id}
-                    startup={startup}
-                    onOpen={handleOpenStartup}
-                    onQuickPrint={handlePrintStartup}
-                  />
-                ))}
-              </div>
-            ) : (
-              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-5">
-                {paginatedStartups.map((startup) => (
-                  <StartupCard
-                    key={startup.id}
-                    startup={startup}
-                    onOpen={handleOpenStartup}
-                    onQuickPrint={handlePrintStartup}
-                    onTagClick={handleTagClick}
-                  />
-                ))}
-              </div>
-            )}
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-5">
+              {paginatedStartups.map((startup) => (
+                <SimpleStartupCard
+                  key={startup.id}
+                  startup={startup}
+                  onOpen={handleOpenStartup}
+                  onQuickPrint={handlePrintStartup}
+                />
+              ))}
+            </div>
 
             <Pagination
               currentPage={safePage}

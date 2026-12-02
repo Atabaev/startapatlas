@@ -102,7 +102,7 @@ export function FilterPanel({
             }`}
           >
             <SlidersHorizontal className="h-4 w-4" />
-            <span>Bosqich, yo‘nalish va teglar</span>
+            <span>Filtrlar</span>
             {activeAdvancedCount > 0 && (
               <span className="rounded-full bg-indigo-600 px-1.5 py-0.5 text-xs font-bold text-white leading-none">
                 {activeAdvancedCount}
@@ -161,33 +161,6 @@ export function FilterPanel({
                 >
                   {regionCounts[region.id] ?? 0}
                 </span>
-              </button>
-            );
-          })}
-        </div>
-
-        {/* 8 ta Soha (my.gov.uz uslubida 1-bosishda ko'z oldida tanlash) */}
-        <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pt-1 border-t border-slate-100 dark:border-slate-800">
-          <span className="shrink-0 text-xs font-semibold text-slate-400 dark:text-slate-500 mr-0.5">
-            Sohalar:
-          </span>
-          {taxonomy.clusters.map((cluster) => {
-            const active = selectedCluster === cluster.id;
-            return (
-              <button
-                key={cluster.id}
-                type="button"
-                onClick={() => {
-                  onClusterChange(active ? "all" : cluster.id);
-                  onSpecialtyChange("all");
-                }}
-                className={`inline-flex min-h-[34px] sm:min-h-[30px] shrink-0 items-center rounded-lg border px-2.5 py-1 text-xs font-medium transition-colors duration-100 active:scale-[0.98] ${
-                  active
-                    ? "border-indigo-600 bg-indigo-50 text-indigo-700 font-semibold dark:border-indigo-500 dark:bg-indigo-950/70 dark:text-indigo-300"
-                    : "border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-slate-900 dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-300 dark:hover:bg-slate-700"
-                }`}
-              >
-                {cluster.shortName}
               </button>
             );
           })}
