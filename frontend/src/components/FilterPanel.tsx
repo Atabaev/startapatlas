@@ -62,10 +62,10 @@ export function FilterPanel({
     selectedSpecialty !== "all" ? getSpecialtyById(selectedSpecialty) : undefined;
 
   return (
-    <section className="no-print space-y-2.5">
-      {/* Ixcham asosiy qator: Qidiruv + Filtr tugmasi + 4 ta miqyos */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-2.5 sm:p-3 space-y-2.5 dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex flex-col sm:flex-row gap-2">
+    <section className="no-print">
+      <div className="rounded-2xl border border-slate-200 bg-white p-2.5 sm:p-3 lg:p-4 space-y-3 dark:border-slate-800 dark:bg-slate-900">
+        {/* Qidiruv va mobil Filtrlar tugmasi */}
+        <div className="flex flex-col sm:flex-row lg:flex-col gap-2">
           {/* Qidiruv (44px+ mobil touch target) */}
           <div className="relative flex-1">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400 dark:text-slate-500" />
@@ -90,12 +90,12 @@ export function FilterPanel({
             )}
           </div>
 
-          {/* Kengaytirilgan filtrlarni ochish/yopish tugmasi */}
+          {/* Mobil / Planshet uchun kengaytiriladigan Filtrlar tugmasi */}
           <button
             type="button"
             onClick={() => setFiltersExpanded((prev) => !prev)}
             aria-expanded={filtersExpanded}
-            className={`inline-flex min-h-[44px] sm:min-h-[40px] items-center justify-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-semibold transition-colors duration-100 active:scale-[0.99] shrink-0 ${
+            className={`lg:hidden inline-flex min-h-[44px] sm:min-h-[40px] items-center justify-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-semibold transition-colors duration-100 active:scale-[0.99] shrink-0 ${
               filtersExpanded || activeAdvancedCount > 0
                 ? "border-indigo-300 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 dark:border-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300 dark:hover:bg-indigo-900/60"
                 : "border-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
@@ -116,59 +116,68 @@ export function FilterPanel({
           </button>
         </div>
 
-        {/* 4 ta miqyos: mobilda qulay suriladigan, 44px touch target */}
-        <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5">
-          <button
-            type="button"
-            onClick={() => onRegionChange("all")}
-            className={`inline-flex min-h-[40px] sm:min-h-[36px] shrink-0 items-center gap-1.5 rounded-xl border px-3 py-1.5 text-[13px] font-semibold transition-colors duration-100 active:scale-[0.98] ${
-              selectedRegion === "all"
-                ? "border-indigo-600 bg-indigo-600 text-white"
-                : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
-            }`}
-          >
-            <span>🌐 Barchasi</span>
-            <span
-              className={`rounded-full px-1.5 py-0.5 text-[11px] ${
-                selectedRegion === "all" ? "bg-white/20 text-white" : "bg-white text-slate-600 dark:bg-slate-700 dark:text-slate-300"
+        {/* 4 ta miqyos: mobilda gorizontal, kompyuterda chap panelda vertikal ro'yxat */}
+        <div className="space-y-1.5">
+          <div className="hidden lg:block text-xs font-semibold uppercase tracking-wide text-slate-400 dark:text-slate-500 px-0.5">
+            Miqyos
+          </div>
+          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 lg:flex-col lg:items-stretch lg:overflow-visible lg:pb-0 lg:gap-1">
+            <button
+              type="button"
+              onClick={() => onRegionChange("all")}
+              className={`inline-flex min-h-[40px] sm:min-h-[36px] shrink-0 items-center justify-between gap-2 rounded-xl border px-3 py-1.5 text-[13px] font-semibold transition-colors duration-100 active:scale-[0.98] lg:w-full ${
+                selectedRegion === "all"
+                  ? "border-indigo-600 bg-indigo-600 text-white"
+                  : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 lg:border-transparent lg:bg-transparent lg:hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 lg:dark:border-transparent lg:dark:bg-transparent lg:dark:hover:bg-slate-800"
               }`}
             >
-              {regionCounts.all ?? 0}
-            </span>
-          </button>
-
-          {taxonomy.regions.map((region) => {
-            const active = selectedRegion === region.id;
-            return (
-              <button
-                key={region.id}
-                type="button"
-                onClick={() => onRegionChange(region.id)}
-                title={region.description}
-                className={`inline-flex min-h-[40px] sm:min-h-[36px] shrink-0 items-center gap-1.5 rounded-xl border px-3 py-1.5 text-[13px] font-semibold transition-colors duration-100 active:scale-[0.98] ${
-                  active
-                    ? "border-indigo-600 bg-indigo-600 text-white"
-                    : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
+              <span>🌐 Barchasi</span>
+              <span
+                className={`rounded-full px-1.5 py-0.5 text-[11px] ${
+                  selectedRegion === "all"
+                    ? "bg-white/20 text-white"
+                    : "bg-white text-slate-600 lg:bg-slate-100 dark:bg-slate-700 dark:text-slate-300 lg:dark:bg-slate-800"
                 }`}
               >
-                <span>
-                  {region.flag} {region.shortLabel}
-                </span>
-                <span
-                  className={`rounded-full px-1.5 py-0.5 text-[11px] ${
-                    active ? "bg-white/20 text-white" : "bg-white text-slate-600 dark:bg-slate-700 dark:text-slate-300"
+                {regionCounts.all ?? 0}
+              </span>
+            </button>
+
+            {taxonomy.regions.map((region) => {
+              const active = selectedRegion === region.id;
+              return (
+                <button
+                  key={region.id}
+                  type="button"
+                  onClick={() => onRegionChange(region.id)}
+                  title={region.description}
+                  className={`inline-flex min-h-[40px] sm:min-h-[36px] shrink-0 items-center justify-between gap-2 rounded-xl border px-3 py-1.5 text-[13px] font-semibold transition-colors duration-100 active:scale-[0.98] lg:w-full ${
+                    active
+                      ? "border-indigo-600 bg-indigo-600 text-white"
+                      : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 lg:border-transparent lg:bg-transparent lg:hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700 lg:dark:border-transparent lg:dark:bg-transparent lg:dark:hover:bg-slate-800"
                   }`}
                 >
-                  {regionCounts[region.id] ?? 0}
-                </span>
-              </button>
-            );
-          })}
+                  <span className="truncate">
+                    {region.flag} {region.shortLabel}
+                  </span>
+                  <span
+                    className={`rounded-full px-1.5 py-0.5 text-[11px] shrink-0 ${
+                      active
+                        ? "bg-white/20 text-white"
+                        : "bg-white text-slate-600 lg:bg-slate-100 dark:bg-slate-700 dark:text-slate-300 lg:dark:bg-slate-800"
+                    }`}
+                  >
+                    {regionCounts[region.id] ?? 0}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
         </div>
 
-        {/* Filtr yopiq paytida tanlangan faol filtrlarni ixcham chip qilib ko'rsatish */}
+        {/* Mobilda filtr yopiq paytida faol chiplar */}
         {!filtersExpanded && activeAdvancedCount > 0 && (
-          <div className="flex flex-wrap items-center gap-1.5 pt-1.5 border-t border-slate-100 text-xs dark:border-slate-800">
+          <div className="lg:hidden flex flex-wrap items-center gap-1.5 pt-1.5 border-t border-slate-100 text-xs dark:border-slate-800">
             <span className="text-slate-400 dark:text-slate-500">Faol filtrlar:</span>
             {selectedStageObj && (
               <button
@@ -215,12 +224,14 @@ export function FilterPanel({
             )}
           </div>
         )}
-      </div>
 
-      {/* Yashiriladigan kengaytirilgan filtr paneli */}
-      {filtersExpanded && (
-        <div className="rounded-2xl border border-indigo-200 bg-white p-3.5 sm:p-4 space-y-3 dark:border-slate-800 dark:bg-slate-900">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+        {/* Bosqich, yo'nalishlar va teglar: mobilda tugma bilan, kompyuterda doim ochiq */}
+        <div
+          className={`${
+            filtersExpanded ? "block" : "hidden lg:block"
+          } pt-3 border-t border-slate-100 space-y-3 dark:border-slate-800`}
+        >
+          <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-1 gap-3">
             <div>
               <label htmlFor="stage-select" className="mb-1 flex items-center gap-1 text-[13px] font-semibold text-slate-600 dark:text-slate-300">
                 <TrendingUp className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400" />
@@ -315,7 +326,7 @@ export function FilterPanel({
                     key={tag}
                     type="button"
                     onClick={() => onTagChange(active ? "all" : tag)}
-                    className={`min-h-[36px] sm:min-h-[30px] rounded-full px-3 py-1 text-[13px] font-medium transition-colors duration-100 border active:scale-[0.98] ${
+                    className={`min-h-[36px] sm:min-h-[30px] rounded-full px-2.5 py-1 text-xs font-medium transition-colors duration-100 border active:scale-[0.98] ${
                       active
                         ? "border-indigo-600 bg-indigo-600 text-white"
                         : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-indigo-950/60 dark:hover:text-indigo-300 dark:hover:border-indigo-700"
@@ -328,7 +339,7 @@ export function FilterPanel({
             </div>
           </div>
         </div>
-      )}
+      </div>
     </section>
   );
 }

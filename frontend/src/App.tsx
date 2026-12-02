@@ -335,128 +335,134 @@ export function App() {
         onToggleTheme={handleToggleTheme}
       />
 
-      <main className="no-print mx-auto w-full max-w-7xl flex-1 px-3 sm:px-6 lg:px-8 py-4 space-y-4">
-        <FilterPanel
-          searchQuery={searchQuery}
-          onSearchChange={setSearchQuery}
-          selectedRegion={selectedRegion}
-          onRegionChange={setSelectedRegion}
-          selectedStage={selectedStage}
-          onStageChange={setSelectedStage}
-          selectedCluster={selectedCluster}
-          onClusterChange={setSelectedCluster}
-          selectedSpecialty={selectedSpecialty}
-          onSpecialtyChange={setSelectedSpecialty}
-          selectedTag={selectedTag}
-          onTagChange={setSelectedTag}
-          regionCounts={regionCounts}
-          stageCounts={stageCounts}
-          popularTags={popularTags}
-        />
-
-        {activeRegionMeta && (
-          <div className="flex items-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50/70 px-3.5 py-2 text-xs text-indigo-950 dark:border-indigo-800/70 dark:bg-indigo-950/50 dark:text-indigo-200">
-            <Sparkles className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400 shrink-0" />
-            <span>
-              <strong>
-                {activeRegionMeta.flag} {activeRegionMeta.label}:
-              </strong>{" "}
-              {activeRegionMeta.description}
-            </span>
-          </div>
-        )}
-
-        {loading && (
-          <div className="flex flex-col items-center justify-center py-20 text-slate-500 dark:text-slate-400">
-            <Loader2 className="h-8 w-8 animate-spin text-indigo-600 dark:text-indigo-400 mb-3" />
-            <p className="text-sm font-medium">Startaplar bazasi yuklanmoqda...</p>
-          </div>
-        )}
-
-        {error && (
-          <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-center text-rose-800 dark:border-rose-800/70 dark:bg-rose-950/40 dark:text-rose-200">
-            <AlertTriangle className="mx-auto h-7 w-7 text-rose-600 dark:text-rose-400 mb-2" />
-            <p className="font-semibold">Ma’lumotlarni yuklashda xatolik yuz berdi</p>
-            <p className="text-sm mt-1 text-rose-700 dark:text-rose-300">{error}</p>
-          </div>
-        )}
-
-        {!loading && !error && sortedStartups.length === 0 && (
-          <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center dark:border-slate-800 dark:bg-slate-900">
-            <p className="text-base font-semibold text-slate-800 dark:text-slate-100">
-              Tanlangan filtrlar bo‘yicha startap topilmadi
-            </p>
-            <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
-              Qidiruv so‘zini o‘zgartiring yoki filtrlarni tozalab qayta urinib ko‘ring.
-            </p>
-            <button
-              type="button"
-              onClick={handleResetFilters}
-              className="mt-4 min-h-[40px] rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 active:bg-indigo-800 transition-colors duration-100"
-            >
-              Barcha startaplarni ko‘rsatish
-            </button>
-          </div>
-        )}
-
-        {!loading && !error && sortedStartups.length > 0 && (
-          <>
-            {/* Yengil hisoblagich va Saralash qatori */}
-            <div className="flex flex-wrap items-center justify-between gap-2 px-1">
-              <p className="text-xs sm:text-[13px] font-medium text-slate-500 dark:text-slate-400">
-                {sortedStartups.length === startups.length ? (
-                  <>
-                    Jami <strong className="text-slate-800 dark:text-slate-200">{startups.length}</strong> ta startap
-                  </>
-                ) : (
-                  <>
-                    Topildi: <strong className="text-slate-800 dark:text-slate-200">{sortedStartups.length}</strong> / {startups.length} ta startap
-                  </>
-                )}
-              </p>
-
-              <div className="flex items-center gap-2">
-                <label
-                  htmlFor="sort-select"
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 dark:text-slate-400 shrink-0"
-                >
-                  <ArrowUpDown className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400" />
-                  <span>Saralash:</span>
-                </label>
-                <select
-                  id="sort-select"
-                  value={sortMode}
-                  onChange={(e) => setSortMode(e.target.value as SortMode)}
-                  className="min-h-[36px] rounded-xl border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-800 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
-                >
-                  <option value="random">Tavsiya (Aralash)</option>
-                  <option value="newest">Eng yangilari (Yil ↓)</option>
-                  <option value="funded">Investitsiyasi borlar</option>
-                  <option value="name">Nomi bo‘yicha (A–Z)</option>
-                </select>
-              </div>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-5">
-              {paginatedStartups.map((startup) => (
-                <SimpleStartupCard
-                  key={startup.id}
-                  startup={startup}
-                  onOpen={handleOpenStartup}
-                  onQuickPrint={handlePrintStartup}
-                />
-              ))}
-            </div>
-
-            <Pagination
-              currentPage={safePage}
-              totalPages={totalPages}
-              totalItems={sortedStartups.length}
-              pageSize={PAGE_SIZE}
-              onPageChange={handlePageChange}
+      <main className="no-print mx-auto w-full max-w-7xl flex-1 px-3 sm:px-6 lg:px-8 py-4 lg:py-6">
+        <div className="flex flex-col lg:flex-row lg:items-start gap-4 lg:gap-6">
+          <aside className="w-full lg:w-72 xl:w-[300px] lg:shrink-0 lg:sticky lg:top-4 lg:max-h-[calc(100vh-2rem)] lg:overflow-y-auto no-scrollbar">
+            <FilterPanel
+              searchQuery={searchQuery}
+              onSearchChange={setSearchQuery}
+              selectedRegion={selectedRegion}
+              onRegionChange={setSelectedRegion}
+              selectedStage={selectedStage}
+              onStageChange={setSelectedStage}
+              selectedCluster={selectedCluster}
+              onClusterChange={setSelectedCluster}
+              selectedSpecialty={selectedSpecialty}
+              onSpecialtyChange={setSelectedSpecialty}
+              selectedTag={selectedTag}
+              onTagChange={setSelectedTag}
+              regionCounts={regionCounts}
+              stageCounts={stageCounts}
+              popularTags={popularTags}
             />
-          </>
-        )}
+          </aside>
+
+          <div className="flex-1 min-w-0 space-y-4">
+            {activeRegionMeta && (
+              <div className="flex items-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50/70 px-3.5 py-2 text-xs text-indigo-950 dark:border-indigo-800/70 dark:bg-indigo-950/50 dark:text-indigo-200">
+                <Sparkles className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400 shrink-0" />
+                <span>
+                  <strong>
+                    {activeRegionMeta.flag} {activeRegionMeta.label}:
+                  </strong>{" "}
+                  {activeRegionMeta.description}
+                </span>
+              </div>
+            )}
+
+            {loading && (
+              <div className="flex flex-col items-center justify-center py-20 text-slate-500 dark:text-slate-400">
+                <Loader2 className="h-8 w-8 animate-spin text-indigo-600 dark:text-indigo-400 mb-3" />
+                <p className="text-sm font-medium">Startaplar bazasi yuklanmoqda...</p>
+              </div>
+            )}
+
+            {error && (
+              <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-center text-rose-800 dark:border-rose-800/70 dark:bg-rose-950/40 dark:text-rose-200">
+                <AlertTriangle className="mx-auto h-7 w-7 text-rose-600 dark:text-rose-400 mb-2" />
+                <p className="font-semibold">Ma’lumotlarni yuklashda xatolik yuz berdi</p>
+                <p className="text-sm mt-1 text-rose-700 dark:text-rose-300">{error}</p>
+              </div>
+            )}
+
+            {!loading && !error && sortedStartups.length === 0 && (
+              <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center dark:border-slate-800 dark:bg-slate-900">
+                <p className="text-base font-semibold text-slate-800 dark:text-slate-100">
+                  Tanlangan filtrlar bo‘yicha startap topilmadi
+                </p>
+                <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
+                  Qidiruv so‘zini o‘zgartiring yoki filtrlarni tozalab qayta urinib ko‘ring.
+                </p>
+                <button
+                  type="button"
+                  onClick={handleResetFilters}
+                  className="mt-4 min-h-[40px] rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 active:bg-indigo-800 transition-colors duration-100"
+                >
+                  Barcha startaplarni ko‘rsatish
+                </button>
+              </div>
+            )}
+
+            {!loading && !error && sortedStartups.length > 0 && (
+              <>
+                {/* Yengil hisoblagich va Saralash qatori */}
+                <div className="flex flex-wrap items-center justify-between gap-2 px-1">
+                  <p className="text-xs sm:text-[13px] font-medium text-slate-500 dark:text-slate-400">
+                    {sortedStartups.length === startups.length ? (
+                      <>
+                        Jami <strong className="text-slate-800 dark:text-slate-200">{startups.length}</strong> ta startap
+                      </>
+                    ) : (
+                      <>
+                        Topildi: <strong className="text-slate-800 dark:text-slate-200">{sortedStartups.length}</strong> / {startups.length} ta startap
+                      </>
+                    )}
+                  </p>
+
+                  <div className="flex items-center gap-2">
+                    <label
+                      htmlFor="sort-select"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 dark:text-slate-400 shrink-0"
+                    >
+                      <ArrowUpDown className="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400" />
+                      <span>Saralash:</span>
+                    </label>
+                    <select
+                      id="sort-select"
+                      value={sortMode}
+                      onChange={(e) => setSortMode(e.target.value as SortMode)}
+                      className="min-h-[36px] rounded-xl border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-800 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+                    >
+                      <option value="random">Tavsiya (Aralash)</option>
+                      <option value="newest">Eng yangilari (Yil ↓)</option>
+                      <option value="funded">Investitsiyasi borlar</option>
+                      <option value="name">Nomi bo‘yicha (A–Z)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-4 sm:gap-5">
+                  {paginatedStartups.map((startup) => (
+                    <SimpleStartupCard
+                      key={startup.id}
+                      startup={startup}
+                      onOpen={handleOpenStartup}
+                      onQuickPrint={handlePrintStartup}
+                    />
+                  ))}
+                </div>
+
+                <Pagination
+                  currentPage={safePage}
+                  totalPages={totalPages}
+                  totalItems={sortedStartups.length}
+                  pageSize={PAGE_SIZE}
+                  onPageChange={handlePageChange}
+                />
+              </>
+            )}
+          </div>
+        </div>
       </main>
 
       <footer className="no-print border-t border-slate-200 bg-white py-4 mt-8 dark:border-slate-800 dark:bg-slate-900">
