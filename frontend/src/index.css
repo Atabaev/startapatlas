@@ -3,9 +3,27 @@
 @tailwind utilities;
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
+  button,
+  a,
+  select,
+  input {
+    touch-action: manipulation;
   }
+}
+
+/* 60 FPS card rendering: browser skips offscreen layout/paint until scrolled near */
+.card-perf {
+  content-visibility: auto;
+  contain-intrinsic-size: 280px 320px;
+}
+
+/* Clean horizontal scroll strip on mobile without ugly scrollbars */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 .print-only {
@@ -31,5 +49,9 @@
 
   .print-only {
     display: block !important;
+  }
+
+  .card-perf {
+    content-visibility: visible;
   }
 }

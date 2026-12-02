@@ -37,11 +37,16 @@ export function StartupModal({
 
   useEffect(() => {
     if (!startup) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
     const handleKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
     };
     window.addEventListener("keydown", handleKey);
-    return () => window.removeEventListener("keydown", handleKey);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", handleKey);
+    };
   }, [startup, onClose]);
 
   if (!startup) return null;
@@ -64,21 +69,21 @@ export function StartupModal({
 
   return (
     <div
-      className="no-print fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 p-2 sm:p-4 backdrop-blur-sm"
+      className="no-print fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 p-2 sm:p-4"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-startup-title"
     >
       <div
-        className="relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-2xl bg-white shadow-2xl border border-slate-200"
+        className="relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-2xl bg-white shadow-lg border border-slate-200"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Sticky modal header */}
-        <div className="sticky top-0 z-10 flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-white/95 backdrop-blur px-5 py-4">
+        {/* Solid sticky modal header for fast scrolling */}
+        <div className="sticky top-0 z-10 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-4 sm:px-5 py-3">
           <div className="flex flex-wrap items-center gap-2">
             <span
-              className={`inline-flex items-center gap-1 rounded-full border px-3 py-1 text-xs font-semibold ${
+              className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-semibold ${
                 REGION_BADGE_CLASSES[startup.region]
               }`}
             >
@@ -94,7 +99,7 @@ export function StartupModal({
             <button
               type="button"
               onClick={handleCopyShareLink}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition"
+              className="inline-flex min-h-[40px] sm:min-h-[34px] items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 active:bg-slate-100 transition-colors duration-100"
             >
               {copied ? (
                 <>
@@ -104,7 +109,7 @@ export function StartupModal({
               ) : (
                 <>
                   <Share2 className="h-3.5 w-3.5" />
-                  <span className="hidden sm:inline">Havolani ulashish</span>
+                  <span className="hidden sm:inline">Ulashish</span>
                 </>
               )}
             </button>
@@ -112,17 +117,17 @@ export function StartupModal({
             <button
               type="button"
               onClick={() => onPrint(startup)}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-indigo-700 shadow-sm transition"
+              className="inline-flex min-h-[40px] sm:min-h-[34px] items-center gap-1.5 rounded-xl bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-indigo-700 active:bg-indigo-800 transition-colors duration-100"
             >
               <Printer className="h-3.5 w-3.5" />
-              <span>Dars uchun Handout (PDF / Print)</span>
+              <span>A4 Handout (PDF)</span>
             </button>
 
             <button
               type="button"
               onClick={onClose}
               aria-label="Yopish"
-              className="rounded-xl p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 transition"
+              className="inline-flex min-h-[40px] min-w-[40px] sm:min-h-[34px] sm:min-w-[34px] items-center justify-center rounded-xl text-slate-500 hover:bg-slate-100 hover:text-slate-700 active:bg-slate-200 transition-colors duration-100"
             >
               <X className="h-5 w-5" />
             </button>
@@ -130,7 +135,7 @@ export function StartupModal({
         </div>
 
         {/* Body */}
-        <div className="p-5 sm:p-7 space-y-6">
+        <div className="p-4 sm:p-7 space-y-5">
           {/* Title & official website */}
           <div>
             <div className="flex flex-wrap items-baseline justify-between gap-3">
@@ -142,16 +147,16 @@ export function StartupModal({
                   href={startup.website}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 transition"
+                  className="inline-flex min-h-[36px] items-center gap-1.5 rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 transition-colors duration-100"
                 >
                   <span>Rasmiy sayt</span>
                   <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               )}
             </div>
-            <p className="mt-2 text-base text-slate-600 leading-relaxed">{startup.tagline}</p>
+            <p className="mt-2 text-sm sm:text-base text-slate-600 leading-relaxed">{startup.tagline}</p>
 
-            <div className="mt-4 flex flex-wrap gap-2">
+            <div className="mt-3.5 flex flex-wrap gap-1.5">
               {startup.clusters.map((clusterId) => {
                 const cluster = getClusterById(clusterId);
                 if (!cluster) return null;
@@ -169,33 +174,33 @@ export function StartupModal({
           </div>
 
           {/* 4 core sections */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="rounded-2xl border border-rose-200 bg-rose-50/50 p-4 sm:p-5">
-              <div className="mb-2 flex items-center gap-2 text-sm font-bold text-rose-900">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div className="rounded-2xl border border-rose-200 bg-rose-50/50 p-4">
+              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-rose-900">
                 <AlertCircle className="h-4 w-4 text-rose-600 shrink-0" />
                 <span>1. Muammo (Problem)</span>
               </div>
               <p className="text-sm leading-relaxed text-slate-700">{startup.problem}</p>
             </div>
 
-            <div className="rounded-2xl border border-sky-200 bg-sky-50/50 p-4 sm:p-5">
-              <div className="mb-2 flex items-center gap-2 text-sm font-bold text-sky-900">
+            <div className="rounded-2xl border border-sky-200 bg-sky-50/50 p-4">
+              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-sky-900">
                 <Compass className="h-4 w-4 text-sky-600 shrink-0" />
                 <span>2. Muammoni qanday topishgan? (Customer Discovery)</span>
               </div>
               <p className="text-sm leading-relaxed text-slate-700">{startup.customer_discovery}</p>
             </div>
 
-            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4 sm:p-5">
-              <div className="mb-2 flex items-center gap-2 text-sm font-bold text-emerald-900">
+            <div className="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4">
+              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-emerald-900">
                 <Wrench className="h-4 w-4 text-emerald-600 shrink-0" />
                 <span>3. Yechim va Qanday ishlaydi</span>
               </div>
               <p className="text-sm leading-relaxed text-slate-700">{startup.solution}</p>
             </div>
 
-            <div className="rounded-2xl border border-amber-300 bg-amber-50/70 p-4 sm:p-5">
-              <div className="mb-2 flex items-center gap-2 text-sm font-bold text-amber-950">
+            <div className="rounded-2xl border border-amber-300 bg-amber-50/70 p-4">
+              <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-amber-950">
                 <Lightbulb className="h-4 w-4 text-amber-600 shrink-0" />
                 <span>4. ASTIEDU talabasi uchun «Andijoncha moslashtirish» g‘oyasi</span>
               </div>
@@ -206,18 +211,18 @@ export function StartupModal({
           </div>
 
           {/* ASTIEDU unified directions */}
-          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:p-5 space-y-3">
+          <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-3">
             <div className="flex items-center gap-2 text-sm font-bold text-slate-900">
               <GraduationCap className="h-4 w-4 text-indigo-600" />
               <span>Mos keladigan ASTIEDU yo‘nalishlari</span>
             </div>
 
             {specialties.length > 0 && (
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-1.5">
                 {specialties.map((item) => (
                   <span
                     key={item.id}
-                    className="inline-flex items-center rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-800"
+                    className="inline-flex items-center rounded-xl border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-800"
                   >
                     {item.name}
                   </span>
@@ -226,7 +231,7 @@ export function StartupModal({
             )}
 
             {/* Tags */}
-            <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-200/70">
+            <div className="flex flex-wrap items-center gap-1.5 pt-2 border-t border-slate-200/70">
               <span className="text-xs font-semibold text-slate-500">Teglar:</span>
               {startup.tags.map((tag) => (
                 <button
@@ -236,7 +241,7 @@ export function StartupModal({
                     onTagClick(tag);
                     onClose();
                   }}
-                  className="rounded-full border border-indigo-200 bg-white px-2.5 py-0.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 transition"
+                  className="min-h-[32px] sm:min-h-[26px] rounded-full border border-indigo-200 bg-white px-2.5 py-0.5 text-xs font-semibold text-indigo-700 hover:bg-indigo-50 active:bg-indigo-100 transition-colors duration-100"
                 >
                   #{tag}
                 </button>

@@ -9,6 +9,7 @@ from typing import Any
 
 PIPELINE_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = PIPELINE_DIR.parent
+ENV_FILE = PIPELINE_DIR / ".env"
 RAW_DIR = PIPELINE_DIR / "raw"
 SEED_JSON = PIPELINE_DIR / "seed_startups.json"
 OUTPUT_JSON = PROJECT_ROOT / "frontend" / "public" / "data" / "startups.json"

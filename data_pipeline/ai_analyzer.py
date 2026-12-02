@@ -14,6 +14,7 @@ from google import genai
 from pydantic import BaseModel, Field
 
 from config import (
+    ENV_FILE,
     OUTPUT_JSON,
     PROCESSED_INDEX,
     RAW_DIR,
@@ -197,7 +198,7 @@ def analyze_and_merge(
     model: str = DEFAULT_MODEL,
 ) -> int:
     """Filter and analyze raw items with Gemini API and append valid startups to startups.json."""
-    load_dotenv()
+    load_dotenv(ENV_FILE)
     ensure_dirs()
 
     if not OUTPUT_JSON.exists() and SEED_JSON.exists():
@@ -243,37 +244,46 @@ def analyze_and_merge(
         )
         print(f"[AI] ({idx}/{len(pending)}) Tahlil qilinmoqda: {source_url or 'noma‘lum manba'}")
 
-        try:
-            interaction = client.interactions.create(
-                model=model,
-                input=prompt_text,
-                system_instruction=system_instruction,
-                generation_config={"temperature": 0.2},
-                response_format={
-                    "type": "text",
-                    "mime_type": "application/json",
-                    "schema": schema,
-                },
-                store=False,
-            )
-            parsed = StartupExtraction.model_validate_json(interaction.output_text or "{}")
-            record = _normalize_record(parsed, item, allowed_clusters, allowed_codes)
+        for attempt in range(3):
+            try:
+                interaction = client.interactions.create(
+                    model=model,
+                    input=prompt_text,
+                    system_instruction=system_instruction,
+                    generation_config={"temperature": 0.2},
+                    response_format={
+                        "type": "text",
+                        "mime_type": "application/json",
+                        "schema": schema,
+                    },
+                    store=False,
+                )
+                parsed = StartupExtraction.model_validate_json(interaction.output_text or "{}")
+                record = _normalize_record(parsed, item, allowed_clusters, allowed_codes)
 
-            if source_url:
-                processed_urls.add(source_url)
+                if source_url:
+                    processed_urls.add(source_url)
 
-            if not record:
-                print(f"  -> O‘tkazib yuborildi (startap emas): {parsed.rejection_reason}")
-            elif record["id"] in existing_ids or record["name"].lower() in existing_names:
-                print(f"  -> Allaqachon bazada mavjud: {record['name']}")
-            else:
-                startups.append(record)
-                existing_ids.add(record["id"])
-                existing_names.add(record["name"].lower())
-                added_count += 1
-                print(f"  -> Qo‘shildi: {record['name']} [{record['region']}] {record['clusters']}")
-        except Exception as exc:
-            print(f"  -> Gemini tahlil xatosi: {exc}")
+                if not record:
+                    print(f"  -> O‘tkazib yuborildi (startap emas): {parsed.rejection_reason}")
+                elif record["id"] in existing_ids or record["name"].lower() in existing_names:
+                    print(f"  -> Allaqachon bazada mavjud: {record['name']}")
+                else:
+                    startups.append(record)
+                    existing_ids.add(record["id"])
+                    existing_names.add(record["name"].lower())
+                    added_count += 1
+                    print(f"  -> Qo‘shildi: {record['name']} [{record['region']}] {record['clusters']}")
+                break
+            except Exception as exc:
+                msg = str(exc)
+                if ("429" in msg or "RESOURCE_EXHAUSTED" in msg or "503" in msg) and attempt < 2:
+                    wait_sec = 20 * (attempt + 1)
+                    print(f"  -> Limit/vaqtinchalik xato, {wait_sec} soniya kutilmoqda...")
+                    time.sleep(wait_sec)
+                    continue
+                print(f"  -> Gemini tahlil xatosi: {exc}")
+                break
 
         if not dry_run and idx % 5 == 0:
             _persist_progress(db, startups, processed_urls)

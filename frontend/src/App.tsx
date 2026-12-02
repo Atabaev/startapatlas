@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { AlertTriangle, Loader2, Sparkles } from "lucide-react";
 import { FilterPanel } from "./components/FilterPanel";
 import { Header } from "./components/Header";
@@ -16,12 +16,20 @@ import {
 
 const PAGE_SIZE = 12;
 
+interface IndexedStartup {
+  startup: Startup;
+  searchText: string;
+  clusterSet: Set<string>;
+  tagSet: Set<string>;
+}
+
 export function App() {
   const [database, setDatabase] = useState<StartupDatabase | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
   const [searchQuery, setSearchQuery] = useState("");
+  const [debouncedQuery, setDebouncedQuery] = useState("");
   const [selectedRegion, setSelectedRegion] = useState<RegionId | "all">("all");
   const [selectedCluster, setSelectedCluster] = useState<string | "all">("all");
   const [selectedSpecialty, setSelectedSpecialty] = useState<string | "all">("all");
@@ -65,7 +73,48 @@ export function App() {
     };
   }, []);
 
+  // 250ms debounce for zero-jank typing across 300+ startups
+  useEffect(() => {
+    const trimmed = searchQuery.trim();
+    if (!trimmed) {
+      setDebouncedQuery("");
+      return;
+    }
+    const timer = window.setTimeout(() => {
+      setDebouncedQuery(trimmed.toLowerCase().replace(/^#/, ""));
+    }, 250);
+    return () => window.clearTimeout(timer);
+  }, [searchQuery]);
+
   const startups = database?.startups ?? [];
+
+  // Pre-build lowercase search strings & Sets once per dataset load
+  const indexedStartups = useMemo<IndexedStartup[]>(() => {
+    return startups.map((s) => {
+      const specNames = getStartupSpecialties(s).map((sp) => sp.name);
+      const searchText = [
+        s.name,
+        s.tagline,
+        s.country,
+        s.problem,
+        s.customer_discovery,
+        s.solution,
+        s.andijan_adaptation,
+        ...specNames,
+        ...s.tags,
+        ...s.specialty_codes,
+      ]
+        .join(" ")
+        .toLowerCase();
+
+      return {
+        startup: s,
+        searchText,
+        clusterSet: new Set(s.clusters),
+        tagSet: new Set(s.tags),
+      };
+    });
+  }, [startups]);
 
   const regionCounts = useMemo(() => {
     const counts: Record<string, number> = { all: startups.length };
@@ -90,46 +139,32 @@ export function App() {
   }, [startups]);
 
   const filteredStartups = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase().replace(/^#/, "");
-    return startups.filter((s) => {
-      if (selectedRegion !== "all" && s.region !== selectedRegion) return false;
-      if (selectedCluster !== "all" && !s.clusters.includes(selectedCluster)) return false;
+    const result: Startup[] = [];
+    for (const item of indexedStartups) {
+      const { startup: s, searchText, clusterSet, tagSet } = item;
+      if (selectedRegion !== "all" && s.region !== selectedRegion) continue;
+      if (selectedCluster !== "all" && !clusterSet.has(selectedCluster)) continue;
       if (selectedSpecialty !== "all" && !startupMatchesSpecialty(s, selectedSpecialty)) {
-        return false;
+        continue;
       }
-      if (selectedTag !== "all" && !s.tags.includes(selectedTag)) return false;
-
-      if (!q) return true;
-      const specNames = getStartupSpecialties(s).map((sp) => sp.name);
-      const haystack = [
-        s.name,
-        s.tagline,
-        s.country,
-        s.problem,
-        s.customer_discovery,
-        s.solution,
-        s.andijan_adaptation,
-        ...specNames,
-        ...s.tags,
-        ...s.specialty_codes,
-      ]
-        .join(" ")
-        .toLowerCase();
-      return haystack.includes(q);
-    });
+      if (selectedTag !== "all" && !tagSet.has(selectedTag)) continue;
+      if (debouncedQuery && !searchText.includes(debouncedQuery)) continue;
+      result.push(s);
+    }
+    return result;
   }, [
-    startups,
-    searchQuery,
+    indexedStartups,
+    debouncedQuery,
     selectedRegion,
     selectedCluster,
     selectedSpecialty,
     selectedTag,
   ]);
 
-  // Reset to page 1 whenever filters change
+  // Reset to page 1 whenever active filters change
   useEffect(() => {
     setCurrentPage(1);
-  }, [searchQuery, selectedRegion, selectedCluster, selectedSpecialty, selectedTag]);
+  }, [debouncedQuery, selectedRegion, selectedCluster, selectedSpecialty, selectedTag]);
 
   const totalPages = Math.max(1, Math.ceil(filteredStartups.length / PAGE_SIZE));
   const safePage = Math.min(currentPage, totalPages);
@@ -145,42 +180,54 @@ export function App() {
     selectedSpecialty !== "all" ||
     selectedTag !== "all";
 
-  const handleResetFilters = () => {
+  const handleResetFilters = useCallback(() => {
     setSearchQuery("");
+    setDebouncedQuery("");
     setSelectedRegion("all");
     setSelectedCluster("all");
     setSelectedSpecialty("all");
     setSelectedTag("all");
     setCurrentPage(1);
-  };
+  }, []);
 
-  const handlePageChange = (page: number) => {
-    const next = Math.max(1, Math.min(page, totalPages));
-    setCurrentPage(next);
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
+  const handlePageChange = useCallback(
+    (page: number) => {
+      const next = Math.max(1, Math.min(page, totalPages));
+      setCurrentPage(next);
+      window.requestAnimationFrame(() => {
+        window.scrollTo({ top: 0 });
+      });
+    },
+    [totalPages]
+  );
 
-  const handleOpenStartup = (startup: Startup) => {
+  const handleOpenStartup = useCallback((startup: Startup) => {
     setActiveStartup(startup);
     setPrintTarget(startup);
     const url = new URL(window.location.href);
     url.searchParams.set("startup", startup.id);
     window.history.replaceState({}, "", url.toString());
-  };
+  }, []);
 
-  const handleCloseModal = () => {
+  const handleCloseModal = useCallback(() => {
     setActiveStartup(null);
     const url = new URL(window.location.href);
     url.searchParams.delete("startup");
     window.history.replaceState({}, "", url.toString());
-  };
+  }, []);
 
-  const handlePrintStartup = (startup: Startup) => {
+  const handlePrintStartup = useCallback((startup: Startup) => {
     setPrintTarget(startup);
-    window.setTimeout(() => {
-      window.print();
-    }, 60);
-  };
+    window.requestAnimationFrame(() => {
+      window.setTimeout(() => {
+        window.print();
+      }, 40);
+    });
+  }, []);
+
+  const handleTagClick = useCallback((tag: string) => {
+    setSelectedTag(tag);
+  }, []);
 
   const activeRegionMeta =
     selectedRegion !== "all" ? getRegionById(selectedRegion) : undefined;
@@ -195,7 +242,7 @@ export function App() {
         onResetFilters={handleResetFilters}
       />
 
-      <main className="no-print mx-auto w-full max-w-7xl flex-1 px-4 sm:px-6 lg:px-8 py-4 space-y-4">
+      <main className="no-print mx-auto w-full max-w-7xl flex-1 px-3 sm:px-6 lg:px-8 py-4 space-y-4">
         <FilterPanel
           searchQuery={searchQuery}
           onSearchChange={setSearchQuery}
@@ -239,7 +286,7 @@ export function App() {
         )}
 
         {!loading && !error && filteredStartups.length === 0 && (
-          <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center shadow-sm">
+          <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center">
             <p className="text-base font-semibold text-slate-800">
               Tanlangan filtrlar bo‘yicha startap topilmadi
             </p>
@@ -249,7 +296,7 @@ export function App() {
             <button
               type="button"
               onClick={handleResetFilters}
-              className="mt-4 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 transition"
+              className="mt-4 min-h-[40px] rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 active:bg-indigo-800 transition-colors duration-100"
             >
               Barcha startaplarni ko‘rsatish
             </button>
@@ -265,7 +312,7 @@ export function App() {
                   startup={startup}
                   onOpen={handleOpenStartup}
                   onQuickPrint={handlePrintStartup}
-                  onTagClick={(tag) => setSelectedTag(tag)}
+                  onTagClick={handleTagClick}
                 />
               ))}
             </div>
@@ -281,7 +328,7 @@ export function App() {
         )}
       </main>
 
-      <footer className="no-print border-t border-slate-200 bg-white py-5 mt-8">
+      <footer className="no-print border-t border-slate-200 bg-white py-4 mt-8">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
           <span>
             ASTIEDU Startap Ensiklopediyasi • Andijon davlat texnika instituti Startap klubi
@@ -294,7 +341,7 @@ export function App() {
         startup={activeStartup}
         onClose={handleCloseModal}
         onPrint={handlePrintStartup}
-        onTagClick={(tag) => setSelectedTag(tag)}
+        onTagClick={handleTagClick}
       />
 
       <PrintHandout startup={printTarget ?? activeStartup} />

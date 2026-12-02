@@ -1,7 +1,12 @@
 import { useState } from "react";
 import { ChevronDown, ChevronUp, Compass, Filter, Hash, Search, SlidersHorizontal, X } from "lucide-react";
 import type { RegionId } from "../types/startup";
-import { getClusterById, getSpecialtyOptions, taxonomy } from "../utils/taxonomyHelpers";
+import {
+  getClusterById,
+  getSpecialtyById,
+  getSpecialtyOptions,
+  taxonomy,
+} from "../utils/taxonomyHelpers";
 
 interface FilterPanelProps {
   searchQuery: string;
@@ -43,34 +48,33 @@ export function FilterPanel({
   const selectedClusterObj =
     selectedCluster !== "all" ? getClusterById(selectedCluster) : undefined;
   const selectedSpecialtyObj =
-    selectedSpecialty !== "all"
-      ? specialtyOptions.find((s) => s.id === selectedSpecialty)
-      : undefined;
+    selectedSpecialty !== "all" ? getSpecialtyById(selectedSpecialty) : undefined;
 
   return (
     <section className="no-print space-y-2.5">
       {/* Ixcham asosiy qator: Qidiruv + Filtr tugmasi + 4 ta miqyos */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-2.5 sm:p-3 shadow-sm space-y-2.5">
+      <div className="rounded-2xl border border-slate-200 bg-white p-2.5 sm:p-3 space-y-2.5">
         <div className="flex flex-col sm:flex-row gap-2">
-          {/* Qidiruv */}
+          {/* Qidiruv (44px+ mobil touch target) */}
           <div className="relative flex-1">
             <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
               id="startup-search"
-              type="text"
+              type="search"
+              enterKeyHint="search"
               value={searchQuery}
               onChange={(e) => onSearchChange(e.target.value)}
               placeholder="Qidirish: IoT, paxta, avto, quyosh..."
-              className="w-full rounded-xl border border-slate-300 bg-white py-2 pl-9 pr-8 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
+              className="min-h-[44px] sm:min-h-[40px] w-full rounded-xl border border-slate-300 bg-white py-2 pl-9 pr-10 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={() => onSearchChange("")}
                 aria-label="Qidiruvni tozalash"
-                className="absolute right-2 top-1/2 -translate-y-1/2 rounded-md p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-600"
+                className="absolute right-1.5 top-1/2 -translate-y-1/2 rounded-lg p-2 text-slate-400 hover:bg-slate-100 hover:text-slate-600 active:bg-slate-200"
               >
-                <X className="h-3.5 w-3.5" />
+                <X className="h-4 w-4" />
               </button>
             )}
           </div>
@@ -80,7 +84,7 @@ export function FilterPanel({
             type="button"
             onClick={() => setFiltersExpanded((prev) => !prev)}
             aria-expanded={filtersExpanded}
-            className={`inline-flex items-center justify-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-semibold transition shrink-0 ${
+            className={`inline-flex min-h-[44px] sm:min-h-[40px] items-center justify-center gap-2 rounded-xl border px-3.5 py-2 text-xs sm:text-sm font-semibold transition-colors duration-100 active:scale-[0.99] shrink-0 ${
               filtersExpanded || activeAdvancedCount > 0
                 ? "border-indigo-300 bg-indigo-50 text-indigo-700 hover:bg-indigo-100"
                 : "border-slate-300 bg-slate-50 text-slate-700 hover:bg-slate-100"
@@ -101,12 +105,12 @@ export function FilterPanel({
           </button>
         </div>
 
-        {/* 4 ta miqyos: bir qatorda ixcham scroll/pill ko'rinishida */}
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+        {/* 4 ta miqyos: mobilda qulay suriladigan, 44px touch target */}
+        <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5">
           <button
             type="button"
             onClick={() => onRegionChange("all")}
-            className={`inline-flex shrink-0 items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
+            className={`inline-flex min-h-[40px] sm:min-h-[34px] shrink-0 items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors duration-100 active:scale-[0.98] ${
               selectedRegion === "all"
                 ? "border-indigo-600 bg-indigo-600 text-white"
                 : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100"
@@ -130,7 +134,7 @@ export function FilterPanel({
                 type="button"
                 onClick={() => onRegionChange(region.id)}
                 title={region.description}
-                className={`inline-flex shrink-0 items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
+                className={`inline-flex min-h-[40px] sm:min-h-[34px] shrink-0 items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors duration-100 active:scale-[0.98] ${
                   active
                     ? "border-indigo-600 bg-indigo-600 text-white"
                     : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100"
@@ -153,7 +157,7 @@ export function FilterPanel({
 
         {/* Filtr yopiq paytida tanlangan faol filtrlarni ixcham chip qilib ko'rsatish */}
         {!filtersExpanded && activeAdvancedCount > 0 && (
-          <div className="flex flex-wrap items-center gap-1.5 pt-1 border-t border-slate-100 text-xs">
+          <div className="flex flex-wrap items-center gap-1.5 pt-1.5 border-t border-slate-100 text-xs">
             <span className="text-slate-400">Faol filtrlar:</span>
             {selectedClusterObj && (
               <button
@@ -162,7 +166,7 @@ export function FilterPanel({
                   onClusterChange("all");
                   onSpecialtyChange("all");
                 }}
-                className="inline-flex items-center gap-1 rounded-full bg-indigo-50 border border-indigo-200 px-2.5 py-0.5 font-semibold text-indigo-700 hover:bg-indigo-100"
+                className="inline-flex min-h-[32px] items-center gap-1 rounded-full bg-indigo-50 border border-indigo-200 px-2.5 py-0.5 font-semibold text-indigo-700 hover:bg-indigo-100 active:bg-indigo-200"
               >
                 <span>{selectedClusterObj.shortName}</span>
                 <X className="h-3 w-3" />
@@ -172,7 +176,7 @@ export function FilterPanel({
               <button
                 type="button"
                 onClick={() => onSpecialtyChange("all")}
-                className="inline-flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 font-semibold text-emerald-700 hover:bg-emerald-100"
+                className="inline-flex min-h-[32px] items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 font-semibold text-emerald-700 hover:bg-emerald-100 active:bg-emerald-200"
               >
                 <span>{selectedSpecialtyObj.name}</span>
                 <X className="h-3 w-3" />
@@ -182,7 +186,7 @@ export function FilterPanel({
               <button
                 type="button"
                 onClick={() => onTagChange("all")}
-                className="inline-flex items-center gap-1 rounded-full bg-slate-100 border border-slate-300 px-2.5 py-0.5 font-semibold text-slate-700 hover:bg-slate-200"
+                className="inline-flex min-h-[32px] items-center gap-1 rounded-full bg-slate-100 border border-slate-300 px-2.5 py-0.5 font-semibold text-slate-700 hover:bg-slate-200"
               >
                 <span>#{selectedTag}</span>
                 <X className="h-3 w-3" />
@@ -194,7 +198,7 @@ export function FilterPanel({
 
       {/* Yashiriladigan kengaytirilgan filtr paneli */}
       {filtersExpanded && (
-        <div className="rounded-2xl border border-indigo-200 bg-white p-3.5 sm:p-4 shadow-sm space-y-3">
+        <div className="rounded-2xl border border-indigo-200 bg-white p-3.5 sm:p-4 space-y-3">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <div>
               <label htmlFor="cluster-select" className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
@@ -208,7 +212,7 @@ export function FilterPanel({
                   onClusterChange(e.target.value);
                   onSpecialtyChange("all");
                 }}
-                className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
+                className="min-h-[44px] sm:min-h-[40px] w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
               >
                 <option value="all">Barcha 8 ta yo‘nalish klasteri</option>
                 {taxonomy.clusters.map((cluster) => (
@@ -228,7 +232,7 @@ export function FilterPanel({
                 id="specialty-select"
                 value={selectedSpecialty}
                 onChange={(e) => onSpecialtyChange(e.target.value)}
-                className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
+                className="min-h-[44px] sm:min-h-[40px] w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
               >
                 <option value="all">
                   Barcha yo‘nalishlar ({specialtyOptions.length} ta)
@@ -253,7 +257,7 @@ export function FilterPanel({
               <button
                 type="button"
                 onClick={() => onTagChange("all")}
-                className={`rounded-full px-2.5 py-1 text-xs font-medium transition border ${
+                className={`min-h-[36px] sm:min-h-[28px] rounded-full px-3 py-1 text-xs font-medium transition-colors duration-100 border active:scale-[0.98] ${
                   selectedTag === "all"
                     ? "border-slate-800 bg-slate-800 text-white"
                     : "border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100"
@@ -268,7 +272,7 @@ export function FilterPanel({
                     key={tag}
                     type="button"
                     onClick={() => onTagChange(active ? "all" : tag)}
-                    className={`rounded-full px-2.5 py-1 text-xs font-medium transition border ${
+                    className={`min-h-[36px] sm:min-h-[28px] rounded-full px-3 py-1 text-xs font-medium transition-colors duration-100 border active:scale-[0.98] ${
                       active
                         ? "border-indigo-600 bg-indigo-600 text-white"
                         : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-indigo-50 hover:text-indigo-700 hover:border-indigo-200"
