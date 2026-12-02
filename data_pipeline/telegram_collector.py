@@ -208,7 +208,7 @@ def main() -> None:
     )
     parser.add_argument("--limit", type=int, default=default_limit, help="Har bir kanaldan maksimal postlar")
     parser.add_argument("--delay", type=float, default=default_delay, help="Postlar orasidagi kutish (soniya)")
-    parser.add_argument("--since-days", type=int, default=90, help="Oxirgi necha kunlik postlarni olish")
+    parser.add_argument("--since-days", type=int, default=365, help="Oxirgi necha kunlik postlarni olish")
     args = parser.parse_args()
 
     channel_list = [c.strip() for c in args.channels.split(",") if c.strip()]

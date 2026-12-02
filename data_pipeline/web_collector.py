@@ -143,6 +143,44 @@ def _parse_rss_or_atom(
     return items
 
 
+async def collect_uzcombinator(
+    client: httpx.AsyncClient,
+    max_items: int,
+    delay_seconds: float,
+) -> list[dict[str, Any]]:
+    """Collect Uzbek startup detail pages listed in uzcombinator.uz sitemap."""
+    sitemap_xml = await _fetch_text(client, "https://uzcombinator.uz/sitemap.xml")
+    if not sitemap_xml:
+        return []
+
+    urls = re.findall(r"<loc>(https://uzcombinator\.uz/startup-directory/[^<]+)</loc>", sitemap_xml)
+    startup_urls = [u for u in dict.fromkeys(urls) if "/jobs/" not in u][:max_items]
+    items: list[dict[str, Any]] = []
+
+    for idx, url in enumerate(startup_urls, start=1):
+        html = await _fetch_text(client, url)
+        if html:
+            soup = BeautifulSoup(html, "html.parser")
+            for tag in soup(["script", "style", "nav", "footer"]):
+                tag.decompose()
+            text = _clean_text(soup.get_text(" ", strip=True))
+            if len(text) >= 80:
+                items.append(
+                    {
+                        "source_type": "web",
+                        "source_name": "UzCombinator.uz",
+                        "region_hint": "uzbekistan",
+                        "source_url": url,
+                        "raw_text": text[:3500],
+                        "collected_at": datetime.now(timezone.utc).isoformat(),
+                    }
+                )
+        if idx < len(startup_urls):
+            await asyncio.sleep(min(delay_seconds, 0.3))
+
+    return items
+
+
 async def collect_kunstartapi(
     client: httpx.AsyncClient,
     max_items: int,
@@ -368,6 +406,11 @@ async def collect_web_sources(
 
     collected: list[dict[str, Any]] = []
     async with httpx.AsyncClient(headers=DEFAULT_HEADERS) as client:
+        print("[Web] Manba tekshirilmoqda: UzCombinator.uz (sitemap + katalog)")
+        uzc_items = await collect_uzcombinator(client, max_per_source, delay_seconds)
+        print(f"[Web] UzCombinator.uz: {len(uzc_items)} ta startap sahifasi olindi")
+        collected.extend(uzc_items)
+
         print("[Web] Manba tekshirilmoqda: KunStartapi.uz (sitemap + batafsil sahifalar)")
         kun_items = await collect_kunstartapi(client, max_per_source, delay_seconds)
         print(f"[Web] KunStartapi.uz: {len(kun_items)} ta startap sahifasi olindi")

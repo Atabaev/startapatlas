@@ -4,7 +4,7 @@
     "institution": "Andijon davlat texnika instituti (ASTI) Startap klubi",
     "version": "1.0.0",
     "updated_at": "2026-12-02",
-    "total_count": 296
+    "total_count": 330
   },
   "startups": [
     {
@@ -11814,6 +11814,1371 @@
         "name": "Startup Choyxona",
         "url": "https://t.me/startup_choyxona/1089"
       },
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-carlink",
+      "name": "Carlink",
+      "tagline": "Avto-transport brokerlari uchun sotuv, dispatch va to‘lovlarni avtomatlashtiruvchi AI operatsion platforma",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://carlink.pro",
+      "founded_year": 2025,
+      "clusters": [
+        "auto_transport",
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "61010400",
+        "61040100",
+        "60610500",
+        "60410800",
+        "71010402"
+      ],
+      "tags": [
+        "avto",
+        "logistika",
+        "AI",
+        "CRM",
+        "B2B"
+      ],
+      "problem": "Avto-transport brokerlari har bir buyurtma (lead) uchun uchinchi tomon platformalariga katta pul sarflaydi, foyda marjasi past, mijozlar bazasi tarqoq va qo‘lda follow-up qilishda ko‘plab buyurtmalar uzilib qoladi.",
+      "customer_discovery": "Asoschilar Rustamjon Rashidov va Ulug‘bek Sobirov AQSh avto-transport logistikasi sohasida bevosita ishlab, brokerlarning asosiy yo‘qotishi — mavjud mijozlar bazasidan qayta foydalanmaslik va qo‘lda narx hisoblash ekanini aniqlashgan.",
+      "solution": "Dealer Portal, Broker CRM va Loadboard tizimlarini Central Dispatch hamda Super Dispatch bilan bog‘laydigan yagona platforma; AI agent esa avtomatik narx taklifi (quote) yuboradi, mijoz bilan aloqani davom ettiradi va to‘lovgacha olib boradi.",
+      "andijan_adaptation": "Mahalliy avtosalonlar va viloyatlararo avtotashuvchi kompaniyalar uchun mashina yetkazib berish marshrutini hisoblaydigan, bo‘sh qaytuvchi avtovozlarni yuk bilan bog‘laydigan B2B dispetcherlik tizimi yaratish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/carlink"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-thecargo",
+      "name": "TheCarGo",
+      "tagline": "Avtomobil tashish brokerlari uchun tezkor narxlash va avtomatik mijoz band qiluvchi AI broker agenti",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://thecargo.io",
+      "founded_year": 2025,
+      "clusters": [
+        "auto_transport",
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "61010400",
+        "61040100",
+        "60610500",
+        "60411200",
+        "71010402"
+      ],
+      "tags": [
+        "avto",
+        "logistika",
+        "AI",
+        "avtomatlashtirish",
+        "B2B"
+      ],
+      "problem": "Avto-tashish brokerlari kuniga 3 soatdan ortiq vaqtini mijozlarga qo‘lda narx aytish, SMS/qo‘ng‘iroq qilish va hujjatlarni rasmiylashtirishga sarflaydi, tungi vaqtda kelgan so‘rovlar esa javobsiz qolib ketadi.",
+      "customer_discovery": "Asoschi Ziyobek Turdiyev o‘zi avto-transport brokerlik kompaniyasini boshqarib, agentlarning qo‘lda ish yuritishdagi tartibsizligini ichkaridan ko‘rgan va shu og‘riqni avtomatlashtirishga kirishgan.",
+      "solution": "Tezkor narx hisoblagich, Central Dispatch va Super Dispatch bilan ikki tomonlama integratsiya hamda 24/7 rejimida mijozlar bilan muloqot qilib buyurtma band qiluvchi AI broker agenti.",
+      "andijan_adaptation": "Mahalliy yuk tashish (fura va gazel) dispetcherlari uchun Telegram va telefon qo‘ng‘iroqlaridan kelgan yuk so‘rovlariga masofaga qarab darhol narx chiqaruvchi AI dispetcher yordamchisini joriy qilish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/thecargo"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-amuflow",
+      "name": "AmuFlow",
+      "tagline": "Qo‘shimcha datchiklarsiz sun’iy yo‘ldosh va AI orqali dalalarni optimal sug‘orishni boshqarish platformasi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://amuflow.org",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "energy_renewables",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610500",
+        "60710900",
+        "60410100",
+        "70410104"
+      ],
+      "tags": [
+        "agro",
+        "AI",
+        "suv_tejamkorligi",
+        "suniy_yoldosh",
+        "arzon_yechim"
+      ],
+      "problem": "Dalalarni sug‘orish hanuz ob-havoga bog‘lanmagan qat’iy kalendar rejasiga tayanadi; raqobatchi tuproq datchiklari esa fermerlar uchun juda qimmat (~$5,000), oqibatda suv isrof bo‘ladi va ekinlar ildizi zararlanadi.",
+      "customer_discovery": "Texnik asoschi Alisher Ortikov qishloq xo‘jaligi suv iste’moli muammosini o‘rganib, fermerlar qimmat apparat sotib ololmasligini, ularga apparatsiz (zero-hardware) o‘zbek tilidagi aniq tavsiya kerakligini aniqlagan.",
+      "solution": "Ochiq sun’iy yo‘ldosh tasvirlari, ob-havo va tuproq ma’lumotlarini AI orqali tahlil qilib, bitta ilovada dalalar rentabelligi, jurnal va o‘zbek tilida kunlik sug‘orish rejasini beradi.",
+      "andijan_adaptation": "Mahalliy fermer xo‘jaliklari va suv iste’molchilari uyushmalarida kanal suvi taqsimotini nasos elektr sarfi bilan bog‘lab, nasos stansiyalari energiya tejamkorligini oshiruvchi modul qo‘shish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/amuflow"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-corobox",
+      "name": "Corobox",
+      "tagline": "Ishlab chiqarish konveyerlarida Edge-AI va kompyuter ko‘rishi orqali nuqsonli mahsulotlarni ajratish tizimi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://coroboxjoin.vercel.app",
+      "founded_year": 2025,
+      "clusters": [
+        "automation_robotics",
+        "machinery_metallurgy",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60710900",
+        "60711000",
+        "60710800",
+        "60610500",
+        "70710802"
+      ],
+      "tags": [
+        "avtomatlashtirish",
+        "robototexnika",
+        "AI",
+        "zavod",
+        "B2B"
+      ],
+      "problem": "Mahalliy zavodlarda sifat nazorati inson omiliga tayanadi: ishchi charchashi sababli nuqsonli (brak) mahsulot bozorga chiqib ketadi, xorijiy avtomatlashtirish tizimlari esa qimmat va liniyani haftalab to‘xtatadi.",
+      "customer_discovery": "Asoschi Hojiakbar Habibullayev mahalliy ishlab chiqarish korxonalari rahbarlari bilan gaplashib, ular qimmat kapital xarajat va uzoq to‘xtalishdan qo‘rqishini, 10 kunda ulanadigan RaaS (xizmat sifatida robot) modeliga muhtojligini aniqlagan.",
+      "solution": "Konveyer ustiga Edge-AI kamera va cobot (hamkor robot) o‘rnatilib, bulut serversiz real vaqtda nuqsonli mahsulotlar soniyalarda aniqlanadi va liniyadan olib tashlanadi.",
+      "andijan_adaptation": "Mahalliy avtomobil ehtiyot qismlari, plastik qadoq va to‘qimachilik fabrikalari konveyerlarida tayyor detallarning o‘lcham va tashqi nuqsonlarini arzon sanoat kamerasi bilan avtomatik saralash liniyasini joriy qilish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/corobox"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-cropscout",
+      "name": "CropSCOUT",
+      "tagline": "Issiqxona va kichik bog‘lar uchun kasalliklarni aniqlab, aniq dozada purkaydigan avtonom agrorobot",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://bestarorg.com",
+      "founded_year": 2025,
+      "clusters": [
+        "automation_robotics",
+        "chemistry_oil_textile",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60711000",
+        "60711500",
+        "60710700",
+        "60710100",
+        "70711002"
+      ],
+      "tags": [
+        "robototexnika",
+        "agro",
+        "IoT",
+        "arzon_yechim",
+        "avtonom"
+      ],
+      "problem": "Issiqxona va bog‘larda kimyoviy dori va o‘g‘it qo‘lda purkaladi: ortiqcha kimyo tushishi hosil sifatini buzadi, ishchilar zaharlanish xavfi ostida qoladi va mavsumiy ishchi topish qiyin.",
+      "customer_discovery": "Robototexnika muhandisi Asadbek Ro‘ziyev 39 nafar mahalliy fermer bilan suhbat o‘tkazib, ularning ko‘pchiligi mavsumiy ishchi yetishmasligi va qo‘lda purkash zararidan qiynalayotganini aniqlagan.",
+      "solution": "Gusenitsali avtonom robot tor issiqxona qatorlaridan yurib, kamera va sensorlar yordamida kasal o‘simlikni aniqlaydi, forsunkalarni alohida yoqib faqat kerakli joyga dori sepadi va telefon orqali hisobot beradi.",
+      "andijan_adaptation": "Mahalliy issiqxonalar uchun STM32/ESP32 asosidagi elektr aravacha va ultratovushli purkash tizimini yig‘ib, limonchilik hamda pomidor-bodring xo‘jaliklariga ijaraga berish xizmatini yo‘lga qo‘yish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/cropscout"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-drone-edutrain",
+      "name": "Drone EduTrain",
+      "tagline": "Ta’lim muassasalari uchun 250g gacha bo‘lgan xavfsiz o‘quv dronlari va metodika sinf paketi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://uzcombinator.uz/startup-directory/drone-edutrain",
+      "founded_year": 2025,
+      "clusters": [
+        "automation_robotics",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60711000",
+        "60710700",
+        "60610100",
+        "70711002"
+      ],
+      "tags": [
+        "robototexnika",
+        "dron",
+        "EdTech",
+        "elektronika",
+        "B2B"
+      ],
+      "problem": "Maktab va oliygohlarda dron muhandisligini o‘rgatishda 250 grammdan og‘ir, kamerali/GPS li dronlardan ruxsatnomasiz foydalanish qonunan taqiqlangan, o‘zbek tilida tizimli metodika va o‘qituvchilar ham yetishmaydi.",
+      "customer_discovery": "Aerokosmik muhandis Mirzobek Malikov ta’lim muassasalarida robototexnika kurslari amaliy uchish apparatlari yo‘qligi sababli zamondan ortda qolayotganini ko‘rib, qonunchilikka to‘liq mos xavfsiz paket ishlab chiqqan.",
+      "solution": "250 grammgacha, kamerasiz qonuniy o‘quv dronlari komplekti, 3 tildagi darsliklar, o‘qituvchilarni tayyorlash kursi va texnik servisni o‘z ichiga olgan tayyor laboratoriya sinf paketi.",
+      "andijan_adaptation": "Texnik universitet va texnikumlarda talabalar uchun arzon mikro-dronlarni yig‘ish, PID-stabilizatsiya sozlash va ichki makonda avtonom uchish dasturlarini yozish laboratoriyasi tashkil etish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/drone-edutrain"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-gvera-technologies",
+      "name": "GVERA Technologies",
+      "tagline": "Muhandislik g‘oyalarini ovoz yoki matndan 3D CAD, PCB plata va boshqaruv kodiga aylantiruvchi AI platforma",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://gvera.app",
+      "founded_year": 2025,
+      "clusters": [
+        "machinery_metallurgy",
+        "automation_robotics",
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60712300",
+        "60710700",
+        "60711600",
+        "60210400",
+        "60610500"
+      ],
+      "tags": [
+        "AI",
+        "CAD",
+        "elektronika",
+        "hardware",
+        "prototip"
+      ],
+      "problem": "Hardware (apparat) g‘oyasini real prototipga aylantirish 3–12 oy vaqt, $4,000–$20,000 mablag‘ hamda CAD, PCB dizayn, simulyatsiya va dasturlash kabi 10 dan ortiq murakkab dasturlarni bilishni talab qiladi.",
+      "customer_discovery": "Asoschi Sardorjon Ibroximjonov IT Park va innovatsion loyihalar bilan ishlash jarayonida ko‘plab ixtirochi va talabalarning hardware g‘oyalari aynan 3D chizma va plata loyihalash bosqichida to‘xtab qolishini payqagan.",
+      "solution": "Foydalanuvchi g‘oyasini matn yoki ovozda tushuntiradi, AI platforma esa eskiz, 3D CAD chizma, elektron plata (PCB), boshqaruv kodi va simulyatsiyani yagona muhitda avtomatik yaratib beradi.",
+      "andijan_adaptation": "Texnika instituti talabalarining kurs ishi va diplom loyihalarida mexanik detallarni tezkor loyihalash va 3D printerda chop etishga tayyorlash uchun AI muhandis-assistent sifatida qo‘llash mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/gvera-technologies"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-mammo-ai",
+      "name": "Mammo AI",
+      "tagline": "Mammografiya tasvirlarini AI orqali tezkor tahlil qilib ko‘krak bezi saratonini erta aniqlash tizimi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://uzcombinator.uz/startup-directory/mammo-ai",
+      "founded_year": 2025,
+      "clusters": [
+        "biomed_safety",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60711800",
+        "60711100",
+        "60610500",
+        "70711801"
+      ],
+      "tags": [
+        "MedTech",
+        "AI",
+        "diagnostika",
+        "kompyuter_ko‘rishi"
+      ],
+      "problem": "Mamlakatimizda ko‘krak bezi saratoni bilan og‘rigan bemorlar soni ortib bormoqda, ammo hududiy klinikalarda malakali radiologlar yetishmasligi sababli mammogramma tasvirlarini o‘qish va skrining sekin kechadi.",
+      "customer_discovery": "Tibbiyot ta’limiga ega asoschi Shohzoda Mo‘minjonova onkologiya markazlari va radiologlar bilan bevosita ishlab, shifokorlar tasvir tahlili va hisobot yozishga juda ko‘p vaqt sarflashini ichkaridan ko‘rgan.",
+      "solution": "DICOM/PACS tizimlariga ulanadigan sun’iy intellekt modeli mammogrammadagi shubhali o‘zgarishlarni belgilab, radiolog hisobotini tezlashtiradi va ayollar salomatligi ilovasi orqali xavf guruhini skriningga yo‘naltiradi.",
+      "andijan_adaptation": "Mahalliy tuman shifoxonalarining rentgen va UTT apparatlari uchun mahalliy tibbiyot muassasalari bilan hamkorlikda dastlabki tasvir saralash (triage) dasturiy modulini yaratish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/mammo-ai"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-milebit",
+      "name": "Milebit",
+      "tagline": "Yuk mashinalari haydovchilari va logistika kompaniyalari uchun AI marshrut va yoqilg‘i tejash platformasi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://milebit.io",
+      "founded_year": 2025,
+      "clusters": [
+        "auto_transport",
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "61010400",
+        "61040100",
+        "60730500",
+        "60610100",
+        "71010402"
+      ],
+      "tags": [
+        "avto",
+        "logistika",
+        "AI",
+        "GPS",
+        "mobil_ilova"
+      ],
+      "problem": "Yuk mashinasi haydovchilari kuniga 6–7 ta alohida ilova ochishga majbur: oddiy navigator fura balandligini hisobga olmaydi, yoqilg‘i narxlari eskirgan va ta’mir xarajatlari shaffof emas.",
+      "customer_discovery": "Jamoa 200 dan ortiq haydovchi va 7 ta transport kompaniyasi bilan bevosita ishlash jarayonida haydovchilar bitta noto‘g‘ri yoqilg‘i quyishda o‘nlab dollar yo‘qotishini aniqlagan.",
+      "solution": "Fura o‘lchamiga mos navigatsiya, arzon yoqilg‘i zapravkalari rejasi, tarozi punktlari, parking, ob-havo va xabardan avtomatik marshrut tuzuvchi AI dispatch bitta mobil ilova va veb-kabinetda birlashtirilgan.",
+      "andijan_adaptation": "Qamchiq dovoni va xalqaro trassalarda qatnovchi mahalliy fura haydovchilari uchun metan/dizel zapravka navbatlari, ta’mir ustaxonalari va yuk birjalarini birlashtiruvchi yagona ilova yaratish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/milebit"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-ttlk",
+      "name": "ttlk",
+      "tagline": "Onlayn kiyim xaridida 3 ta surat asosida aniq o‘lcham va virtual kiyib ko‘rish (Virtual Try-On) tizimi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://ttlk.co.uk",
+      "founded_year": 2025,
+      "clusters": [
+        "chemistry_oil_textile",
+        "economics_design",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60720700",
+        "60721200",
+        "60210400",
+        "60610500"
+      ],
+      "tags": [
+        "tekstil",
+        "AI",
+        "e-tijorat",
+        "dizayn",
+        "B2B"
+      ],
+      "problem": "Onlayn kiyim do‘konlarida qaytarilgan (vozvrat) buyurtmalarning 90% dan ortig‘i xaridor o‘lchamni noto‘g‘ri tanlagani va kiyim qanday turishini oldindan ko‘ra olmagani sababli yuz beradi.",
+      "customer_discovery": "Asoschi Nurislombek Mahkamjonxojizoda e-tijorat sotuvchilarining eng katta yo‘qotishi logistika va qaytarilgan tovarlar ekanini tahlil qilib, aniq o‘lcham beruvchi virtual kiyib ko‘rish texnologiyasini yaratgan.",
+      "solution": "Foydalanuvchi atigi 3 ta surat yuklaydi; AI tana o‘lchamlarini aniqlab kiyimni virtual ravishda kiydirib ko‘rsatadi va eng mos o‘lchamni tavsiya qiladi.",
+      "andijan_adaptation": "Mahalliy tikuvchilik fabrikalari va Uzum Market’dagi milliy brendlar uchun mijoz bo‘yi va vazniga qarab aniq razmer tanlaydigan Telegram Mini App vidjetini joriy qilish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/ttlk"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-ideal",
+      "name": "iDeal",
+      "tagline": "Kvartiralarni aqlli qulflar va rasmiy shartnoma orqali masofadan boshqaruvchi ko‘chmas mulk platformasi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://instagram.com/i.deal.uz",
+      "founded_year": 2025,
+      "clusters": [
+        "automation_robotics",
+        "economics_design",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60710700",
+        "60410800",
+        "60610100"
+      ],
+      "tags": [
+        "IoT",
+        "aqlli_uy",
+        "servis",
+        "B2C"
+      ],
+      "problem": "Ijara bozoridagi bitimlarning katta qismi norasmiy, soxta e’lonlar ko‘p, ijarachilar 50–100% makler komissiyasi to‘laydi, mulkdorlar esa kvartira bo‘sh turishi va texnik ta’mirdan zarar ko‘radi.",
+      "customer_discovery": "3,5 yillik rieltorlik tajribasiga ega asoschi Akbar Komiljonov bozorning ikkala tomonidagi ishonchsizlikni ichkaridan ko‘rib, xodimsiz ko‘rish imkonini beruvchi aqlli qulf modelini joriy qilgan.",
+      "solution": "Har bir obyektga masofadan boshqariladigan aqlli qulf o‘rnatiladi, bitta menejer o‘nlab kvartirani boshqaradi, mulkdorga kafolatlangan oylik to‘lov, santexnik/elektrik servisi esa ilova orqali beriladi.",
+      "andijan_adaptation": "Talabalar turar joylari, kovorking xonalari va o‘quv laboratoriyalari eshiklariga ESP32 + QR-kodli arzon aqlli qulf tizimini o‘rnatib, xonalarni band qilish va energiya nazoratini avtomatlashtirish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/ideal"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-occlum",
+      "name": "Occlum",
+      "tagline": "Xodimlar ChatGPT kabi AI vositalaridan foydalanganda korporativ maxfiy ma’lumotlarni shifrlab himoyalash",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://occlum.tech",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610100",
+        "60610500",
+        "70610103"
+      ],
+      "tags": [
+        "AI",
+        "kiberxavfsizlik",
+        "B2B",
+        "SaaS"
+      ],
+      "problem": "Xodimlar shaxsiy akkauntlari orqali ChatGPT va boshqa AI xizmatlariga shartnomalar, mijoz ma’lumotlari va manba kodini kiritib yubormoqda; AI ni taqiqlash esa ishlamaydi.",
+      "customer_discovery": "17 yoshli asoschi Abdulloh Masaidov kompaniyalar AI dan foydalanishni nazorat qila olmayotgani va ma’lumot sizib chiqishidan xavotirlanishini ko‘rib, qurilma darajasida ishlovchi filtr yaratgan.",
+      "solution": "Kompaniya qurilmasida turadigan agent AI ga ketayotgan har bir so‘rovni tekshiradi: xavfsiz qismini o‘tkazadi, maxfiy shaxsiy/moliyaviy ma’lumotlarni yashirib (occlusion) so‘rov ma’nosini saqlab qoladi.",
+      "andijan_adaptation": "Mahalliy banklar, buxgalteriya firmalari va universitet ma’muriyati uchun hujjatlarni ochiq AI ga yuborishdan oldin JSHSHIR, pasport va hisob raqamlarini avtomatik yashiruvchi brauzer kengaytmasi yaratish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/occlum"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-tracepo",
+      "name": "Tracepo",
+      "tagline": "Server va ilovalar nosozligini Telegram’da tezkor ogohlantiruvchi hamda sababini eslab qoluvchi AI monitoring",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://tracepo.io",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "automation_robotics"
+      ],
+      "specialty_codes": [
+        "60610100",
+        "60610500",
+        "60711600",
+        "70610103"
+      ],
+      "tags": [
+        "DevOps",
+        "AI",
+        "telegram_bot",
+        "B2B",
+        "monitoring"
+      ],
+      "problem": "IT jamoalar ko‘pincha server uzilishi haqida g‘azablangan mijozlardan bilib oladi, avvalgi tuzatish saboqlari chatlarda yo‘qolib ketadi, Datadog kabi xorijiy tizimlar esa juda qimmat.",
+      "customer_discovery": "Telekom sohasidan chiqqan asoschi Obid Jo‘rayev yuqori yuklamali tizimlarda ishlab, aynan «nima buzildi va qanday tuzatildi» xotirasi yo‘qligidan ayni xatolar takrorlanishini boshidan kechirgan.",
+      "solution": "Yengil monitoring agenti server sekinlashganda Telegram orqali xabar beradi, hodisalar xronologiyasini saqlaydi va o‘tgan nosozliklar bazasiga tayanib ehtimoliy sababni AI orqali taklif qiladi.",
+      "andijan_adaptation": "Mahalliy klinika, zavod va universitet serverlari hamda PLC/SCADA tizimlari uzluksiz ishlashini kuzatib, muhandis Telegram’iga darhol signal beruvchi arzon lokal monitoring tizimini joriy qilish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/tracepo"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-jprq",
+      "name": "JPRQ",
+      "tagline": "Dasturchilar uchun lokal serverni bir soniyada xavfsiz HTTPS manzil orqali internetga chiqarish vositasi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://jprq.io",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60610100",
+        "60610200",
+        "70610103"
+      ],
+      "tags": [
+        "DevTools",
+        "CLI",
+        "API",
+        "ochiq_kod"
+      ],
+      "problem": "Dasturchilar Telegram bot webhook’lari, to‘lov tizimlari yoki mobil ilovalarni lokal kompyuterda sinash uchun har safar serverga yuklash yoki qimmat tunnel servislaridan foydalanishga majbur.",
+      "customer_discovery": "Asoschi Azim Po‘lat dasturlash jarayonida webhook va lokal portlarni internetga ulashdagi noqulayliklarni ko‘rib, tezkor CLI va desktop tunnel ilovasini yaratgan.",
+      "solution": "Desktop ilova va CLI buyruqlari orqali HTTP hamda TCP tunnellar ochadi, kelayotgan so‘rovlarni ko‘rish, filtrlash va qayta yuborish imkonini beradi.",
+      "andijan_adaptation": "Talabalar va mahalliy IoT muhandislari uchun laboratoriya stendidagi Raspberry Pi/ESP32 qurilmalarini tashqi server sotib olmasdan turib dars vaqtida namoyish qilish vositasi sifatida qo‘llash mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/jprq"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-genix",
+      "name": "Genix",
+      "tagline": "Biznes jarayonlarini tabiiy til orqali daqiqalarda sozlanadigan AI-native ERP tizimi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://genixerp.com",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610100",
+        "60410800",
+        "70410104",
+        "70410801"
+      ],
+      "tags": [
+        "ERP",
+        "AI",
+        "B2B",
+        "avtomatlashtirish",
+        "SaaS"
+      ],
+      "problem": "Ko‘plab korxonalar hanuz Excel yoki bir-biriga ulanmagan dasturlarda ishlaydi; an’anaviy ERP tizimlarini joriy qilish esa oylab vaqt va katta byudjet talab qiladi.",
+      "customer_discovery": "Asoschi Tolib Raxmonov korxonalar uchun murakkab sozlashlarsiz, o‘z biznes jarayonini oddiy matnda tushuntirib tayyor tizim olish ehtiyoji borligini aniqlagan.",
+      "solution": "AI-native ERP platformasi foydalanuvchining tabiiy tildagi tavsifi asosida bo‘limlar, ombor, savdo va ish jarayonlarini daqiqalarda avtomatik yaratadi va birlashtiradi.",
+      "andijan_adaptation": "Mahalliy kichik ishlab chiqarish sexlari va mebel/tikuv korxonalari uchun xomashyo kirim-chiqimi va ishchilar ishbay hisobini o‘zbek tilida yurituvchi sodda ERP modulini tatbiq etish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/genix"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-dataflow",
+      "name": "DataFlow",
+      "tagline": "Ma’lumotlar tahlilchisisiz korxona bazalaridan avtomatik dashboard va AI qaror tavsiyalari olish tizimi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://dataflow.uz",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610500",
+        "60410100",
+        "70410104",
+        "70410102"
+      ],
+      "tags": [
+        "analitika",
+        "AI",
+        "B2B",
+        "SaaS"
+      ],
+      "problem": "O‘rta biznes kompaniyalarida ma’lumotlar ko‘p, lekin alohida data-analitik yollash yoki Power BI kabi qimmat vositalarni sozlash qiyin.",
+      "customer_discovery": "Asoschi Diyarbek Oralbayev kompaniya rahbarlari muammolarni vaqtida ko‘rish uchun oddiy avtomatik tahlil va ogohlantirishlarga muhtojligini aniqlagan.",
+      "solution": "Kompaniya ma’lumotlar bazasiga ulanib, AI yordamida ko‘rsatkichlarni tahlil qiladi, muammoli nuqtalarni topadi va avtomatik dashboard hamda tavsiyalar beradi.",
+      "andijan_adaptation": "Mahalliy ulgurji savdo omborlari va ishlab chiqarish korxonalari uchun qaysi mahsulot kamayayotgani yoki qayerga ko‘p xarajat ketayotganini Telegram’da ko‘rsatadigan BI paneli yaratish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/dataflow"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-horyco",
+      "name": "Horyco",
+      "tagline": "Restoran va kafelar (HoReCa) uchun kassa, ombor va tahlilni birlashtiruvchi AI operatsion tizim",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://horyco.com/en",
+      "founded_year": 2025,
+      "clusters": [
+        "economics_design",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60410800",
+        "60410200",
+        "60610100",
+        "70410104"
+      ],
+      "tags": [
+        "HoReCa",
+        "POS",
+        "AI",
+        "B2B",
+        "ombor"
+      ],
+      "problem": "Restoran va umumiy ovqatlanish nuqtalari kassa, mahsulot qoldig‘i va xodimlar hisobini bir necha alohida dastur va jadvallarda yuritishi natijasida isrof va xatolar ko‘payadi.",
+      "customer_discovery": "Asoschi Raxmatillo Lutfullayev HoReCa biznes egalari barcha operatsiyalarni yagona aqlli tizimda ko‘rish orqali foydani oshirishga intilishini aniqlagan.",
+      "solution": "POS-kassa, ombor qoldig‘i, retseptura kalkulyatsiyasi va AI analitikasini bitta platformada birlashtiruvchi operatsion tizim.",
+      "andijan_adaptation": "Mahalliy oshxona, kafe va talabalar oshxonalari uchun mahsulot xaridini kunlik buyurtma prognoziga qarab rejalashtiradigan arzon ombor-kassa moduli yaratish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/horyco"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-mebelim",
+      "name": "Mebelim",
+      "tagline": "Mebel do‘konlari va ishlab chiqaruvchilari uchun mijoz, buyurtma va ishlab chiqarish CRM tizimi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://sale.mebelim.uz",
+      "founded_year": 2025,
+      "clusters": [
+        "economics_design",
+        "machinery_metallurgy",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60410800",
+        "60720800",
+        "60610100",
+        "70410801"
+      ],
+      "tags": [
+        "CRM",
+        "mebel",
+        "B2B",
+        "ishlab_chiqarish"
+      ],
+      "problem": "Mebel do‘konlari va sexlari buyurtmalar, avans to‘lovlari va yetkazib berish muddatlarini daftar yoki chatlarda yuritgani uchun mijozlar yo‘qoladi va kechikishlar yuz beradi.",
+      "customer_discovery": "Asoschi Mehroj Normamatov mahalliy mebel bizneslari bilan ishlab, sotuvdan tortib sexdagi tayyorlash bosqichigacha nazorat qiladigan ixtisoslashgan CRM yo‘qligini payqagan.",
+      "solution": "Mijoz so‘rovi, o‘lchov, buyurtma to‘lovlari va sexdagi ishlab chiqarish bosqichlarini yagona tizimda kuzatuvchi maxsus CRM platformasi.",
+      "andijan_adaptation": "Mahalliy yog‘ochsozlik va mebel ustaxonalari uchun LDSP/MDF listlarini eng kam chiqindi bilan kesish (raskroy) kalkulyatorini CRM bilan birlashtirish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/mebelim"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-stemx-ai-research",
+      "name": "StemX AI Research",
+      "tagline": "Talaba va yosh tadqiqotchilarga ilmiy maqola yozish va mentorlar bilan ishlashni o‘rgatuvchi AI platforma",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://stemx.uz",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610500",
+        "60610100",
+        "70610103"
+      ],
+      "tags": [
+        "EdTech",
+        "AI",
+        "ilmiy_tadqiqot",
+        "talim"
+      ],
+      "problem": "Yosh tadqiqotchilar uchun xalqaro grant va universitetlarga hujjat topshirishda ilmiy maqola muhim, biroq noldan maqola yozish, manba topish va qimmat professor-mentor bilan bog‘lanish qiyin.",
+      "customer_discovery": "Asoschi Gulasal Rizakulova O‘zbekiston va Qoraqalpog‘istonda 100+ kishilik yoshlar hamjamiyatini tuzib, talabalarning eng katta muammosi ilmiy tadqiqot tuzilmasini bilmaslik ekanini aniqlagan.",
+      "solution": "Tadqiqot mavzusini toraytirish, tegishli ilmiy manbalar tavsiya qilish, reja (outline) tuzish, tayyor maqolani baholash va mentorlar bilan bog‘lash platformasi.",
+      "andijan_adaptation": "Texnika instituti talabalari va magistrantlari uchun laboratoriya natijalari, formulalar va adabiyotlarni GOST/IEEE standartida rasmiylashtirishga yordam beruvchi o‘zbekcha ilmiy yordamchi yaratish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/stemx-ai-research"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-avilingo",
+      "name": "AviLingo",
+      "tagline": "Uchuvchilar uchun xalqaro ICAO aviatsiya ingliz tili sertifikatiga tayyorlovchi AI platforma",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://avilingo.net",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "auto_transport"
+      ],
+      "specialty_codes": [
+        "60610500",
+        "61040200",
+        "70610103"
+      ],
+      "tags": [
+        "EdTech",
+        "AI",
+        "aviatsiya",
+        "xavfsizlik"
+      ],
+      "problem": "Aviatsiyada aloqa xatolari jiddiy xavf tug‘diradi; dunyo bo‘ylab yuz minglab tijoriy uchuvchilar uchun ICAO standartiga mos amaliy tayyorgarlik qimmat va kam.",
+      "customer_discovery": "Asoschi Abdulaziz Madaminov aviatsiya mutaxassislari uchun real radioaloqa ssenariylarini simulyatsiya qiluvchi AI trenajer zarurligini aniqlagan.",
+      "solution": "Uchuvchilar uchun nutqni taniydigan AI orqali shaxsiylashtirilgan ICAO ingliz tili mashqlari va real dispetcher-uchuvchi muloqot simulyatori.",
+      "andijan_adaptation": "Mahalliy muhandislik va transport talabalari uchun kasbiy ingliz tili hamda texnik atamalar (avtomobilsozlik, energetika, CNC) bo‘yicha interaktiv ovozli AI trenajer yaratish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/avilingo"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-lumi",
+      "name": "Lumi",
+      "tagline": "Bolalar va o‘smirlarning qobiliyati va qiziqishlarini aniqlab, shaxsiy rivojlanish yo‘lini tuzuvchi platforma",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://lumipass.uz",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610100",
+        "60410800"
+      ],
+      "tags": [
+        "EdTech",
+        "talim",
+        "B2C",
+        "AI"
+      ],
+      "problem": "O‘zbekistonda 16 yoshgacha bo‘lgan 12 milliondan ortiq bola bor, lekin ularning kuchli tomonlari, qiziqishlari va rivojlanish progressini kuzatadigan yagona shaxsiy tizim yo‘q.",
+      "customer_discovery": "Asoschi Temur Erkinov ota-onalar va maktab o‘quvchilari bilan suhbatlashib, kasb va to‘garak tanlash ko‘pincha tasodifga qolayotganini aniqlagan.",
+      "solution": "O‘quvchining qobiliyat va qiziqishlarini aniqlovchi diagnostika, progress treker va shaxsiy tavsiyalar beruvchi yagona ta’lim platformasi.",
+      "andijan_adaptation": "Maktab bitiruvchilari uchun ularning matematika, fizika yoki chizmachilik qobiliyatiga qarab ASTI ning 8 ta muhandislik klasteridan mos yo‘nalishni tavsiya qiluvchi kasbga yo‘naltirish testi yaratish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/lumi"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-zehnly-ai",
+      "name": "Zehnly AI",
+      "tagline": "Ingliz tilini darajaga moslashuvchi interaktiv mini-o‘yinlar orqali o‘rgatuvchi AI ilova",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://uzcombinator.uz/startup-directory/zehnly-ai",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610500",
+        "60210400"
+      ],
+      "tags": [
+        "EdTech",
+        "AI",
+        "gamifikatsiya",
+        "mobil_ilova"
+      ],
+      "problem": "An’anaviy til o‘rganish zerikarli va takroriy bo‘lgani uchun o‘quvchilarning aksariyati bir necha haftadan so‘ng mashqlarni tashlab qo‘yadi.",
+      "customer_discovery": "Asoschi Shohruhmirzo Muxiddinov yosh o‘quvchilarning motivatsiyasini o‘rganib, o‘yin mexanikasi va AI moslashuvchanligi natijani keskin oshirishini sinab ko‘rgan.",
+      "solution": "Foydalanuvchi bilim darajasiga moslashadigan interaktiv mini-o‘yinlar orqali lug‘at boyligi, imlo va tanqidiy fikrlashni rivojlantiruvchi AI platformasi.",
+      "andijan_adaptation": "Texnik fanlar (elektronika sxemalari, yo‘l harakati qoidalari, mehnat xavfsizligi) bo‘yicha talabalar uchun 5 daqiqalik mini-o‘yinlar ko‘rinishidagi o‘quv trenajerini ishlab chiqish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/zehnly-ai"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-habitkid",
+      "name": "HabitKid",
+      "tagline": "5–12 yoshli bolalarda kundalik foydali odatlarni o‘yin va sovg‘alar orqali shakllantiruvchi oilaviy ilova",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://habitkid.app",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610100",
+        "60210400"
+      ],
+      "tags": [
+        "EdTech",
+        "gamifikatsiya",
+        "mobil_ilova",
+        "dizayn",
+        "B2C"
+      ],
+      "problem": "Ota-onalar bolalarga kundalik vazifalarni eslatish, ekran vaqtini cheklash va xavfsizligini kuzatish uchun bir nechta tarqoq ilovalardan foydalanishga majbur.",
+      "customer_discovery": "Product dizayner Abdulloh Abduvosilov oilalar bilan muloqotda bolalar ota-onasining ovozli xabarlari va real sovg‘alarga almashadigan tangalar tizimiga juda yaxshi javob berishini aniqlagan.",
+      "solution": "Bajarilgan vazifalar uchun foto-isbot, tangalar yig‘ish, ota-ona ovozli xabarlari, ekran vaqti nazorati va jonli xaritani birlashtirgan mobil ilova.",
+      "andijan_adaptation": "O‘zbek oilalari qadriyatlariga mos ravishda kitob o‘qish, sport va uy yumushlari bo‘yicha maktab o‘quvchilari uchun milliy o‘yinlashtirilgan kundalik ilovasini yaratish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/habitkid"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-bozorly",
+      "name": "Bozorly.ai",
+      "tagline": "Haftalik taomnoma, retseptlar va xarid byudjetini avtomatik hisoblovchi AI yordamchi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://t.me/bozorly_ai_bot",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610500",
+        "60410100"
+      ],
+      "tags": [
+        "FoodTech",
+        "AI",
+        "telegram_bot",
+        "B2C"
+      ],
+      "problem": "Oilalar har kuni «nima ovqat qilamiz?» va «bozordan nima olish kerak?» degan savolga tizimsiz yondashib, vaqt va ortiqcha oziq-ovqatga pul sarflaydi.",
+      "customer_discovery": "Asoschi Ahmadullo Nurmahamatov mahalliy foydalanuvchilar alohida ilova yuklashdan ko‘ra Telegram-bot orqali tayyor haftalik reja olishni afzal ko‘rishini aniqlagan.",
+      "solution": "AI haftalik menyu tuzadi, bosqichma-bosqich retsept beradi va kerakli mahsulotlar ro‘yxati hamda xarid narxini avtomatik hisoblaydi.",
+      "andijan_adaptation": "Mahalliy bozor narxlari va oziq-ovqat do‘konlari chegirmalarini ulab, talabalar yotoqxonalari va oilalar uchun tejamkor haftalik xarid savatchasini shakllantirish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/bozorly"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-oqim",
+      "name": "Oqim",
+      "tagline": "Telegram’dagi ishchi chatlarni tushunadigan, vazifa va savdolarni boshqaruvchi AI kliyent",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://oqim.ai",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610500",
+        "60610100",
+        "60410800"
+      ],
+      "tags": [
+        "AI",
+        "CRM",
+        "B2B",
+        "avtomatlashtirish"
+      ],
+      "problem": "Millionlab odamlar ish, savdo va muloqotni Telegram’da olib boradi, lekin oddiy messenjer xabarlarni tushunmaydi — muhim vazifalar va mijoz kelishuvlari chatlar orasida yo‘qoladi.",
+      "customer_discovery": "Asoschi Mirzosharif Habibov mahalliy tadbirkorlarning butun biznesi Telegram’da ekanini ko‘rib, messenjerning o‘ziga kontekstni eslab qoluvchi AI qatlamini qo‘shgan.",
+      "solution": "Chatlar kontekstini tushunib, muhim xabarlardan vazifa chiqaradigan, javob yozishga yordam beradigan va mijozlar bilan savdoni avtomatlashtiradigan AI Telegram kliyenti.",
+      "andijan_adaptation": "Mahalliy savdo va servis guruhlarida mijozlarning «narxi qancha, qachon yetkazasiz?» kabi savollarini CRM buyurtmasiga aylantiruvchi mahalliy Telegram AI yordamchisi sifatida qo‘llash mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/oqim"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-rankveo",
+      "name": "Rankveo",
+      "tagline": "Kompaniyalarga Google qidiruvi va AI yordamchilar (ChatGPT, Gemini) javoblarida chiqishga yordam beruvchi AI SEO",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://rankveo.com",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60411200",
+        "60610500",
+        "60610100"
+      ],
+      "tags": [
+        "SEO",
+        "AI",
+        "marketing",
+        "SaaS",
+        "B2B"
+      ],
+      "problem": "Kompaniyalar Google’dan tashqari endi ChatGPT, Gemini va Perplexity kabi AI qidiruvlarida ham ko‘rinishi shart, ammo kalit so‘z tahlili va doimiy kontent yozish katta resurs talab qiladi.",
+      "customer_discovery": "Asoschi Yunusjon Yusupov B2B kompaniyalar AI qidiruv (GEO/AEO) orqali mijoz oqimini yo‘qotayotganini ko‘rib, to‘liq avtomatik SEO/GEO tizimini ishlab chiqqan.",
+      "solution": "Kalit so‘z tanlash, maqola yozish, saytga joylash va qidiruv natijalarini kuzatishni avtomatlashtiruvchi AI SEO platformasi.",
+      "andijan_adaptation": "Mahalliy eksportchi fabrikalar (tekstil, meva-sabzavot, ehtiyot qismlar) saytlarini xorijiy xaridorlar Google va AI orqali topishi uchun ko‘p tilli AI SEO xizmatini yo‘lga qo‘yish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/ravon-cloud"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-converza",
+      "name": "Converza",
+      "tagline": "Bizneslar uchun kontent strategiyasi, reklama videolari va sotuvni 24/7 boshqaruvchi AI SMM menejer",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://getconverza.com",
+      "founded_year": 2025,
+      "clusters": [
+        "economics_design",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60411200",
+        "60210400",
+        "60610500"
+      ],
+      "tags": [
+        "marketing",
+        "AI",
+        "SMM",
+        "B2B"
+      ],
+      "problem": "Kichik va o‘rta bizneslar uchun sifatli SMM jamoasi yollash qimmat, muntazam video reklama tayyorlash esa ko‘p vaqt oladi.",
+      "customer_discovery": "Asoschi Nuriddin Ergashev kichik do‘kon va brendlar arzon narxda 24/7 ishlaydigan marketing yordamchisiga muhtojligini aniqlagan.",
+      "solution": "AI yordamida marketing strategiyasini rejalashtiradigan, reklama roliklari yaratadigan va ijtimoiy tarmoqlardan sotuv olib keladigan avtomatik SMM platformasi.",
+      "andijan_adaptation": "Mahalliy hunarmandlar, tikuv sexlari va kichik ishlab chiqaruvchilar mahsulotlarini Instagram/Telegram’da sifatli taqdim etish uchun o‘zbek tilidagi AI SMM studiyasini yaratish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/converza"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-contentcoach",
+      "name": "ContentCoach",
+      "tagline": "Kontent yaratuvchilar uchun auditoriyaga mos viral g‘oyalar va strategiya beruvchi AI murabbiy",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://contentcoach.org",
+      "founded_year": 2025,
+      "clusters": [
+        "economics_design",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60411200",
+        "60610500"
+      ],
+      "tags": [
+        "marketing",
+        "AI",
+        "media",
+        "B2C"
+      ],
+      "problem": "Blogerlar va ta’lim/biznes kanallari doimiy g‘oya topish, e’tiborni tortuvchi sarlavha (hook) yozish va o‘sish barqarorligini saqlashda qiynaladi.",
+      "customer_discovery": "Asoschi Abdulaziz Otaboyev kontent mualliflari bilan ishlab, aynan har bir yo‘nalishga xos viral ssenariylar tayyorlashda AI katta vaqt tejashini ko‘rsatgan.",
+      "solution": "Muallif yo‘nalishiga mos viral kontent g‘oyalari, qiziqtiruvchi kirishlar va o‘sish strategiyasini yaratuvchi AI platforma.",
+      "andijan_adaptation": "Oliygohlar, startap klublari va texnik o‘quv markazlari uchun murakkab muhandislik mavzularini yoshlarga qiziqarli qisqa videolar (Reels/Shorts) ssenariysiga aylantiruvchi vosita sifatida qo‘llash mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/contentcoach"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-fba-flow",
+      "name": "FBA Flow",
+      "tagline": "Amazon sotuvchilari uchun mahsulot rasmi, video va marketing tahlilini avtomatlashtiruvchi AI yordamchi",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://fbaflow.io",
+      "founded_year": 2025,
+      "clusters": [
+        "economics_design",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60411200",
+        "60210400",
+        "60610500"
+      ],
+      "tags": [
+        "e-tijorat",
+        "AI",
+        "marketing",
+        "eksport",
+        "B2B"
+      ],
+      "problem": "Marketpleys sotuvchilari har bir tovar kartochkasi uchun sifatli rasm, video va reklama tahlili tayyorlashga katta mablag‘ va vaqt sarflaydi.",
+      "customer_discovery": "Asoschi Jamshid To‘rayev e-commerce sotuvchilari bilan ishlab, vizual kontent va analitikani bitta AI oqimiga jamlash savdoni tezlashtirishini aniqlagan.",
+      "solution": "Marketpleys sotuvchilari uchun mahsulot rasmi va videosini generatsiya qilish hamda reklama samaradorligini tahlil qilishni birlashtiruvchi AI copilot.",
+      "andijan_adaptation": "Uzum Market va Wildberries’ga chiqayotgan mahalliy tekstil va poyabzal ishlab chiqaruvchilar uchun tovar suratlarini studiya sifatida tayyorlab beruvchi mahalliy AI xizmatini yo‘lga qo‘yish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/fba-flow"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-flow",
+      "name": "Flow",
+      "tagline": "Ish vaqtida chalg‘ituvchi saytlarni bloklovchi va asboblarni birlashtiruvchi AI Chrome ish maydoni",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://flow.otabek.io",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610100",
+        "60610500",
+        "60210400"
+      ],
+      "tags": [
+        "produktivlik",
+        "AI",
+        "brauzer",
+        "B2C"
+      ],
+      "problem": "Talaba va mutaxassislar kompyuterda ishlayotganda o‘nlab ochiq tablar va ijtimoiy tarmoqlar sababli diqqatini yo‘qotib, unumdorlikni pasaytiradi.",
+      "customer_discovery": "Asoschi Otabek Nurmuhammad o‘z ish jarayonida yangi brauzer oynasini chalg‘ituvchi narsalardan tozalangan yagona boshqaruv paneliga aylantirish ehtiyojini aniqlagan.",
+      "solution": "Yangi tab sahifasida fokus taymeri, chalg‘ituvchi saytlarni bloklash, ilova integratsiyalari va AI yordamchini birlashtiruvchi Chrome kengaytmasi.",
+      "andijan_adaptation": "Talabalarning kompyuter sinflari va mustaqil tayyorgarlik paytida dars rejasi, konspekt va AI-konsultantni bitta fokus oynasida ushlab turuvchi o‘quv rejimi sifatida tatbiq etish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/flow"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-saip",
+      "name": "SAIP",
+      "tagline": "Bank ilovasini kundalik barcha xizmatlarni jamlagan super-ilovaga aylantiruvchi fintech yechim",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://uzcombinator.uz/startup-directory/saip",
+      "founded_year": 2025,
+      "clusters": [
+        "economics_design",
+        "it_ai"
+      ],
+      "specialty_codes": [
+        "60410400",
+        "5230700",
+        "60610100"
+      ],
+      "tags": [
+        "fintech",
+        "bank",
+        "mobil_ilova",
+        "B2B"
+      ],
+      "problem": "An’anaviy banklar mijozning kundalik raqamli hayotida juda kam vaqt ishtirok etadi, chunki xizmatlar faqat pul o‘tkazmasi bilan cheklangan.",
+      "customer_discovery": "Asoschi Amon Otajonov banklar bilan ishlashda kundalik servislarni (chipta, xarid, to‘lovlar) yagona ekotizimga birlashtirish mijoz sodiqligini keskin oshirishini aniqlagan.",
+      "solution": "Bank mobil ilovalariga tezkor ulanib, ularni kundalik xizmatlar ko‘rsatuvchi super-app darajasiga olib chiquvchi modulli platforma.",
+      "andijan_adaptation": "Talaba va xodimlarning kampus kartasi ichida oshxona to‘lovi, kutubxona, transport va chegirmalarni birlashtiruvchi kichik ekotizim modelini qurish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/saip"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-sovchi",
+      "name": "Sovchi.app",
+      "tagline": "Qadriyatlar va moslik tahlili asosida jiddiy munosabatlar uchun juft topishga yordam beruvchi AI platforma",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://t.me/sovchiapp_bot",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610500",
+        "60610100"
+      ],
+      "tags": [
+        "AI",
+        "telegram_bot",
+        "B2C",
+        "mahalliy_mentalitet"
+      ],
+      "problem": "Mahalliy mentalitetga mos, jiddiy oila qurish uchun qadriyatlar va maqsadlari mos insonni topish ko‘p vaqt va tartibsiz tanish-bilish izlashni talab qiladi.",
+      "customer_discovery": "Asoschi Fatina Muxammadaliyeva G‘arb tanishuv ilovalari mahalliy madaniyatga to‘g‘ri kelmasligini ko‘rib, qadriyatlar va jiddiy mezonlarga asoslangan tizim yaratgan.",
+      "solution": "Foydalanuvchilarning qadriyatlari, maqsadlari va afzalliklarini AI orqali tahlil qilib, mos nomzodlarni xavfsiz va tartibli tarzda tavsiya qiluvchi Telegram platformasi.",
+      "andijan_adaptation": "Shunga o‘xshash AI moslashtirish (matching) mexanizmini startap jamoalari uchun hammuassis (co-founder) — ya’ni muhandis va biznes talabani o‘zaro bog‘lash tizimiga qo‘llash mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/sovchi"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-maqsaddosh",
+      "name": "Maqsaddosh",
+      "tagline": "Bir xil maqsadga ega insonlarni o‘zaro qo‘llab-quvvatlash uchun birlashtiruvchi ijtimoiy tarmoq",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://maqsaddosh-website.vercel.app",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610100",
+        "60411200"
+      ],
+      "tags": [
+        "hamjamiyat",
+        "ijtimoiy_tarmoq",
+        "produktivlik",
+        "B2C"
+      ],
+      "problem": "O‘z oldiga katta maqsad qo‘ygan yoshlar atrofdan qo‘llab-quvvatlash va hamfikrlar topolmagani uchun ko‘pincha yarim yo‘lda to‘xtab qoladi.",
+      "customer_discovery": "Asoschi Ahrorbek To‘xtasinov yoshlar jamoaviy muhitda va natijalarni birga nishonlaganda intizomi bir necha barobar oshishini kuzatgan.",
+      "solution": "Bir xil maqsadli foydalanuvchilarni guruhlarga birlashtiruvchi, kundalik progress va yutuqlarni ulashish imkonini beruvchi hamjamiyat platformasi.",
+      "andijan_adaptation": "Talabalar startap klubida turli yo‘nalishdagi talabalarning haftalik MVP maqsadlarini kuzatib boruvchi ichki klub platformasi sifatida ishlatish mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/maqsaddosh"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
+      "added_at": "2026-12-02"
+    },
+    {
+      "id": "uz-venaz",
+      "name": "VENAZ.AI",
+      "tagline": "Matn, rasm va video yaratish oqimlarini bitta joyda avtomatlashtiruvchi kreativ AI platforma",
+      "country": "O‘zbekiston",
+      "country_flag": "🇺🇿",
+      "region": "uzbekistan",
+      "website": "https://venaz.ai/login",
+      "founded_year": 2025,
+      "clusters": [
+        "it_ai",
+        "economics_design"
+      ],
+      "specialty_codes": [
+        "60610500",
+        "60210400",
+        "60411200"
+      ],
+      "tags": [
+        "AI",
+        "dizayn",
+        "media",
+        "avtomatlashtirish"
+      ],
+      "problem": "Kreativ jamoalar matn, rasm va video tayyorlash uchun ko‘plab alohida AI saytlariga kirib chiqishga ko‘p vaqt va obuna puli sarflaydi.",
+      "customer_discovery": "Asoschi Ibrohim Abdivohidov kontent yaratuvchilar barcha generativ vositalarni bitta bog‘langan ish zanjirida (workflow) ishlatishga muhtojligini aniqlagan.",
+      "solution": "Matn, tasvir va video generatsiya modullarini bitta vizual ish oqimida bog‘lab, g‘oyani daqiqalarda tayyor kontentga aylantiruvchi platforma.",
+      "andijan_adaptation": "Mahalliy ishlab chiqarish mahsulotlari uchun katalog dizayni, texnik qo‘llanma va reklama vizualini bitta shablonda tez tayyorlash vositasi sifatida qo‘llash mumkin.",
+      "source": {
+        "type": "web",
+        "name": "UzCombinator.uz",
+        "url": "https://uzcombinator.uz/startup-directory/venaz"
+      },
+      "degrees": [
+        "bakalavr",
+        "magistratura"
+      ],
       "added_at": "2026-12-02"
     }
   ]

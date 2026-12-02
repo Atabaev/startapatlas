@@ -100,7 +100,9 @@ def _build_system_instruction() -> str:
         "tahlil qiluvchi Senior Startap Arxitektori va AI tahlilchisan.\n\n"
         "Vazifang:\n"
         "1. Berilgan xom matn haqiqiy startap/innovatsion loyiha haqida ekanini tekshir. "
-        "Oddiy tadbir e'loni, grant e'loni, vakansiya yoki umumiy yangilik bo‘lsa `is_startup=false` qaytar.\n"
+        "Agar post dayjest yoki investitsiya ro‘yxati bo‘lib bir nechta startapni sanagan bo‘lsa, "
+        "uni rad etma — ro‘yxatdagi har bir haqiqiy startapni alohida yozuv sifatida ajratib ol. "
+        "Faqat tadbir e'loni, vakansiya, reklama yoki oddiy yangilik bo‘lsa `is_startup=false` qaytar.\n"
         "2. Haqiqiy startap bo‘lsa, barcha matnli maydonlarni ravon, tushunarli O‘ZBEK tilida yoz.\n"
         "3. `region` maydonini faqat quyidagi 4 qiymatdan biri sifatida tanla:\n"
         "   - `uzbekistan`: O‘zbekistondagi startaplar\n"
@@ -231,7 +233,7 @@ def _priority_score(item: dict[str, Any]) -> int:
     source_url = str(item.get("source_url", ""))
     channel = str(item.get("channel", "")).lower()
 
-    if source_name == "KunStartapi.uz":
+    if source_name in ("KunStartapi.uz", "UzCombinator.uz"):
         return 0
     if channel in HIGH_SIGNAL_CA_CHANNELS:
         return 1
@@ -349,16 +351,19 @@ def _analyze_batch(
                 store=False,
             )
             parsed_batch = BatchStartupExtraction.model_validate_json(interaction.output_text or '{"results":[]}')
-            by_idx = {entry.item_index: entry for entry in parsed_batch.results}
+            by_idx: dict[int, list[BatchStartupItem]] = {}
+            for entry in parsed_batch.results:
+                by_idx.setdefault(entry.item_index, []).append(entry)
             outcomes: list[tuple[str, dict[str, Any] | None, str]] = []
             for pos, item in enumerate(batch_items, start=1):
                 url = item.get("source_url", "")
-                entry = by_idx.get(pos)
-                if entry is None:
+                entries = by_idx.get(pos, [])
+                if not entries:
                     outcomes.append((url, None, "Batch javobida topilmadi"))
                     continue
-                record = _normalize_record(entry, item, allowed_clusters, allowed_codes)
-                outcomes.append((url, record, entry.rejection_reason))
+                for entry in entries:
+                    record = _normalize_record(entry, item, allowed_clusters, allowed_codes)
+                    outcomes.append((url, record, entry.rejection_reason))
             return outcomes, active_model
         except Exception as exc:
             msg = str(exc)
