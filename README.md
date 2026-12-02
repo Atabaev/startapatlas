@@ -9,7 +9,7 @@
 - **4 ta amaliy miqyos:**
   - 🇺🇿 **O‘zbekiston** — mahalliy bozor va mentalitetda ishlayotgan loyihalar
   - 🇰🇿🇰🇬 **Markaziy Osiyo** — Qozog‘iston, Qirg‘iziston va Tojikiston startaplari
-  - 🌍 **Lokal-G‘oyalar** — Hindiston, Turkiya, Indoneziya, Misr, Braziliya va boshqa rivojlanayotgan davlatlardagi Andijon sharoitiga mos andozalar
+  - 🌍 **Lokal-G‘oyalar** — Hindiston, Turkiya, Indoneziya, Misr, Braziliya va boshqa rivojlanayotgan davlatlardagi mahalliy sharoitga mos andozalar
   - 🚀 **Global** — katta masshtabli ilg‘or texnologik startaplar
 - **ASTI’ning 8 ta yo‘nalish klasteri va barcha bakalavr/magistratura shifrlari** bo‘yicha aniq filtrlar
 - **Jonli qidiruv va teglar** (`#IoT`, `#paxta`, `#avto`, `#quyosh_energiyasi`, `#B2B`, `#arzon_yechim`)
@@ -17,7 +17,7 @@
   1. Muammo (*Problem*)
   2. Muammoni qanday topishgan? (*Customer Discovery*)
   3. Yechim va qanday ishlaydi
-  4. ASTI talabasi uchun **«Andijoncha moslashtirish»** g‘oyasi
+  4. **Mahalliy sharoitga moslashtirish (AI maslahat)**
 - **1-bosishda A4 Handout (PDF / Print):** `window.print()` va `@media print` orqali dars uchun 1 varoqli tayyor tarqatma material
 
 ---

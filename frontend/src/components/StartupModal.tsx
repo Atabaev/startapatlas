@@ -202,7 +202,7 @@ export function StartupModal({
             <div className="rounded-2xl border border-amber-300 bg-amber-50/70 p-4">
               <div className="mb-1.5 flex items-center gap-2 text-sm font-bold text-amber-950">
                 <Lightbulb className="h-4 w-4 text-amber-600 shrink-0" />
-                <span>4. ASTI talabasi uchun «Andijoncha moslashtirish» g‘oyasi</span>
+                <span>4. Mahalliy sharoitga moslashtirish (AI maslahat)</span>
               </div>
               <p className="text-sm leading-relaxed text-slate-800 font-medium">
                 {startup.andijan_adaptation}

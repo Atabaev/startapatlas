@@ -88,7 +88,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
 
         <div className="rounded-lg border-2 border-amber-500 bg-amber-50/40 p-3">
           <h2 className="text-xs font-bold uppercase tracking-wide text-amber-900 mb-1">
-            4. ASTI talabasi uchun «Andijoncha moslashtirish» g‘oyasi
+            4. Mahalliy sharoitga moslashtirish (AI maslahat)
           </h2>
           <p className="text-xs leading-relaxed font-medium text-slate-900">
             {startup.andijan_adaptation}
@@ -103,7 +103,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
         </div>
         <ol className="list-decimal list-inside text-[10px] text-slate-700 space-y-1">
           <li>
-            Andijondagi qaysi korxona, bozor yoki fermer xo‘jaligida xuddi shu muammo bor?
+            Mahalliy sharoitdagi qaysi korxona, bozor yoki fermer xo‘jaligida xuddi shu muammo bor?
           </li>
           <li>
             Ushbu yechimning eng arzon birinchi prototipini (MVP) 2 hafta ichida qanday yasash mumkin?

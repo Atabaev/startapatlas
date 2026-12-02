@@ -80,11 +80,11 @@ export const StartupCard = memo(function StartupCard({
           )}
         </div>
 
-        {/* 4. Andijoncha moslashtirish */}
+        {/* 4. AI maslahat (Mahalliy moslashtirish) */}
         <div className="mt-3 rounded-xl bg-amber-50/60 p-3 border border-amber-200/70">
           <div className="flex items-center gap-1.5 text-xs font-semibold text-amber-900 mb-1">
             <Lightbulb className="h-3.5 w-3.5 text-amber-600 shrink-0" />
-            <span>Andijoncha moslashtirish:</span>
+            <span>AI maslahat (Mahalliy):</span>
           </div>
           <p className="text-xs leading-relaxed text-slate-700 line-clamp-2">
             {startup.andijan_adaptation}

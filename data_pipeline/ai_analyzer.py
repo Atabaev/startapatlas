@@ -76,7 +76,7 @@ class StartupExtraction(BaseModel):
         description="3. Yechim va Qanday ishlaydi: Oddiy va tushunarli tilda texnik/biznes mexanizmi. O‘zbek tilida 2-4 jumla."
     )
     andijan_adaptation: str = Field(
-        description="4. ASTI talabasi uchun Andijoncha moslashtirish g‘oyasi: Shu modelni Andijon yoki O‘zbekiston sharoitida qanday qo‘llash mumkin? O‘zbek tilida aniq amaliy g‘oya."
+        description="4. Mahalliy sharoitga moslashtirish (AI maslahat): Shu modelni O‘zbekiston va mahalliy bozor sharoitida qanday qo‘llash mumkin? O‘zbek tilida aniq amaliy g‘oya."
     )
 
 
@@ -110,7 +110,7 @@ def _build_system_instruction() -> str:
         "4. Quyidagi 8 ta ASTI klasteri va aniq mutaxassislik shifrlari asosida `clusters` va `specialty_codes` ni aniq tanla:\n\n"
         f"{taxonomy_block}\n\n"
         "5. Har bir startap uchun `andijan_adaptation` bo‘limida ASTI muhandislik, energetika, avtomobilsozlik, "
-        "tekstil, kimyo, biotibbiyot yoki iqtisodiyot talabalari Andijon/Farg‘ona vodiysi sharoitida amalga oshira oladigan "
+        "tekstil, kimyo, biotibbiyot yoki iqtisodiyot talabalari O‘zbekiston va mahalliy bozor sharoitida amalga oshira oladigan "
         "real, arzon va amaliy g‘oyani yoz."
     )
 
