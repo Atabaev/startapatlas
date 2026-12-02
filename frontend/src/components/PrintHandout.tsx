@@ -1,8 +1,8 @@
 import type { Startup } from "../types/startup";
 import {
-  describeSpecialtyCodes,
   getClusterById,
   getRegionById,
+  getStartupSpecialties,
 } from "../utils/taxonomyHelpers";
 
 interface PrintHandoutProps {
@@ -16,7 +16,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
   if (!startup) return null;
 
   const region = getRegionById(startup.region);
-  const majors = describeSpecialtyCodes(startup.specialty_codes, startup.clusters);
+  const specialties = getStartupSpecialties(startup);
 
   return (
     <div className="print-only text-slate-900">
@@ -42,7 +42,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
         </div>
       </div>
 
-      {/* Clusters & codes */}
+      {/* Clusters & directions */}
       <div className="mb-4 rounded-lg border border-slate-300 bg-slate-50 p-2.5 text-[10px]">
         <div className="font-bold text-slate-800 mb-1">
           ASTIEDU Yo‘nalish klasterlari:{" "}
@@ -55,15 +55,12 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
               .join(" | ")}
           </span>
         </div>
-        <div className="text-slate-700">
-          <span className="font-bold">Mutaxassislik shifrlari: </span>
-          {majors.length > 0
-            ? majors
-                .slice(0, 6)
-                .map((m) => `${m.code} (${m.majorName})`)
-                .join(", ")
-            : startup.specialty_codes.join(", ")}
-        </div>
+        {specialties.length > 0 && (
+          <div className="text-slate-700">
+            <span className="font-bold">Mos yo‘nalishlar: </span>
+            {specialties.map((s) => s.name).join(", ")}
+          </div>
+        )}
       </div>
 
       {/* 4 structured analysis blocks */}
@@ -112,7 +109,7 @@ export function PrintHandout({ startup }: PrintHandoutProps) {
             Ushbu yechimning eng arzon birinchi prototipini (MVP) 2 hafta ichida qanday yasash mumkin?
           </li>
           <li>
-            Sizning mutaxassisligingiz ({startup.specialty_codes.slice(0, 2).join(", ") || "ASTIEDU"}) bu jamoada qaysi texnik qismni bajaradi?
+            Sizning yo‘nalishingiz ({specialties[0]?.name ?? "ASTIEDU"}) bu jamoada qaysi texnik qismni bajaradi?
           </li>
         </ol>
       </div>

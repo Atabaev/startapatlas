@@ -5,8 +5,13 @@ import { Header } from "./components/Header";
 import { PrintHandout } from "./components/PrintHandout";
 import { StartupCard } from "./components/StartupCard";
 import { StartupModal } from "./components/StartupModal";
-import type { DegreeLevel, RegionId, Startup, StartupDatabase } from "./types/startup";
-import { getRegionById, taxonomy } from "./utils/taxonomyHelpers";
+import type { RegionId, Startup, StartupDatabase } from "./types/startup";
+import {
+  getRegionById,
+  getStartupSpecialties,
+  startupMatchesSpecialty,
+  taxonomy,
+} from "./utils/taxonomyHelpers";
 
 export function App() {
   const [database, setDatabase] = useState<StartupDatabase | null>(null);
@@ -16,8 +21,7 @@ export function App() {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedRegion, setSelectedRegion] = useState<RegionId | "all">("all");
   const [selectedCluster, setSelectedCluster] = useState<string | "all">("all");
-  const [selectedCode, setSelectedCode] = useState<string | "all">("all");
-  const [selectedDegree, setSelectedDegree] = useState<DegreeLevel | "all">("all");
+  const [selectedSpecialty, setSelectedSpecialty] = useState<string | "all">("all");
   const [selectedTag, setSelectedTag] = useState<string | "all">("all");
 
   const [activeStartup, setActiveStartup] = useState<Startup | null>(null);
@@ -86,11 +90,13 @@ export function App() {
     return startups.filter((s) => {
       if (selectedRegion !== "all" && s.region !== selectedRegion) return false;
       if (selectedCluster !== "all" && !s.clusters.includes(selectedCluster)) return false;
-      if (selectedCode !== "all" && !s.specialty_codes.includes(selectedCode)) return false;
-      if (selectedDegree !== "all" && !s.degrees.includes(selectedDegree)) return false;
+      if (selectedSpecialty !== "all" && !startupMatchesSpecialty(s, selectedSpecialty)) {
+        return false;
+      }
       if (selectedTag !== "all" && !s.tags.includes(selectedTag)) return false;
 
       if (!q) return true;
+      const specNames = getStartupSpecialties(s).map((sp) => sp.name);
       const haystack = [
         s.name,
         s.tagline,
@@ -99,6 +105,7 @@ export function App() {
         s.customer_discovery,
         s.solution,
         s.andijan_adaptation,
+        ...specNames,
         ...s.tags,
         ...s.specialty_codes,
       ]
@@ -111,8 +118,7 @@ export function App() {
     searchQuery,
     selectedRegion,
     selectedCluster,
-    selectedCode,
-    selectedDegree,
+    selectedSpecialty,
     selectedTag,
   ]);
 
@@ -120,16 +126,14 @@ export function App() {
     searchQuery.trim() !== "" ||
     selectedRegion !== "all" ||
     selectedCluster !== "all" ||
-    selectedCode !== "all" ||
-    selectedDegree !== "all" ||
+    selectedSpecialty !== "all" ||
     selectedTag !== "all";
 
   const handleResetFilters = () => {
     setSearchQuery("");
     setSelectedRegion("all");
     setSelectedCluster("all");
-    setSelectedCode("all");
-    setSelectedDegree("all");
+    setSelectedSpecialty("all");
     setSelectedTag("all");
   };
 
@@ -176,10 +180,8 @@ export function App() {
           onRegionChange={setSelectedRegion}
           selectedCluster={selectedCluster}
           onClusterChange={setSelectedCluster}
-          selectedCode={selectedCode}
-          onCodeChange={setSelectedCode}
-          selectedDegree={selectedDegree}
-          onDegreeChange={setSelectedDegree}
+          selectedSpecialty={selectedSpecialty}
+          onSpecialtyChange={setSelectedSpecialty}
           selectedTag={selectedTag}
           onTagChange={setSelectedTag}
           regionCounts={regionCounts}

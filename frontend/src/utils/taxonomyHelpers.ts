@@ -1,9 +1,10 @@
 import taxonomyRaw from "../data/taxonomy.json";
 import type {
   ClusterTaxonomy,
-  DegreeLevel,
   RegionId,
   RegionTaxonomy,
+  SpecialtyEntry,
+  Startup,
   TaxonomyData,
 } from "../types/startup";
 
@@ -35,74 +36,67 @@ export function getRegionById(regionId: RegionId): RegionTaxonomy | undefined {
   return taxonomy.regions.find((r) => r.id === regionId);
 }
 
-export interface CodeOption {
-  code: string;
-  majorName: string;
-  degree: DegreeLevel;
+export interface SpecialtyOption extends SpecialtyEntry {
   clusterId: string;
+  clusterNumber: number;
   clusterShortName: string;
 }
 
 /**
- * Build flattened specialty shifr options filtered by selected cluster and degree.
+ * Return clean, deduplicated unified directions for the selected cluster (or all clusters).
  */
-export function getCodeOptions(
-  selectedCluster: string | "all",
-  selectedDegree: DegreeLevel | "all"
-): CodeOption[] {
-  const options: CodeOption[] = [];
-  const seen = new Set<string>();
-
+export function getSpecialtyOptions(selectedCluster: string | "all"): SpecialtyOption[] {
+  const options: SpecialtyOption[] = [];
   for (const cluster of taxonomy.clusters) {
     if (selectedCluster !== "all" && cluster.id !== selectedCluster) {
       continue;
     }
-    const levels: DegreeLevel[] =
-      selectedDegree === "all" ? ["bakalavr", "magistratura"] : [selectedDegree];
-
-    for (const degree of levels) {
-      for (const major of cluster.majors[degree]) {
-        for (const code of major.codes) {
-          const uniqueKey = `${code}-${degree}-${major.name}`;
-          if (seen.has(uniqueKey)) continue;
-          seen.add(uniqueKey);
-          options.push({
-            code,
-            majorName: major.name,
-            degree,
-            clusterId: cluster.id,
-            clusterShortName: cluster.shortName,
-          });
-        }
-      }
+    for (const spec of cluster.specialties) {
+      options.push({
+        ...spec,
+        clusterId: cluster.id,
+        clusterNumber: cluster.number,
+        clusterShortName: cluster.shortName,
+      });
     }
   }
   return options;
 }
 
 /**
- * Resolve specialty codes on a startup into human-readable major labels.
+ * Check whether a startup matches a unified specialty id via its specialty codes.
  */
-export function describeSpecialtyCodes(
-  codes: string[],
-  clusterIds: string[]
-): { code: string; majorName: string; degree: DegreeLevel }[] {
-  const results: { code: string; majorName: string; degree: DegreeLevel }[] = [];
+export function startupMatchesSpecialty(startup: Startup, specialtyId: string): boolean {
+  for (const cluster of taxonomy.clusters) {
+    const spec = cluster.specialties.find((s) => s.id === specialtyId);
+    if (spec) {
+      return spec.codes.some((code) => startup.specialty_codes.includes(code));
+    }
+  }
+  return false;
+}
+
+/**
+ * Resolve a startup's specialty codes into unique, human-readable direction names without shifr numbers.
+ */
+export function getStartupSpecialties(startup: Startup): SpecialtyOption[] {
+  const results: SpecialtyOption[] = [];
   const seen = new Set<string>();
 
-  for (const code of codes) {
-    for (const cluster of taxonomy.clusters) {
-      if (clusterIds.length > 0 && !clusterIds.includes(cluster.id)) continue;
-      for (const degree of ["bakalavr", "magistratura"] as const) {
-        for (const major of cluster.majors[degree]) {
-          if (major.codes.includes(code)) {
-            const key = `${code}-${degree}`;
-            if (!seen.has(key)) {
-              seen.add(key);
-              results.push({ code, majorName: major.name, degree });
-            }
-          }
-        }
+  for (const cluster of taxonomy.clusters) {
+    if (startup.clusters.length > 0 && !startup.clusters.includes(cluster.id)) {
+      continue;
+    }
+    for (const spec of cluster.specialties) {
+      if (seen.has(spec.id)) continue;
+      if (spec.codes.some((code) => startup.specialty_codes.includes(code))) {
+        seen.add(spec.id);
+        results.push({
+          ...spec,
+          clusterId: cluster.id,
+          clusterNumber: cluster.number,
+          clusterShortName: cluster.shortName,
+        });
       }
     }
   }

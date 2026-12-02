@@ -15,9 +15,9 @@ import type { Startup } from "../types/startup";
 import {
   CLUSTER_BADGE_CLASSES,
   REGION_BADGE_CLASSES,
-  describeSpecialtyCodes,
   getClusterById,
   getRegionById,
+  getStartupSpecialties,
 } from "../utils/taxonomyHelpers";
 
 interface StartupModalProps {
@@ -47,7 +47,7 @@ export function StartupModal({
   if (!startup) return null;
 
   const region = getRegionById(startup.region);
-  const majors = describeSpecialtyCodes(startup.specialty_codes, startup.clusters);
+  const specialties = getStartupSpecialties(startup);
 
   const handleCopyShareLink = async () => {
     try {
@@ -205,39 +205,21 @@ export function StartupModal({
             </div>
           </div>
 
-          {/* ASTIEDU Specialty codes mapping */}
+          {/* ASTIEDU unified directions */}
           <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:p-5 space-y-3">
             <div className="flex items-center gap-2 text-sm font-bold text-slate-900">
               <GraduationCap className="h-4 w-4 text-indigo-600" />
-              <span>Mos keladigan ASTIEDU yo‘nalishlari va mutaxassislik shifrlari</span>
+              <span>Mos keladigan ASTIEDU yo‘nalishlari</span>
             </div>
 
-            {majors.length > 0 ? (
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                {majors.map((item) => (
-                  <div
-                    key={`${item.code}-${item.degree}`}
-                    className="flex items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs"
-                  >
-                    <div>
-                      <span className="font-mono font-bold text-indigo-700">{item.code}</span>
-                      <span className="mx-1.5 text-slate-300">•</span>
-                      <span className="font-medium text-slate-800">{item.majorName}</span>
-                    </div>
-                    <span className="shrink-0 rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">
-                      {item.degree === "bakalavr" ? "Bakalavr" : "Magistratura"}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            ) : (
-              <div className="flex flex-wrap gap-1.5">
-                {startup.specialty_codes.map((code) => (
+            {specialties.length > 0 && (
+              <div className="flex flex-wrap gap-2">
+                {specialties.map((item) => (
                   <span
-                    key={code}
-                    className="rounded-md bg-white border border-slate-200 px-2 py-1 font-mono text-xs font-semibold text-slate-700"
+                    key={item.id}
+                    className="inline-flex items-center rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-800"
                   >
-                    {code}
+                    {item.name}
                   </span>
                 ))}
               </div>

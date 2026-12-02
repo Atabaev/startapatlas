@@ -1,7 +1,7 @@
 export type RegionId = "uzbekistan" | "central_asia" | "emerging_local" | "global";
-export type DegreeLevel = "bakalavr" | "magistratura";
 
-export interface MajorEntry {
+export interface SpecialtyEntry {
+  id: string;
   name: string;
   codes: string[];
 }
@@ -13,10 +13,7 @@ export interface ClusterTaxonomy {
   shortName: string;
   icon: string;
   color: string;
-  majors: {
-    bakalavr: MajorEntry[];
-    magistratura: MajorEntry[];
-  };
+  specialties: SpecialtyEntry[];
 }
 
 export interface RegionTaxonomy {
@@ -29,7 +26,6 @@ export interface RegionTaxonomy {
 
 export interface TaxonomyData {
   regions: RegionTaxonomy[];
-  degrees: { id: DegreeLevel; label: string }[];
   clusters: ClusterTaxonomy[];
 }
 
@@ -50,7 +46,7 @@ export interface Startup {
   founded_year: number;
   clusters: string[];
   specialty_codes: string[];
-  degrees: DegreeLevel[];
+  degrees?: string[];
   tags: string[];
   problem: string;
   customer_discovery: string;

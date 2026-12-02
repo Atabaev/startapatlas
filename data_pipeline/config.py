@@ -59,30 +59,26 @@ def valid_cluster_ids() -> set[str]:
 
 
 def valid_specialty_codes() -> set[str]:
-    """Return all valid bachelor and master specialty codes."""
+    """Return all valid specialty codes mapped across ASTIEDU unified directions."""
     taxonomy = load_taxonomy()
     codes: set[str] = set()
     for cluster in taxonomy["clusters"]:
-        for level in ("bakalavr", "magistratura"):
-            for major in cluster["majors"].get(level, []):
-                codes.update(major.get("codes", []))
+        for spec in cluster.get("specialties", []):
+            codes.update(spec.get("codes", []))
     return codes
 
 
 def format_taxonomy_for_prompt() -> str:
-    """Format the 8 ASTIEDU clusters and specialty codes for Gemini system instructions."""
+    """Format the 8 ASTIEDU clusters and unified directions for Gemini system instructions."""
     taxonomy = load_taxonomy()
     lines: list[str] = []
     for cluster in taxonomy["clusters"]:
         lines.append(f"{cluster['number']}. cluster_id='{cluster['id']}' — {cluster['name']}:")
-        for level in ("bakalavr", "magistratura"):
-            majors = cluster["majors"].get(level, [])
-            if not majors:
-                continue
-            major_str = "; ".join(
-                f"{m['name']} ({', '.join(m['codes'])})" for m in majors
-            )
-            lines.append(f"   - {level.capitalize()}: {major_str}")
+        spec_str = "; ".join(
+            f"{s['name']} (codes: {', '.join(s.get('codes', []))})"
+            for s in cluster.get("specialties", [])
+        )
+        lines.append(f"   - Yo‘nalishlar: {spec_str}")
     return "\n".join(lines)
 
 

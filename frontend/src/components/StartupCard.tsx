@@ -5,6 +5,7 @@ import {
   REGION_BADGE_CLASSES,
   getClusterById,
   getRegionById,
+  getStartupSpecialties,
 } from "../utils/taxonomyHelpers";
 
 interface StartupCardProps {
@@ -21,6 +22,7 @@ export function StartupCard({
   onTagClick,
 }: StartupCardProps) {
   const region = getRegionById(startup.region);
+  const specialties = getStartupSpecialties(startup);
 
   return (
     <article className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md">
@@ -72,7 +74,7 @@ export function StartupCard({
           })}
         </div>
 
-        {/* Problem preview + Andijoncha moslashtirish hint */}
+        {/* Andijoncha moslashtirish hint */}
         <div className="mt-3.5 rounded-xl bg-slate-50 p-3 border border-slate-100">
           <div className="flex items-center gap-1.5 text-xs font-semibold text-amber-800 mb-1">
             <Lightbulb className="h-3.5 w-3.5 text-amber-600 shrink-0" />
@@ -85,19 +87,19 @@ export function StartupCard({
       </div>
 
       <div className="mt-4 pt-3 border-t border-slate-100 space-y-3">
-        {/* Specialty codes & tags */}
+        {/* Unified directions & tags */}
         <div className="flex flex-wrap items-center gap-1.5">
-          {startup.specialty_codes.slice(0, 3).map((code) => (
+          {specialties.slice(0, 2).map((spec) => (
             <span
-              key={code}
-              className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] font-medium text-slate-600"
+              key={spec.id}
+              className="rounded bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-700"
             >
-              {code}
+              {spec.name}
             </span>
           ))}
-          {startup.specialty_codes.length > 3 && (
+          {specialties.length > 2 && (
             <span className="text-[11px] text-slate-400">
-              +{startup.specialty_codes.length - 3}
+              +{specialties.length - 2}
             </span>
           )}
           <span className="text-slate-300">•</span>
