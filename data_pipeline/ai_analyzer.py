@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import argparse
 import os
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -29,6 +31,7 @@ from config import (
 )
 
 DEFAULT_MODEL = "gemini-3.8-flash"
+FALLBACK_MODELS = ("gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite")
 VALID_REGIONS = {"uzbekistan", "central_asia", "emerging_local", "global"}
 VALID_DEGREES = {"bakalavr", "magistratura"}
 
@@ -75,6 +78,18 @@ class StartupExtraction(BaseModel):
     andijan_adaptation: str = Field(
         description="4. ASTI talabasi uchun Andijoncha moslashtirish g‘oyasi: Shu modelni Andijon yoki O‘zbekiston sharoitida qanday qo‘llash mumkin? O‘zbek tilida aniq amaliy g‘oya."
     )
+
+
+class BatchStartupItem(StartupExtraction):
+    """Single item inside a multi-startup Gemini extraction batch."""
+
+    item_index: int = Field(description="Kiritilgan ro‘yxatdagi tartib raqami (1 dan boshlab).")
+
+
+class BatchStartupExtraction(BaseModel):
+    """Batch Gemini output schema for processing multiple raw items in one request."""
+
+    results: list[BatchStartupItem]
 
 
 def _build_system_instruction() -> str:
@@ -190,12 +205,180 @@ def _persist_progress(
     save_json(PROCESSED_INDEX, sorted(processed_urls))
 
 
+HIGH_SIGNAL_CA_CHANNELS = {"thetechkz", "stanbasetech"}
+HIGH_SIGNAL_TG_CHANNELS = {
+    "startupbaseuz",
+    "startup_choyxona",
+    "startupchoyxona",
+    "pivotuzbekistan",
+    "startupbeaker",
+    "startuplens",
+    "yunikornuz",
+    "startupgarage_uz",
+    "startupper_uz",
+    "startuptash",
+    "uzcombinator",
+    "umedschannel",
+    "aica_org",
+    "yoshlarventures",
+    "unicornettas",
+}
+
+
+def _priority_score(item: dict[str, Any]) -> int:
+    """Rank higher-signal startup directories ahead of generic news feeds."""
+    source_name = str(item.get("source_name", ""))
+    source_url = str(item.get("source_url", ""))
+    channel = str(item.get("channel", "")).lower()
+
+    if source_name == "KunStartapi.uz":
+        return 0
+    if channel in HIGH_SIGNAL_CA_CHANNELS:
+        return 1
+    if source_name == "Y Combinator Emerging":
+        return 2
+    if channel in HIGH_SIGNAL_TG_CHANNELS:
+        return 3
+    if source_name in ("Y Combinator", "Y Combinator Engineering"):
+        return 4
+    if source_name in ("Product Hunt", "Hacker News Show HN"):
+        return 5
+    if "it-park.uz" in source_url and "/news" in source_url:
+        return 7
+    return 6
+
+
+def _analyze_single_item(
+    idx: int,
+    total: int,
+    item: dict[str, Any],
+    api_key: str,
+    thread_local: threading.local,
+    system_instruction: str,
+    schema: dict[str, Any],
+    allowed_clusters: set[str],
+    allowed_codes: set[str],
+    model_chain: list[str],
+    delay_seconds: float,
+) -> tuple[int, str, dict[str, Any] | None, str, str]:
+    """Call Gemini API for one raw item with automatic fallback and rate-limit retries."""
+    client = getattr(thread_local, "client", None)
+    if client is None:
+        client = genai.Client(api_key=api_key, http_options={"timeout": 45000})
+        thread_local.client = client
+
+    source_url = item.get("source_url", "")
+    prompt_text = (
+        f"Manba turi: {item.get('source_type', 'unknown')}\n"
+        f"Manba nomi: {item.get('source_name', 'unknown')}\n"
+        f"Hudud ishorasi: {item.get('region_hint', 'unknown')}\n"
+        f"Manba havolasi: {source_url}\n\n"
+        f"Xom matn:\n{item.get('raw_text', '')}"
+    )
+
+    for attempt in range(len(model_chain) + 2):
+        active_model = model_chain[min(attempt, len(model_chain) - 1)]
+        try:
+            interaction = client.interactions.create(
+                model=active_model,
+                input=prompt_text,
+                system_instruction=system_instruction,
+                generation_config={"temperature": 0.2},
+                response_format={
+                    "type": "text",
+                    "mime_type": "application/json",
+                    "schema": schema,
+                },
+                store=False,
+            )
+            parsed = StartupExtraction.model_validate_json(interaction.output_text or "{}")
+            record = _normalize_record(parsed, item, allowed_clusters, allowed_codes)
+            if delay_seconds > 0:
+                time.sleep(delay_seconds)
+            return idx, source_url, record, parsed.rejection_reason, active_model
+        except Exception as exc:
+            msg = str(exc)
+            if ("429" in msg or "RESOURCE_EXHAUSTED" in msg or "503" in msg) and attempt < len(model_chain) + 1:
+                wait_sec = 2 if "503" in msg and attempt + 1 < len(model_chain) else 10 * (attempt + 1)
+                time.sleep(wait_sec)
+                continue
+            return idx, source_url, None, f"API xato: {exc}", active_model
+
+    return idx, source_url, None, "Urinishlar tugadi", model_chain[-1]
+
+
+def _analyze_batch(
+    batch_items: list[dict[str, Any]],
+    client: genai.Client,
+    system_instruction: str,
+    batch_schema: dict[str, Any],
+    allowed_clusters: set[str],
+    allowed_codes: set[str],
+    model_chain: list[str],
+) -> tuple[list[tuple[str, dict[str, Any] | None, str]], str]:
+    """Analyze up to batch_size items in a single Gemini structured output request."""
+    blocks = []
+    for pos, item in enumerate(batch_items, start=1):
+        blocks.append(
+            f"=== ITEM {pos} ===\n"
+            f"Manba turi: {item.get('source_type', 'unknown')}\n"
+            f"Manba nomi: {item.get('source_name', 'unknown')}\n"
+            f"Hudud ishorasi: {item.get('region_hint', 'unknown')}\n"
+            f"Manba havolasi: {item.get('source_url', '')}\n"
+            f"Xom matn:\n{str(item.get('raw_text', ''))[:1600]}"
+        )
+    prompt_text = (
+        f"Quyidagi {len(batch_items)} ta alohida xom yozuvni (ITEM 1 .. ITEM {len(batch_items)}) "
+        "har birini mustaqil tahlil qilib, `results` ro‘yxatida mos `item_index` bilan qaytar:\n\n"
+        + "\n\n".join(blocks)
+    )
+
+    for attempt in range(len(model_chain) + 2):
+        active_model = model_chain[min(attempt, len(model_chain) - 1)]
+        try:
+            interaction = client.interactions.create(
+                model=active_model,
+                input=prompt_text,
+                system_instruction=system_instruction,
+                generation_config={"temperature": 0.2},
+                response_format={
+                    "type": "text",
+                    "mime_type": "application/json",
+                    "schema": batch_schema,
+                },
+                store=False,
+            )
+            parsed_batch = BatchStartupExtraction.model_validate_json(interaction.output_text or '{"results":[]}')
+            by_idx = {entry.item_index: entry for entry in parsed_batch.results}
+            outcomes: list[tuple[str, dict[str, Any] | None, str]] = []
+            for pos, item in enumerate(batch_items, start=1):
+                url = item.get("source_url", "")
+                entry = by_idx.get(pos)
+                if entry is None:
+                    outcomes.append((url, None, "Batch javobida topilmadi"))
+                    continue
+                record = _normalize_record(entry, item, allowed_clusters, allowed_codes)
+                outcomes.append((url, record, entry.rejection_reason))
+            return outcomes, active_model
+        except Exception as exc:
+            msg = str(exc)
+            if ("429" in msg or "RESOURCE_EXHAUSTED" in msg or "503" in msg or "timeout" in msg.lower()) and attempt < len(model_chain) + 1:
+                wait_sec = 2 if "503" in msg and attempt + 1 < len(model_chain) else 8 * (attempt + 1)
+                time.sleep(wait_sec)
+                continue
+            return [(item.get("source_url", ""), None, f"API xato: {exc}") for item in batch_items], active_model
+
+    return [(item.get("source_url", ""), None, "Urinishlar tugadi") for item in batch_items], model_chain[-1]
+
+
 def analyze_and_merge(
     input_files: list[Path],
     limit: int = 20,
-    delay_seconds: float = 1.0,
+    delay_seconds: float = 0.5,
     dry_run: bool = False,
     model: str = DEFAULT_MODEL,
+    workers: int = 1,
+    batch_size: int = 5,
 ) -> int:
     """Filter and analyze raw items with Gemini API and append valid startups to startups.json."""
     load_dotenv(ENV_FILE)
@@ -212,11 +395,13 @@ def analyze_and_merge(
     processed_urls: set[str] = set(load_json(PROCESSED_INDEX, default=[]) or [])
 
     candidates = _load_raw_candidates(input_files)
-    pending = [
+    unprocessed = [
         item
         for item in candidates
         if item.get("raw_text") and item.get("source_url") not in processed_urls
-    ][:limit]
+    ]
+    unprocessed.sort(key=_priority_score)
+    pending = unprocessed[:limit]
 
     if not pending:
         print("[AI] Tahlil qilish uchun yangi xom yozuvlar topilmadi.")
@@ -226,70 +411,99 @@ def analyze_and_merge(
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY .env faylida ko‘rsatilishi shart.")
 
-    client = genai.Client(api_key=api_key)
     system_instruction = _build_system_instruction()
     schema = StartupExtraction.model_json_schema()
     allowed_clusters = valid_cluster_ids()
     allowed_codes = valid_specialty_codes()
+    model_chain = [model] + [m for m in FALLBACK_MODELS if m != model]
+    thread_local = threading.local()
+    lock = threading.Lock()
 
     added_count = 0
-    for idx, item in enumerate(pending, start=1):
-        source_url = item.get("source_url", "")
-        prompt_text = (
-            f"Manba turi: {item.get('source_type', 'unknown')}\n"
-            f"Manba nomi: {item.get('source_name', 'unknown')}\n"
-            f"Hudud ishorasi: {item.get('region_hint', 'unknown')}\n"
-            f"Manba havolasi: {source_url}\n\n"
-            f"Xom matn:\n{item.get('raw_text', '')}"
-        )
-        print(f"[AI] ({idx}/{len(pending)}) Tahlil qilinmoqda: {source_url or 'noma‘lum manba'}")
+    completed_count = 0
 
-        for attempt in range(3):
-            try:
-                interaction = client.interactions.create(
-                    model=model,
-                    input=prompt_text,
-                    system_instruction=system_instruction,
-                    generation_config={"temperature": 0.2},
-                    response_format={
-                        "type": "text",
-                        "mime_type": "application/json",
-                        "schema": schema,
-                    },
-                    store=False,
-                )
-                parsed = StartupExtraction.model_validate_json(interaction.output_text or "{}")
-                record = _normalize_record(parsed, item, allowed_clusters, allowed_codes)
-
-                if source_url:
+    if batch_size > 1:
+        client = genai.Client(api_key=api_key, http_options={"timeout": 45000})
+        batch_schema = BatchStartupExtraction.model_json_schema()
+        print(f"[AI] {len(pending)} ta nomzod batch={batch_size} rejimida ({model}) tahlil qilinmoqda...")
+        for start in range(0, len(pending), batch_size):
+            chunk = pending[start : start + batch_size]
+            outcomes, used_model = _analyze_batch(
+                chunk,
+                client,
+                system_instruction,
+                batch_schema,
+                allowed_clusters,
+                allowed_codes,
+                model_chain,
+            )
+            for source_url, record, reason in outcomes:
+                completed_count += 1
+                if source_url and not reason.startswith("API xato:"):
                     processed_urls.add(source_url)
-
                 if not record:
-                    print(f"  -> O‘tkazib yuborildi (startap emas): {parsed.rejection_reason}")
+                    print(f"[AI] ({completed_count}/{len(pending)}) O‘tkazildi: {reason[:90]}")
                 elif record["id"] in existing_ids or record["name"].lower() in existing_names:
-                    print(f"  -> Allaqachon bazada mavjud: {record['name']}")
+                    print(f"[AI] ({completed_count}/{len(pending)}) Mavjud: {record['name']}")
                 else:
                     startups.append(record)
                     existing_ids.add(record["id"])
                     existing_names.add(record["name"].lower())
                     added_count += 1
-                    print(f"  -> Qo‘shildi: {record['name']} [{record['region']}] {record['clusters']}")
-                break
-            except Exception as exc:
-                msg = str(exc)
-                if ("429" in msg or "RESOURCE_EXHAUSTED" in msg or "503" in msg) and attempt < 2:
-                    wait_sec = 20 * (attempt + 1)
-                    print(f"  -> Limit/vaqtinchalik xato, {wait_sec} soniya kutilmoqda...")
-                    time.sleep(wait_sec)
-                    continue
-                print(f"  -> Gemini tahlil xatosi: {exc}")
-                break
+                    print(
+                        f"[AI] ({completed_count}/{len(pending)}) [{used_model}] + {record['name']} "
+                        f"[{record['region']}] {record['clusters']}"
+                    )
+            if not dry_run:
+                _persist_progress(db, startups, processed_urls)
+            if delay_seconds > 0 and start + batch_size < len(pending):
+                time.sleep(delay_seconds)
+    else:
+        max_workers = max(1, workers)
+        print(f"[AI] {len(pending)} ta nomzod {max_workers} ta oqimda ({model}) tahlil qilinmoqda...")
 
-        if not dry_run and idx % 5 == 0:
-            _persist_progress(db, startups, processed_urls)
+        with ThreadPoolExecutor(max_workers=max_workers) as executor:
+            futures = [
+                executor.submit(
+                    _analyze_single_item,
+                    idx,
+                    len(pending),
+                    item,
+                    api_key,
+                    thread_local,
+                    system_instruction,
+                    schema,
+                    allowed_clusters,
+                    allowed_codes,
+                    model_chain,
+                    delay_seconds,
+                )
+                for idx, item in enumerate(pending, start=1)
+            ]
 
-        if idx < len(pending):
-            time.sleep(delay_seconds)
+            for future in as_completed(futures):
+                idx, source_url, record, reason, used_model = future.result()
+                with lock:
+                    completed_count += 1
+                    if source_url and not reason.startswith("API xato:"):
+                        processed_urls.add(source_url)
+
+                    if not record:
+                        print(f"[AI] ({completed_count}/{len(pending)}) O‘tkazildi: {reason[:90]}")
+                    elif record["id"] in existing_ids or record["name"].lower() in existing_names:
+                        print(f"[AI] ({completed_count}/{len(pending)}) Mavjud: {record['name']}")
+                    else:
+                        startups.append(record)
+                        existing_ids.add(record["id"])
+                        existing_names.add(record["name"].lower())
+                        added_count += 1
+                        print(
+                            f"[AI] ({completed_count}/{len(pending)}) [{used_model}] + {record['name']} "
+                            f"[{record['region']}] {record['clusters']}"
+                        )
+
+                    if not dry_run and completed_count % 10 == 0:
+                        _persist_progress(db, startups, processed_urls)
 
     if not dry_run:
         _persist_progress(db, startups, processed_urls)
@@ -315,7 +529,9 @@ def main() -> None:
     parser.add_argument("--seed-reset", action="store_true", help="Boshlang‘ich seed_startups.json dan bazani tiklash")
     parser.add_argument("--input", nargs="*", help="Maxsus xom JSON fayllar yo‘li")
     parser.add_argument("--limit", type=int, default=20, help="Bir martada tahlil qilinadigan maksimal xom yozuvlar")
-    parser.add_argument("--delay", type=float, default=1.0, help="API so‘rovlari orasidagi kutish (soniya)")
+    parser.add_argument("--delay", type=float, default=0.5, help="API so‘rovlari orasidagi kutish (soniya)")
+    parser.add_argument("--workers", type=int, default=1, help="Parallel oqimlar soni")
+    parser.add_argument("--batch-size", type=int, default=5, help="Bitta so‘rovda tahlil qilinadigan yozuvlar soni")
     parser.add_argument("--model", default=DEFAULT_MODEL, help="Gemini modeli nomi")
     parser.add_argument("--dry-run", action="store_true", help="Faylga yozmasdan sinovdan o‘tkazish")
     args = parser.parse_args()
@@ -324,7 +540,7 @@ def main() -> None:
         reset_from_seed()
         return
 
-    default_inputs = [RAW_DIR / "telegram_raw.json", RAW_DIR / "web_raw.json"]
+    default_inputs = [RAW_DIR / "web_raw.json", RAW_DIR / "telegram_raw.json"]
     input_paths = [Path(p) for p in args.input] if args.input else default_inputs
     analyze_and_merge(
         input_files=input_paths,
@@ -332,6 +548,8 @@ def main() -> None:
         delay_seconds=args.delay,
         dry_run=args.dry_run,
         model=args.model,
+        workers=args.workers,
+        batch_size=args.batch_size,
     )
 
 

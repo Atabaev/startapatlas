@@ -118,11 +118,11 @@ def _parse_rss_or_atom(
             if rss_link is not None and rss_link.text:
                 link = rss_link.text.strip()
 
-        summary_el = (
-            entry.find("{http://www.w3.org/2005/Atom}content")
-            or entry.find("{http://www.w3.org/2005/Atom}summary")
-            or entry.find("description")
-        )
+        summary_el = entry.find("{http://www.w3.org/2005/Atom}content")
+        if summary_el is None:
+            summary_el = entry.find("{http://www.w3.org/2005/Atom}summary")
+        if summary_el is None:
+            summary_el = entry.find("description")
         summary_html = summary_el.text or "" if summary_el is not None else ""
         summary_text = _clean_text(BeautifulSoup(summary_html, "html.parser").get_text(" ", strip=True))
 
@@ -232,6 +232,88 @@ async def collect_yc_companies(
     return items
 
 
+EMERGING_REGION_KEYWORDS = {
+    "india",
+    "turkey",
+    "türkiye",
+    "indonesia",
+    "egypt",
+    "brazil",
+    "nigeria",
+    "kenya",
+    "pakistan",
+    "bangladesh",
+    "vietnam",
+    "mexico",
+    "colombia",
+    "kazakhstan",
+    "uzbekistan",
+    "kyrgyzstan",
+    "tajikistan",
+    "middle east and north africa",
+    "latin america",
+    "south asia",
+    "southeast asia",
+    "africa",
+}
+
+
+async def collect_yc_emerging(
+    client: httpx.AsyncClient,
+    max_items: int,
+) -> list[dict[str, Any]]:
+    """Collect Y Combinator startups from emerging markets & Central Asia."""
+    items: list[dict[str, Any]] = []
+    try:
+        resp = await client.get("https://yc-oss.github.io/api/companies/all.json", timeout=30.0)
+        if resp.status_code != 200:
+            return items
+        for company in resp.json():
+            if len(items) >= max_items:
+                break
+            regions = [str(r).lower() for r in company.get("regions", [])]
+            location = str(company.get("all_locations", "")).lower()
+            combined_loc = " ".join(regions) + " " + location
+            if not any(kw in combined_loc for kw in EMERGING_REGION_KEYWORDS):
+                continue
+
+            name = (company.get("name") or "").strip()
+            one_liner = (company.get("one_liner") or "").strip()
+            long_desc = (company.get("long_description") or "").strip()
+            website = (company.get("website") or company.get("url") or "").strip()
+            if not name or not (one_liner or long_desc):
+                continue
+
+            region_hint = (
+                "central_asia"
+                if any(ca in combined_loc for ca in ("kazakhstan", "kyrgyzstan", "tajikistan"))
+                else "uzbekistan"
+                if "uzbekistan" in combined_loc
+                else "emerging_local"
+            )
+            items.append(
+                {
+                    "source_type": "web",
+                    "source_name": "Y Combinator Emerging",
+                    "region_hint": region_hint,
+                    "source_url": website or f"https://www.ycombinator.com/companies/{company.get('slug', '')}",
+                    "raw_text": (
+                        f"Name: {name}\n"
+                        f"Country/Regions: {', '.join(company.get('regions', []))} | {company.get('all_locations', '')}\n"
+                        f"Industry: {company.get('industry', '')} / {company.get('subindustry', '')}\n"
+                        f"Website: {website}\n"
+                        f"Tags: {', '.join(company.get('tags', []))}\n"
+                        f"One-liner: {one_liner}\n"
+                        f"Description: {long_desc}"
+                    )[:2500],
+                    "collected_at": datetime.now(timezone.utc).isoformat(),
+                }
+            )
+    except Exception as exc:
+        print(f"[Web] YC Emerging yuklashda xatolik: {exc}")
+    return items
+
+
 async def collect_hackernews_show_hn(
     client: httpx.AsyncClient,
     max_items: int,
@@ -307,6 +389,11 @@ async def collect_web_sources(
         yc_items = await collect_yc_companies(client, max_per_source)
         print(f"[Web] Y Combinator: {len(yc_items)} ta nomzod topildi")
         collected.extend(yc_items)
+
+        print("[Web] Manba tekshirilmoqda: Y Combinator (Rivojlanayotgan davlatlar)")
+        yc_em_items = await collect_yc_emerging(client, max_per_source)
+        print(f"[Web] Y Combinator Emerging: {len(yc_em_items)} ta nomzod topildi")
+        collected.extend(yc_em_items)
 
         print("[Web] Manba tekshirilmoqda: Hacker News Show HN")
         hn_items = await collect_hackernews_show_hn(client, max_per_source)
