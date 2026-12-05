@@ -13,6 +13,7 @@ import { Pagination } from "./components/Pagination";
 import { PrintHandout } from "./components/PrintHandout";
 import { SimpleStartupCard } from "./components/SimpleStartupCard";
 import { StartupModal } from "./components/StartupModal";
+import { VisitorCounter } from "./components/VisitorCounter";
 import type { RegionId, Startup, StartupDatabase, StartupStageId } from "./types/startup";
 import {
   getRegionById,
@@ -491,7 +492,10 @@ export function App() {
               ADTI Startap Atlas • Andijon davlat texnika instituti Startaplar klubi
             </span>
           </div>
-          <InstallAppButton />
+          <div className="flex flex-wrap items-center justify-center gap-2.5">
+            <VisitorCounter />
+            <InstallAppButton />
+          </div>
         </div>
       </footer>
 
