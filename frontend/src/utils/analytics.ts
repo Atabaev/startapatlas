@@ -1,9 +1,15 @@
 const COUNTER_API_BASE = "https://abacus.jasoncameron.dev";
 const COUNTER_NAMESPACE = "atabaev-startapatlas";
-const COUNTER_KEY = "visits";
-const SESSION_FLAG = "adti-atlas-visit-counted";
+const TOTAL_KEY = "visits";
+const SESSION_DATE_KEY = "adti-atlas-visit-date";
 
-let pendingVisitPromise: Promise<number | null> | null = null;
+export interface VisitStats {
+  daily: number | null;
+  monthly: number | null;
+  total: number | null;
+}
+
+let pendingVisitPromise: Promise<VisitStats | null> | null = null;
 
 function isLocalEnvironment(): boolean {
   if (typeof window === "undefined") return true;
@@ -16,31 +22,51 @@ function isLocalEnvironment(): boolean {
   );
 }
 
-function wasCountedInSession(): boolean {
+function getTashkentDateParts(): {
+  dayKey: string;
+  monthKey: string;
+  dayStamp: string;
+} {
+  // Asia/Tashkent is fixed UTC+5 year-round; shift once so midnight rollovers align locally
+  const shifted = new Date(Date.now() + 5 * 60 * 60 * 1000);
+  const year = shifted.getUTCFullYear();
+  const month = String(shifted.getUTCMonth() + 1).padStart(2, "0");
+  const day = String(shifted.getUTCDate()).padStart(2, "0");
+  const monthStamp = `${year}-${month}`;
+  const dayStamp = `${monthStamp}-${day}`;
+  return {
+    dayKey: `visits-${dayStamp}`,
+    monthKey: `visits-${monthStamp}`,
+    dayStamp,
+  };
+}
+
+function getStoredVisitDate(): string | null {
   try {
-    return window.sessionStorage.getItem(SESSION_FLAG) === "1";
+    return window.sessionStorage.getItem(SESSION_DATE_KEY);
   } catch {
-    return false;
+    return null;
   }
 }
 
-function markCountedInSession(): void {
+function setStoredVisitDate(dayStamp: string): void {
   try {
-    window.sessionStorage.setItem(SESSION_FLAG, "1");
+    window.sessionStorage.setItem(SESSION_DATE_KEY, dayStamp);
   } catch {
     // Ignore storage restrictions in strict privacy modes
   }
 }
 
-async function requestCounter(action: "hit" | "get"): Promise<number | null> {
+async function requestCounter(action: "hit" | "get", key: string): Promise<number | null> {
   try {
-    const endpoint = `${COUNTER_API_BASE}/${action}/${COUNTER_NAMESPACE}/${COUNTER_KEY}`;
+    const endpoint = `${COUNTER_API_BASE}/${action}/${COUNTER_NAMESPACE}/${key}`;
     const response = await fetch(endpoint, {
       method: "GET",
       cache: "no-store",
       credentials: "omit",
       referrerPolicy: "no-referrer",
     });
+    if (action === "get" && response.status === 404) return 0;
     if (!response.ok) return null;
 
     const payload = (await response.json()) as { value?: unknown };
@@ -54,21 +80,29 @@ async function requestCounter(action: "hit" | "get"): Promise<number | null> {
 }
 
 /**
- * Privacy-friendly, cookieless visitor counter powered by Abacus.
+ * Privacy-friendly, cookieless visitor stats (daily, monthly, all-time) powered by Abacus.
  * Memoized per page load so React StrictMode never double-counts,
- * and deduplicated per browser session using /hit once then /get.
+ * and deduplicated per day/session using /hit once then /get.
  */
-export function trackAndFetchVisits(): Promise<number | null> {
+export function trackAndFetchVisits(): Promise<VisitStats | null> {
   if (pendingVisitPromise) return pendingVisitPromise;
 
-  const shouldIncrement = !isLocalEnvironment() && !wasCountedInSession();
+  const { dayKey, monthKey, dayStamp } = getTashkentDateParts();
+  const shouldIncrement = !isLocalEnvironment() && getStoredVisitDate() !== dayStamp;
   const action: "hit" | "get" = shouldIncrement ? "hit" : "get";
 
-  pendingVisitPromise = requestCounter(action).then((count) => {
-    if (shouldIncrement && count !== null) {
-      markCountedInSession();
+  pendingVisitPromise = Promise.all([
+    requestCounter(action, dayKey),
+    requestCounter(action, monthKey),
+    requestCounter(action, TOTAL_KEY),
+  ]).then(([daily, monthly, total]) => {
+    if (daily === null && monthly === null && total === null) {
+      return null;
     }
-    return count;
+    if (shouldIncrement) {
+      setStoredVisitDate(dayStamp);
+    }
+    return { daily, monthly, total };
   });
 
   return pendingVisitPromise;
